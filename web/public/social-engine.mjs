@@ -118,8 +118,8 @@ export function assessWriting(answer,model){let f=writingFeatures(answer),p=1/(1
  let sentences=splitSentences(answer),paragraphs=answer.trim().split(/\n\s*\n/).filter(Boolean),structure={sentences:sentences.length,paragraphs:paragraphs.length,connectors:f[7]>0,advice:sentences.length>2&&!f[7]?'For longer explanations, connect reasons and conclusions explicitly.':'Structure depends on the question and the required answer length.'};
  return {quality:p,estimated:Math.round(p*100),warnings,structure,scope:'Small classifier trained on synthetic writing errors; not a validated grammar examiner.'}}
 export function makeRubric(question,index,subject){return index.retrieve(subject,question,3).flatMap(r=>splitSentences(r.text).map(text=>({text,weight:1,source:r.id,rank:compare(question,text).coverage}))).sort((a,b)=>b.rank-a.rank).slice(0,3).map(({rank,...c})=>c)}
-export function gradeSocial(input,index,router,writingModel){const route=classify(input.question,input.answer,router,index),subject=input.subject==='auto'?route.subject:input.subject;
- if(!SUBJECTS.slice(0,3).includes(subject))throw Error('Subject uncertain or outside the three Social Studies banks. Choose the correct subject or add an authorized corpus.');
+export function gradeSocial(input,index,router,writingModel){const subject=input.subject;
+ if(!SUBJECTS.slice(0,3).includes(subject))throw Error('Select History, Geography or Civics before grading.');
  if(!input.question.trim()||!input.answer.trim()||!input.criteria.length)throw Error('Enter a question, transcript and confirmed rubric.');
  let retrieved=index.retrieve(subject,input.question,5),sentences=answerClauses(input.answer),passages=[...sentences,input.answer],items=input.criteria.map(c=>{
  let refs=c.text.split('\n').map(s=>s.trim()).filter(Boolean),weight=Number(c.weight);if(!refs.length||!Number.isFinite(weight)||weight<=0||weight>100)throw Error('Invalid rubric criterion.');
@@ -130,11 +130,11 @@ export function gradeSocial(input,index,router,writingModel){const route=classif
  const fullConflict=candidates.some(x=>x.ref===best.ref&&x.evidence===input.answer&&x.contradiction&&sentences.length===1);
  let sources=index.retrieve(subject,input.question+' '+best.ref,4),grounded=sources.some(s=>compare(best.ref,s.text).coverage>=.4);
  let contradiction=localConflict||fullConflict||best.contradiction,label=contradiction?0:best.decision;
- let flags=[];if(!grounded)flags.push('Criterion not well supported by retrieved knowledge');if(contradiction)flags.push('Potential contradiction or numeric mismatch');if(label===1)flags.push('Check incomplete concept');if(route.uncertain&&input.subject==='auto')flags.push('Subject classification uncertain');if(refs.length>1)flags.push('Teacher-provided alternate formulations');
+ let flags=[];if(!grounded)flags.push('Criterion not well supported by retrieved knowledge');if(contradiction)flags.push('Potential contradiction or numeric mismatch');if(label===1)flags.push('Check incomplete concept');if(refs.length>1)flags.push('Teacher-provided alternate formulations');
  // Never award marks for a conflicting rubric quotation alone: review flags are explicit.
  return {reference:best.ref,evidence:best.evidence,label,marks:weight*label/2,weight,coverage:best.coverage,matched:best.matched,missing:best.missing,flags,sources,grounded,feedback:contradiction?'Possible factual conflict; verify the answer against the cited source.':label===2?'Most required terms or approved equivalents are present.':label===1?'Part of the required concept is present; inspect missing ideas.':'Insufficient evidence for the required concept.'};
  });
  let writing=assessWriting(input.answer,writingModel),languageWeight=Number(input.languageWeight||0);if(!Number.isFinite(languageWeight)||languageWeight<0||languageWeight>10)throw Error('Language marks must be between 0 and 10.');
  let languageMarks=Math.round(writing.quality*languageWeight*2)/2;languageMarks=Math.min(languageWeight,languageMarks);
- return {subject,route,retrieved,items,writing,languageWeight,languageMarks,score:sum(items.map(x=>x.marks))+languageMarks,maximum:sum(items.map(x=>x.weight))+languageWeight,review:true,method:'Concept- and clause-aware provisional scoring; teacher confirmation required. No final ML semantic verifier yet.'};
+ return {subject,route:{subject,mode:'manual'},retrieved,items,writing,languageWeight,languageMarks,score:sum(items.map(x=>x.marks))+languageMarks,maximum:sum(items.map(x=>x.weight))+languageWeight,review:true,method:'Concept- and clause-aware provisional scoring; teacher confirmation required. No final ML semantic verifier yet.'};
 }

@@ -4,7 +4,7 @@ Run `cd web && npm run dev` and open http://127.0.0.1:4173. No dependencies or A
 
 ## Working text pipeline
 
-1. **Classifier:** compact multinomial naïve Bayes with learned word/stem and bigram weights; four labels (History, Geography, Civics, Other). Question is weighted higher than answer. Low-information or ambiguous routing abstains. Teacher can override.
+1. **Manual subject selection:** select History, Geography or Civics explicitly. Retrieval, rubric drafts and grading use only the selected subject. No automatic classifier runs in the grading workflow; previous experiments are archived for reproducibility.
 2. **Independent knowledge indexes:** 18 History, 19 Geography, 17 Civics passages. These are original factual pilot summaries with reference URLs, NOT full NCERT textbooks. The indexes implement BM25, normalized concept coverage and character matching; retrieval never crosses the selected subject. Teacher can import authorized JSON/TXT, reindex instantly, remove imported passages and export them. For authorized text PDFs, run `python scripts/ingest.py file.pdf --subject history --title "Chapter" --source "Source / edition" --license "Permission or license" --authorized --output chapter.json` then import the JSON. Scans await OCR.
 3. **Rubric:** teacher-defined weighted concepts and approved equivalent wording; dynamic draft from retrieved source sentences, mandatory confirmation. Match required concept terms to response evidence, test numeric/negation conflicts, return provisional 0/half/full criterion marks and review flags. Sources ground the rubric and feedback; this is retrieval-assisted rubric grading, not an LLM-generative RAG or entailment verifier. Unmatched concepts and missing sources remain visible. No hardcoded question-to-score mappings.
 4. **Writing assessment:** nine features and small logistic model trained on 760 synthetic correct/error examples. It flags common punctuation, capitalization, agreement and fragment issues, alongside sentence/paragraph/connective features. Grammar does not affect content score unless the teacher explicitly assigns language marks. All scores are provisional.
@@ -13,9 +13,9 @@ Run `cd web && npm run dev` and open http://127.0.0.1:4173. No dependencies or A
 
 ## Evidence and limitations
 
-`npm test` tests deterministic scoring, routing, corpus isolation, live import, writing and bounds; `npm run train:social` rebuilds the two small models; `npm run eval:social` runs the smoke suite. The development fixtures are author-designed, not independent human labels. Scoring now uses normalized paraphrases, contextual subject resolution, role/action binding, directional contradiction checks and weighted evidence coverage. Subject routing combines learned naïve Bayes with question-weighted topic and retrieval signals.
+`npm test` tests deterministic scoring, routing, corpus isolation, live import, writing and bounds; `npm run train:social` rebuilds the two small models; `npm run eval:social` runs the smoke suite. The development fixtures are author-designed, not independent human labels. Scoring now uses normalized paraphrases, contextual subject resolution, role/action binding, directional contradiction checks and weighted evidence coverage. Historical subject-classifier experiments combined learned naïve Bayes with question-weighted topic and retrieval signals. The live workflow now requires explicit subject selection.
 
-| Suite | Routing | Exact rubric |
+| Suite | Archived classifier | Exact rubric |
 |---|---:|---:|
 | Original baseline before improvement | 11/12 (91.67%) | 28/36 (77.78%) |
 | Original retest | 12/12 | 36/36 |
