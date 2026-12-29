@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.sqlite3*
+.env*
+.vercel/
+assets/*.onnx
+assets/*.safetensors
+assets/*.gguf

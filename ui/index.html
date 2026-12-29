@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GradeGuard · Review desk</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script defer src="/desk.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="brand"><span class="logo">✓</span>GradeGuard</div>
+      <nav>
+        <button data-page="desk" class="active">Grade</button
+        ><button data-page="history">Reviews</button
+        ><button data-page="lab">Evaluation</button>
+      </nav>
+      <span class="local">● &nbsp; Local workspace</span>
+    </header>
+    <main>
+      <div id="notice" role="status" hidden></div>
+      <section id="desk">
+        <div class="line">
+          <div>
+            <small>MARKING DESK</small>
+            <h1>Review an answer</h1>
+          </div>
+          <div class="actions">
+            <select id="example" aria-label="Load an example">
+              <option value="">Load example</option>
+              <option value="history">History · Causes</option>
+              <option value="science">Science · Salt</option>
+              <option value="reverse">Science · Contradiction</option></select
+            ><button id="new">New answer</button>
+          </div>
+        </div>
+        <div class="layout">
+          <div>
+            <article>
+              <div class="line">
+                <h2>Assessment</h2>
+                <span class="pill" id="total"></span>
+              </div>
+              <label for="q">Question</label
+              ><textarea id="q" rows="2" maxlength="800"></textarea>
+              <div class="line">
+                <label>Marking criteria</label><span class="hint">Points</span>
+              </div>
+              <p class="hint">
+                One idea per box. Add equivalent wordings on separate lines.
+              </p>
+              <div id="criteria"></div>
+              <button class="link" id="add">＋ Add criterion</button>
+              <details id="source">
+                <summary>Reference material <span id="count"></span></summary>
+                <p>
+                  Paste trusted notes, one passage per paragraph. The model
+                  retrieves relevant passages for feedback. Criteria determine
+                  marks.
+                </p>
+                <textarea id="docs" rows="5" maxlength="40000"></textarea
+                ><label class="upload"
+                  >Import PDF or image<input
+                    type="file"
+                    id="docfile"
+                    accept="image/*,application/pdf"
+                /></label>
+              </details>
+            </article>
+            <article>
+              <div class="line">
+                <h2>Student response</h2>
+                <label class="upload"
+                  >Import PDF or image<input
+                    type="file"
+                    id="scan"
+                    accept="image/*,application/pdf"
+                /></label>
+              </div>
+              <label for="name">Response ID</label
+              ><input id="name" maxlength="100" placeholder="Anonymous" />
+              <label for="answer">Answer</label
+              ><textarea
+                id="answer"
+                rows="5"
+                maxlength="6000"
+                placeholder="Type or paste the student’s answer…"
+              ></textarea>
+              <p id="ocr" hidden>
+                Check the extracted text against the original. Handwriting may
+                be misread.
+              </p>
+              <button class="primary full" id="grade">Grade answer</button>
+            </article>
+          </div>
+          <div><article id="report"></article></div>
+        </div>
+      </section>
+      <section id="history" hidden>
+        <small>REVIEW QUEUE</small>
+        <div class="line">
+          <h1>Saved assessments</h1>
+          <button id="export">Export records</button>
+        </div>
+        <article>
+          <div class="line">
+            <input
+              placeholder="Search by ID or question"
+              id="search"
+              aria-label="Search reviews"
+            /><select id="filter" aria-label="Review status">
+              <option>All</option>
+              <option>Pending</option>
+              <option>Approved</option>
+            </select>
+          </div>
+          <div id="records"></div>
+        </article>
+      </section>
+      <section id="lab" hidden>
+        <small>MODEL EVALUATION</small>
+        <h1>Agreement with human graders</h1>
+        <article id="metrics"></article>
+        <article>
+          <h2>Test your own answers</h2>
+          <p id="using"></p>
+          <p>
+            Set the question, rubric and notes on the Grade tab. Upload one CSV
+            for that question with columns <b>answer,human</b> and optionally
+            <b>competitor</b> for a matched comparison. Use independent marks on
+            the same scale. Up to 250 answers. Test runs are not saved to
+            Reviews.
+          </p>
+          <div class="actions">
+            <label class="upload"
+              >Choose CSV<input id="csv" type="file" accept=".csv" /></label
+            ><button id="sample">Download template</button>
+          </div>
+          <div id="comparison"></div>
+        </article>
+      </section>
+    </main>
+    <footer>
+      GradeGuard &nbsp; / &nbsp; Local edition &nbsp; · &nbsp; Teacher approval
+      required
+    </footer>
+  </body>
+</html>
