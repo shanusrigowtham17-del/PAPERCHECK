@@ -1,9 +1,9 @@
 {
   "scope": "Author-designed synthetic smoke tests only; not human grading data or an independent real-world benchmark.",
   "corpus": {
-    "history": 18,
-    "geography": 19,
-    "civics": 17
+    "history": 102,
+    "geography": 116,
+    "civics": 98
   },
   "routing": {
     "n": 12,
@@ -85,7 +85,7 @@
   },
   "retrieval": {
     "n": 12,
-    "top1": 0.9166666666666666,
+    "top1": 0.8333333333333334,
     "recallAt4": 1,
     "rows": [
       {
@@ -141,7 +141,7 @@
       {
         "question": "What functions do the legislature, executive and judiciary perform?",
         "expected": "ci-005",
-        "rank": 1
+        "rank": 2
       },
       {
         "question": "Why must the judiciary be independent?",

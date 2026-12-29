@@ -1,0 +1,302 @@
+@6 Exploring Society India and Beyond
+g Maps and coordinates|Latitude measures angular distance north or south of the equator. Longitude measures distance in degrees east or west of the prime meridian. A map scale relates distances on paper to distances on Earth.
+g Oceans and continents|The Pacific is the largest ocean and Asia is the largest continent. Oceans exchange heat and moisture with the atmosphere, influencing coastal climates.
+g Landforms and livelihoods|Mountains have steep slopes that constrain farming and transport. Plateaus often expose mineral deposits. River plains support dense settlement through fertile soils and level ground.
+h Chronology and historical sources|Historians compare written accounts with archaeology, inscriptions and oral traditions. BCE years decrease towards the beginning of the Common Era.
+h India and Bharat|The terms Bharat and India reflect different historical traditions of naming the subcontinent. The name India developed from names associated with the Indus river.
+h Harappan civilisation|Harappan towns such as Dholavira and Mohenjo-daro demonstrate planning and water management. Seals and standardized weights provide evidence of trade.
+h Cultural roots|Vedic oral transmission preserved hymns across generations. Buddhist and Jain teachers questioned ritual authority and taught ethical conduct.
+h Unity and regional variety|Regional versions of epics share narratives while varying in language and performance. Food traditions use common grains in different ways.
+c Family and community|Families share care and household responsibilities. Communities cooperate to manage common spaces and help members during emergencies.
+c Governance|Legislatures enact laws, executives administer them and courts interpret them. Government operates at local, state and national levels.
+c Rural local government|The Gram Sabha includes registered village voters. The elected Gram Panchayat oversees local services and answers to the village assembly.
+c Urban local government|Elected ward councillors represent residents in municipalities. Urban local authorities manage waste, roads and water supply.
+c Work and social value|Paid labour earns income while unpaid care supports households. Community service creates social value without requiring payment.
+g Economic activities and place|Primary occupations obtain natural resources. Manufacturing transforms materials and services connect producers with consumers.
+@7 Exploring Society I
+g Physical regions of India|The Himalayas influence rivers and winds. Northern plains contain river deposits, while the peninsular plateau consists largely of older rock. Coastal plains border the peninsula.
+g Measuring weather|A thermometer records temperature and a barometer measures air pressure. A rain gauge collects precipitation and an anemometer measures wind speed.
+g Indian climates|Latitude, altitude, relief and distance from the sea affect temperature. Moist monsoon winds drop rain on windward mountain slopes, leaving drier conditions on the leeward side.
+h Early cities and states|Agricultural surpluses and trade supported urban centres in the Ganga valley. Mahajanapadas collected taxes and maintained armies. Magadha benefited from fertile land and transport routes.
+h Empires and Mauryan power|Chandragupta Maurya established an extensive empire. Ashoka used inscriptions to communicate dhamma and urged restraint after the suffering at Kalinga.
+h Regional reorganisation|After Mauryan decline, the Satavahanas and Kushanas governed different regions. Trade linked inland production centres to ports and Central Asian routes.
+h Gupta learning and arts|Gupta rulers relied on alliances and subordinate chiefs. Sanskrit literature flourished and Aryabhata advanced mathematical astronomy.
+h Sacred landscapes|Pilgrimage routes linked distant communities. Rivers, mountains and settlements acquired sacred associations through stories, ritual and travel.
+c Forms of government|Monarchies commonly use hereditary succession. Democracies rely on popular consent and accountable institutions. Authoritarian systems restrict political competition.
+c Indian Constitution|The Constitution distributes public power and protects rights. Its Preamble identifies justice, liberty, equality and fraternity as national commitments.
+g Barter and money|Barter requires matching wants between traders. Money separates buying from selling and gives goods a common unit of value.
+g Markets and networks|Local markets link producers to consumers. Wholesalers aggregate goods and retailers sell smaller quantities to households.
+@7 Exploring Society II
+g Agriculture in India|Rainfall, soil, irrigation and seasonal temperatures shape crop choices. Rice generally requires abundant moisture while millets tolerate relatively dry conditions.
+g India and neighbouring countries|India shares land borders with several South Asian countries and China. Sri Lanka lies across the Palk Strait and the Maldives lie southwest of India.
+h Kingdoms from the sixth to tenth centuries|Palas, Gurjara-Pratiharas and Rashtrakutas competed for Kannauj. Land grants and alliances helped regional rulers consolidate authority.
+h Political changes in the eleventh and twelfth centuries|Chola expeditions extended influence across maritime routes. Ghurid victories in northern India helped establish the conditions for the Delhi Sultanate.
+h Migration and cultural communities|Long-distance trade brought diverse religious communities to Indian ports. Migration and settlement shaped local languages and customs.
+c State government and citizens|A state includes people, territory and institutions of authority. Governments may change after elections while constitutional institutions persist.
+g Infrastructure and development|Transport networks reduce travel times and connect producers with buyers. Reliable electricity and communication support industry and public services.
+c Banking and finance|Banks hold deposits and lend money to borrowers. Interest is the cost of borrowing and a return on certain savings.
+@8 Exploring Society I
+g Natural resource use|Renewable resources can recover when use stays within regeneration rates. Coal and petroleum accumulate far more slowly than people consume them.
+h Sultanates and Mughal expansion|The Delhi Sultanate governed through provincial officials. Mughal rulers combined military expansion with alliances and recruited nobles from varied backgrounds.
+h Maratha power|Shivaji used hill forts and mobile forces to challenge larger armies. Revenue arrangements and regional alliances supported Maratha expansion.
+h Colonial rule in India|Company control of Bengal revenue financed military expansion. Colonial land settlements altered rural obligations. The British Crown assumed direct rule in 1858.
+c Universal franchise and elections|Adult Indian citizens aged eighteen or above may register to vote subject to electoral law. Secret ballots protect voter choice.
+c Parliament and executive|Parliament debates bills and approves spending. The council of ministers is collectively responsible to the Lok Sabha.
+g Factors of production|Land supplies natural inputs, labour contributes human effort and capital provides productive equipment. Enterprise coordinates resources and bears risks.
+@8 Exploring Society II
+g World regional geography|Latitude influences solar heating and ocean currents redistribute heat. Mountain barriers alter rainfall and settlement patterns across continents.
+h Independence movement|Swadeshi promoted domestic goods and boycott of imports. Non-cooperation withdrew support from colonial institutions. Civil disobedience challenged unjust laws openly.
+h Indian architecture|Stupas preserve Buddhist sacred associations. Temple plans centre on a sanctuary. Arches and domes enabled builders to span large spaces.
+c Judiciary in society|Independent courts settle disputes and safeguard fundamental rights. Judicial review allows courts to invalidate unconstitutional action.
+c Citizenship rights and duties|Fundamental rights protect freedom and equality. Civic duties include respecting constitutional institutions and protecting public property.
+g Population change|Births, deaths and migration change population size. Population density divides inhabitants by area.
+g Urban India|Jobs and services attract migrants to cities. Rapid urban growth strains housing, sanitation, transport and water supplies.
+h Cultural exchange from the thirteenth to seventeenth centuries|Bhakti poets used regional languages to express devotion. Sufi hospices welcomed visitors and facilitated exchanges across communities.
+@9 Understanding Society I
+h Methods of social science|Historical evidence helps explain change over time. Maps reveal spatial relationships and surveys collect comparable information about communities.
+g Shaping the earth|Tectonic movements uplift mountains and create faults. Weathering breaks rock in place while erosion transports material and deposition builds new landforms.
+g Atmosphere and climate|The troposphere contains most weather systems. Unequal heating causes pressure differences and winds. Greenhouse gases absorb outgoing infrared radiation.
+h Early humans and civilisation|Stone tools reveal changing subsistence strategies. Domestication encouraged permanent villages and stored surpluses helped support specialists.
+h States and societies to 1000 CE|States raised revenue from agriculture and trade. Inscriptions and grants reveal relations among rulers, landholders and religious institutions.
+c Democracy|Competitive elections allow citizens to replace governments. Rights, independent institutions and public debate constrain majority power.
+c Elections|Constituencies define groups of voters who elect representatives. Electoral rolls list eligible voters, and independent supervision helps protect fair competition.
+g Scarcity and choice|Limited resources force choices between alternative uses. Opportunity cost is the value of the best alternative forgone.
+g Market prices|A shortage tends to push prices upward, while a surplus puts downward pressure on prices. Transport costs contribute to regional price differences.
+@9 Understanding Society II
+g Oceans and life|Currents distribute heat and nutrients. Upwelling brings nutrient-rich deep water to the surface and supports fisheries.
+g Life on earth|Climate, soil and water determine vegetation patterns. Producers capture solar energy and decomposers recycle nutrients in ecosystems.
+h Resistance and resilience 1000 to 1700|Local rulers used forts, terrain and alliances to resist conquest. Regional traditions survived political change through community institutions and patronage.
+c Governance and public policy|Governments identify public needs, choose measures and allocate budgets. Monitoring and citizen feedback reveal implementation gaps.
+c Personal finance|A household budget compares income and expenses. Savings provide a buffer against emergencies while borrowing creates repayment obligations.
+c Enterprise and startups|Entrepreneurs identify needs, test products and arrange capital. Business risks include uncertain demand and competition.
+@9 India and the Contemporary World I
+h French Revolution|The Third Estate challenged unequal taxation and political privilege in 1789. The National Assembly dismantled feudal privileges. The Declaration of Rights asserted legal equality and liberty.
+h Socialism and Russian Revolution|War shortages and strikes helped bring down the Tsar in February 1917. Bolsheviks seized power in October and redistributed landed estates.
+h Nazism and Hitler|Economic distress weakened confidence in Weimar institutions. Nazi propaganda promoted racial hierarchy and antisemitism. The dictatorship dismantled political opposition and persecuted minorities.
+h Colonial forest society|Colonial forestry favoured commercially useful timber and restricted customary use. Communities resisted restrictions on grazing, gathering and shifting cultivation.
+h Pastoralists|Herders move seasonally to follow pasture and water. Colonial borders, reserved forests and grazing fees reduced mobility.
+@9 Contemporary India I
+g India location and size|India lies north of the equator and east of Greenwich. The standard meridian at 82.5 degrees east provides a common national time.
+g Physical features|The Himalayas are young fold mountains. The Indus, Ganga and Brahmaputra river systems deposited alluvium across the northern plains.
+g Drainage systems|Himalayan rivers receive seasonal rain and meltwater. Many peninsular rivers depend heavily on monsoon rainfall. The Narmada flows west through a rift valley.
+g Climate and monsoon|Summer heating creates low pressure over inland India. Moist southwesterly winds bring monsoon rain. Retreating monsoon winds contribute to rainfall on the Tamil Nadu coast.
+g Natural vegetation and wildlife|Heavy rainfall supports evergreen forests. Deciduous trees shed leaves during dry periods. Thorn vegetation tolerates scarce moisture.
+g Population|Population distribution reflects landforms, water, employment and infrastructure. Literacy, age composition and health describe population characteristics.
+@9 Democratic Politics I
+c Democracy and its merits|In a democracy elected representatives hold decision-making power. Free elections, equal votes and constitutional limits allow citizens to hold rulers accountable.
+c Constitutional design|The Constituent Assembly debated the framework of government. The Constitution was adopted in November 1949 and took effect in January 1950.
+c Electoral politics|Party competition gives voters alternatives. Reserved constituencies secure representation for historically excluded groups. The Election Commission supervises elections.
+c Working institutions|The prime minister leads the council of ministers. Parliament scrutinises the executive and the judiciary resolves constitutional disputes.
+c Democratic rights|Fundamental rights protect citizens against arbitrary state action. Constitutional remedies allow individuals to seek judicial enforcement.
+@10 India and the Contemporary World II
+h Rise of nationalism in Europe|The Congress of Vienna restored conservative rulers in 1815. The Zollverein reduced customs barriers among German states. Prussia led German unification under Bismarck. Cavour and Garibaldi contributed to Italian unity.
+h Nationalism in India|The Rowlatt Act provoked opposition to detention without trial. Gandhi linked non-cooperation with the Khilafat movement. The Salt March in 1930 challenged British control over salt.
+h Making of a global world|Trade routes carried goods, ideas and disease across regions. Industrialisation expanded overseas markets. Indentured workers migrated under restrictive labour contracts.
+h Industrialisation|Merchants organised rural production before factories spread. Mechanisation increased output, while hand production persisted where buyers valued specialised work.
+h Print culture|Movable type enabled larger print runs and wider circulation. Newspapers created space for political debate and reform campaigns. Authorities used censorship to control dissent.
+@10 Contemporary India II
+g Resources and development|Resource planning identifies local assets and balances use with conservation. Contour ploughing and terraces slow runoff. Shelter belts reduce wind erosion.
+g Forest and wildlife resources|Habitat loss threatens biodiversity. Protected areas restrict extraction and community forest management involves residents in conservation.
+g Water resources|Dams store water for irrigation and electricity but can displace settlements. Rainwater harvesting captures runoff and helps recharge groundwater.
+g Agriculture|Kharif crops such as rice are generally sown with monsoon rains. Rabi crops such as wheat grow through winter. Plantation agriculture specialises in commercial crops.
+g Minerals and energy|Metal ores require extraction and processing. Coal and oil are finite fuels. Solar and wind energy rely on renewable flows.
+g Manufacturing industries|Industrial location depends on inputs, labour, energy, markets and transport. Treating wastewater and controlling emissions reduces pollution.
+g National economy and transport|Roads link local settlements, railways move bulk freight and ports connect overseas trade. Communications coordinate production and distribution.
+@10 Democratic Politics II
+c Power sharing|Belgian institutions accommodate linguistic communities. Majoritarian policies in Sri Lanka deepened conflict. Dividing authority limits domination and encourages cooperation.
+c Federalism|The Constitution divides powers between Union and State governments. Concurrent subjects involve both levels. Local self-government brings decisions closer to residents.
+c Gender religion and caste|Gender inequality affects paid work and political representation. Communal politics treats religion as a basis for conflicting political interests. Caste discrimination limits equal opportunity.
+c Political parties|Parties nominate candidates, present policies and form governments. Opposition parties scrutinise those in power. Internal democracy improves accountability.
+c Outcomes of democracy|Elections and public scrutiny encourage accountability. Democracy provides peaceful ways to negotiate differences but does not guarantee economic equality.
+@11 Themes in World History
+h Mesopotamian writing and cities|Irrigation supported surplus production between the Tigris and Euphrates. Cuneiform on clay tablets recorded transactions, administration and literature.
+h Roman empire across continents|Mediterranean shipping connected Roman provinces. Taxes supported armies and administration. Citizenship gradually extended to more inhabitants.
+h Nomadic empires|Chinggis Khan united Mongol groups and organised mobile cavalry armies. Postal stations supported communication across the empire.
+h Three orders in medieval Europe|Clergy, nobility and peasants occupied unequal positions. Peasant labour supported landed estates while towns expanded commerce and craft production.
+h Changing cultural traditions|Italian Renaissance humanists studied classical texts. Artists used perspective and anatomical observation. Printing helped circulate new ideas.
+h Displacing indigenous peoples|European settlement in North America and Australia appropriated indigenous lands. Expanding farms and mining disrupted existing ways of life.
+h Paths to modernisation|Meiji reforms centralised Japanese administration and expanded industrial education. Chinese reformers debated how to respond to foreign pressure and internal crises.
+@11 Fundamentals of Physical Geography
+g Geography as a discipline|Physical geography studies natural systems and human geography examines social patterns in space. Regional analysis connects these processes in particular places.
+g Origin and evolution of Earth|Gravity drew matter together during planetary formation. Dense material sank toward the core and volcanic gases contributed to the early atmosphere.
+g Earth interior|Seismic waves reveal differences among crust, mantle and core. Shear waves cannot pass through the liquid outer core.
+g Continents and ocean basins|Plate motion creates ocean crust at spreading ridges and recycles it at subduction zones. Matching fossils and rock belts support continental drift.
+g Geomorphic processes|Internal forces uplift or deform crust. External processes weather rocks and move debris downhill under gravity.
+g Evolution of landforms|Rivers incise valleys and deposit floodplains. Glaciers carve U-shaped valleys. Wind deposits sand in dunes and waves erode coastal cliffs.
+g Structure of atmosphere|Nitrogen and oxygen dominate dry air. The troposphere contains most water vapour while stratospheric ozone absorbs ultraviolet radiation.
+g Solar radiation and heat balance|Latitude and season affect incoming radiation. Earth emits infrared energy and atmospheric gases absorb some of the outgoing radiation.
+g Atmospheric circulation|Pressure gradients drive winds, rotation deflects moving air and friction slows surface flow. Global pressure belts organise prevailing winds.
+g Atmospheric water|Rising air expands and cools. Cooling to saturation promotes condensation. Cloud droplets grow before falling as precipitation.
+g World climates and change|Climate classifications use long-term temperature and precipitation. Rising greenhouse gas concentrations alter Earth's energy balance.
+g Ocean water|Ocean floors include continental shelves, slopes, abyssal plains and trenches. Evaporation increases salinity while river inflow dilutes seawater.
+g Ocean movements|Wind transfers energy to waves. Gravity from the Moon and Sun drives tides. Winds and density differences generate ocean currents.
+g Biodiversity conservation|Genetic, species and ecosystem diversity support resilience. In situ protection conserves organisms in habitats while ex situ methods protect them elsewhere.
+@11 India Physical Environment
+g India location|India extends across tropical and subtropical latitudes. Its position in the Indian Ocean facilitates maritime connections.
+g Structure and physiography|The stable peninsular block contrasts with the tectonically active Himalayan belt. River sediments fill the intervening northern basin.
+g Indian drainage|Tributaries feed major river basins separated by divides. East-flowing peninsular rivers often build deltas, while the Narmada and Tapi form estuaries.
+g Indian climate|Seasonal shifts of pressure belts and circulation influence monsoon onset. Western disturbances bring winter precipitation to northwestern India.
+g Natural vegetation|Forest types vary with altitude, rainfall and temperature. Mangroves tolerate tidal conditions in sheltered coastal wetlands.
+g Natural hazards|Flood risk increases when settlements occupy floodplains. Earthquake-resistant construction, warnings and evacuation planning reduce disaster losses.
+@11 Practical Work in Geography I
+g Reading maps|A map represents selected features using scale, direction and symbols. A legend explains how to interpret features.
+g Map scale|A representative fraction compares map distance to ground distance in the same unit. Larger scale maps display smaller areas in greater detail.
+g Latitude longitude and time|Earth rotates through 360 degrees in roughly 24 hours. A difference of fifteen degrees of longitude corresponds to one hour of local solar time.
+g Map projections|Flattening the globe distorts area, shape, direction or distance. Projection choice depends on the purpose of a map.
+g Topographic maps|Contours join places of equal elevation. Closely spaced contours suggest steep slopes and widely spaced contours suggest gentle slopes.
+g Aerial photographs|Overlapping aerial photographs can reveal relief through stereoscopic viewing. Photo scale depends on focal length and flying height above terrain.
+g Remote sensing|Sensors record reflected or emitted energy. Differences in spectral response help distinguish vegetation, water and built surfaces.
+g Weather maps|Isobars connect places of equal pressure. Closely spaced isobars indicate a strong pressure gradient.
+@11 Indian Constitution at Work
+c Making a constitution|A constitution establishes procedures for collective decisions and limits public authority. Constituent Assembly debates reconciled competing visions of India.
+c Rights in the Constitution|Fundamental rights are enforceable through courts. Directive principles guide public policy and social welfare.
+c Election and representation|First past the post elects the candidate with the most votes. Proportional representation allocates seats with reference to vote shares.
+c Executive|The President is the constitutional head. The prime minister leads ministers accountable to the Lok Sabha. Civil servants implement policies.
+c Legislature|The Lok Sabha represents voters directly while the Rajya Sabha represents states and union territories. Committees examine legislation and spending.
+c Judiciary|Judicial independence protects impartial decisions. Courts interpret the Constitution and review legislation for constitutional validity.
+c Federal structure|Legislative lists distribute powers across levels. Courts resolve disputes over jurisdiction and fiscal arrangements distribute revenue.
+c Local government|The 73rd and 74th amendments gave constitutional recognition to rural and urban local bodies. Regular elections and reservations widen representation.
+c Constitutional change|Different amendment procedures reflect the significance of different provisions. Judicial interpretation also adapts constitutional principles to changing conditions.
+c Constitutional philosophy|The Constitution combines individual freedom, social justice, political equality and respect for diversity. Secularism protects religious liberty.
+@11 Political Theory
+c Political theory|Political theory examines the reasons behind institutions and principles such as justice and freedom. It tests claims using arguments and examples.
+c Freedom|Negative liberty concerns absence of interference. Positive liberty concerns conditions enabling people to exercise meaningful choices.
+c Equality|Political equality grants equal standing. Removing entrenched disadvantage may require targeted measures beyond identical treatment.
+c Social justice|Justice considers fair treatment, differences in need and distribution of resources. Equal opportunity depends on access to basic services.
+c Rights|Rights express justified claims that impose duties on others. Constitutional recognition provides ways to challenge violations.
+c Citizenship|Citizenship defines membership of a political community. Equal citizenship involves rights, participation and obligations.
+c Nationalism|Shared memories, political aspirations and territory can support national identity. National self-determination raises questions about minority rights.
+c Secularism|Secular institutions protect freedom of belief and oppose domination between and within religious communities.
+@12 Themes in Indian History I
+h Harappan archaeology|Archaeologists use bricks, seals, beads and settlement layouts to study Harappan society. Context helps distinguish workshops from residential areas.
+h Kings farmers and towns|Coins and inscriptions reveal political authority and exchange. Land grants record relations between rulers, cultivators and recipients.
+h Kinship caste and class|The Mahabharata presents competing ideas about succession and kinship. Prescriptive texts record social ideals that could differ from everyday practice.
+h Thinkers beliefs and buildings|Buddhist stupas housed sacred remains and attracted donations. Inscriptions and sculpture reveal patronage and changing religious practices.
+@12 Themes in Indian History II
+h Travellers and society|Al-Biruni compared scholarly traditions, Ibn Battuta described travel and cities, and Bernier discussed land and power. Their backgrounds shaped their accounts.
+h Bhakti and Sufi traditions|Devotional poets expressed religious experience in regional languages. Sufi teachers formed lineages and shared teachings through hospices.
+h Vijayanagara|Hampi combined royal enclosures, temples and bazaars. Fortifications protected settlements and reservoirs collected water for urban use.
+h Peasants zamindars and state|Mughal revenue officials assessed agricultural output. Zamindars held local power and collected revenue. The Ain-i-Akbari documents administration.
+@12 Themes in Indian History III
+h Colonial countryside|The Permanent Settlement fixed the revenue demand on zamindars. Debt, commercial cultivation and changing land rights generated rural tensions.
+h Revolt of 1857|Sepoy grievances combined with local discontent over annexation and land policies. Rebel proclamations appealed to different social groups.
+h Gandhi and nationalism|Gandhi mobilised peasants at Champaran and linked local struggles to mass politics. The Salt March challenged a tax affecting everyday life.
+h Framing the Constitution|Assembly members debated representation, language, federal power and minority safeguards. Universal adult franchise widened political participation.
+@12 Fundamentals of Human Geography
+g Human geography|Human geography studies how societies organise space and interact with environments. Technology changes the opportunities and constraints people encounter.
+g World population|Population clusters around favourable terrain, water and economic opportunities. Fertility, mortality and migration shape demographic change.
+g Human development|Development includes health, education and living standards. Income alone misses differences in opportunity and capabilities.
+g Primary activities|Gathering, pastoralism, fishing, mining and cultivation obtain materials from natural systems. Climate and terrain influence their distribution.
+g Secondary activities|Manufacturing converts inputs into higher-value products. Firms weigh labour, power, transport and market access when choosing locations.
+g Tertiary and quaternary activities|Services include retail, healthcare and transport. Knowledge-based occupations focus on research, analysis and information.
+g Transport and communication|Routes connect nodes and reduce barriers to exchange. Digital networks transmit information while ports handle physical cargo.
+g International trade|Countries trade because resources, demand and production costs differ. The balance of trade compares merchandise exports with imports.
+@12 India People and Economy
+g Distribution growth and migration|Population density varies with terrain, water and employment. Migration affects age composition and demand for urban services.
+g Human settlements|Rural settlements may be clustered or dispersed. Urban centres concentrate non-agricultural work and specialised services.
+g Land and agriculture|Net sown area counts cultivated land once. Gross cropped area includes repeated cultivation. Cropping intensity compares these two measures.
+g Indian water resources|Demand for irrigation, cities and industry strains freshwater supplies. Watershed management and recharge reduce pressure on groundwater.
+g Minerals and energy in India|Peninsular rock belts contain major metallic ore deposits. Coal supports thermal power and solar development diversifies energy supply.
+g Planning and sustainability|Regional planning addresses uneven development. Irrigation projects can improve farm output but require drainage to prevent waterlogging and salinity.
+g Transport networks|Railways carry bulk loads over long distances. Pipelines convey fluids and roads provide flexible connections to remote settlements.
+g Indian international trade|Ports link production regions with overseas markets. Export composition changes with industrial capacity and global demand.
+g Environmental issues|Untreated effluent pollutes rivers. Urban waste needs segregation and safe disposal. Excessive grazing and mining contribute to land degradation.
+@12 Practical Work in Geography II
+g Data sources|Primary data come from direct observation or surveys. Secondary data come from existing records such as censuses.
+g Data processing|Frequency tables summarise observations. The mean uses every value while the median is less sensitive to extremes.
+g Graphical representation|Line graphs display change over time. Bar charts compare categories and choropleth maps show regional variation in rates.
+g Spatial information technology|Geographic information systems store spatial layers and linked attributes. Overlay analysis reveals patterns where several factors coincide.
+@12 Contemporary World Politics
+c End of bipolarity|The Soviet Union dissolved in 1991. The end of Cold War bipolarity altered alliances and pushed former socialist economies through difficult transitions.
+c Centres of power|The European Union coordinates policies through common institutions. ASEAN encourages regional cooperation and China expanded global trade through economic reforms.
+c South Asia|South Asian countries share historical connections but differ in political institutions. Regional cooperation addresses trade, development and shared environmental problems.
+c International organisations|The United Nations facilitates negotiation and collective action. Security Council reform debates concern representation and veto powers.
+c Security|Traditional security focuses on military threats. Human security also includes poverty, displacement, disease and environmental disruption.
+c Environment and resources|Shared resources require collective management. Climate negotiations recognise differences in historical responsibility and capacity.
+c Globalisation|Cross-border flows of capital, goods, ideas and people connect societies. Benefits and adjustment costs vary across groups.
+@12 Politics in India Since Independence
+c Nation building|Partition displaced millions and created urgent rehabilitation needs. Integrating princely states and reorganising linguistic states shaped the Indian Union.
+c One party dominance|Congress won early general elections through broad social coalitions. Opposition parties offered alternatives despite limited parliamentary strength.
+c Planned development|Five-year plans aimed to expand production and reduce poverty. Policy debates concerned agriculture, heavy industry and the roles of public and private enterprise.
+c External relations|Non-alignment preserved freedom of judgement during the Cold War. Neighbourhood relations and decolonisation shaped Indian diplomacy.
+c Congress system and change|The 1967 elections strengthened regional opposition. Internal disagreement split Congress in 1969 and altered political competition.
+c Crisis of democratic order|The Emergency of 1975 restricted civil liberties and press freedom. The 1977 election demonstrated the possibility of peaceful transfer of power.
+c Regional aspirations|Demands for autonomy and recognition have been addressed through negotiations, accords and changes in federal arrangements.
+c Recent political developments|Coalition governments increased the influence of regional parties. Debates over representation, economic liberalisation and identity reshaped electoral politics.
+@6 Our Pasts I
+h Studying the past|Manuscripts preserve handwritten records. Archaeologists study tools, bones and structures to reconstruct past activities.
+h Hunting gathering and farming|Early groups followed seasonal food supplies. Plant cultivation and animal domestication supported longer stays in settlements.
+h Early cities|Harappan settlements used baked bricks, covered drains and wells. Craft workers made beads from stone and shell.
+h Books and burials|The Rigveda preserves hymns transmitted orally. Differences in burial goods suggest differences in status and resources.
+h Kingdoms and republics|Rajas collected taxes on crops to support armies and officials. In some ganas decisions involved assemblies of leading members.
+h New questions|The Buddha taught a path away from suffering and excessive desire. Mahavira emphasised nonviolence and disciplined conduct.
+h Kingdoms and empires|An empire incorporates several regions. Mauryan rulers used officials and roads to connect provincial centres with the capital.
+h Villages towns and trade|Iron implements helped extend cultivation. Craft associations organised production and merchants linked towns through land and sea routes.
+h New kingdoms|Prashastis praise rulers and record claims of conquest. Historians compare these accounts with independent evidence.
+h Buildings paintings and books|Stupas preserve relics and temple sanctuaries house images. Ajanta paintings illustrate religious stories and courtly life.
+@6 The Earth Our Habitat
+g Solar system|Planets orbit the Sun and satellites orbit planets. Earth receives light and heat from the Sun.
+g Globe and coordinates|Parallels circle Earth east to west. Meridians meet at the poles and measure longitude from Greenwich.
+g Motions of Earth|Rotation produces alternating day and night. Axial tilt and revolution cause seasonal changes in day length and sunlight.
+g Maps|Physical maps represent landforms and political maps show boundaries. Thematic maps display specific distributions.
+g Domains of Earth|The lithosphere, atmosphere and hydrosphere interact in the biosphere where life exists.
+g India|India occupies part of South Asia and extends into the Indian Ocean. The Arabian Sea lies west and the Bay of Bengal east of the peninsula.
+@6 Social and Political Life I
+c Diversity|Geography, trade and migration shape food, clothing and language. People can share institutions across cultural differences.
+c Discrimination|Stereotypes assign assumed qualities to whole groups. Discrimination denies individuals fair treatment because of group identity.
+c Government|Public institutions make laws and provide services. Representative democracy allows citizens to choose leaders through elections.
+c Panchayati Raj|Gram Sabha meetings allow voters to discuss local priorities and monitor Panchayat spending.
+c Rural administration|Patwaris maintain village land records. Revenue officers supervise records while police respond to reported offences.
+c Urban administration|Municipal councillors represent wards. Municipal employees deliver sanitation and other services funded partly through local taxes.
+c Rural livelihoods|Farm households combine cultivation, wage labour and animal rearing. Access to land and credit affects earnings.
+c Urban livelihoods|Regular salaried work often provides more security than casual employment. Street vendors depend on public space and daily demand.
+@7 Our Pasts II
+h Medieval historical evidence|Changing meanings of words require reading documents in context. Hand copying produced differences between manuscript versions.
+h Kings and kingdoms|Regional chiefs consolidated authority through warfare, land grants and taxation. Chola inscriptions describe irrigation and local assemblies.
+h Delhi Sultans|The sultans assigned revenue rights in iqtas to officers who maintained troops and administered territories.
+h Mughal rule|Mansabs indicated rank and military obligations. Jagirs assigned revenue claims to officials in return for service.
+h Nomads and settled societies|Pastoral groups exchanged livestock products for grain. Gond and Ahom states incorporated diverse local communities.
+h Devotional traditions|Bhakti saints expressed devotion in vernacular poetry. Kabir challenged ritual divisions and emphasised direct devotion.
+h Regional cultures|Regional languages, temple patronage, dance and oral narratives contributed to local cultural identities.
+h Eighteenth century politics|Declining Mughal control allowed provincial authorities and regional powers to assert greater autonomy.
+@7 Our Environment
+g Environment|Natural components include water, land and organisms. Built surroundings and social institutions reflect human activity.
+g Interior and rocks|Igneous rock forms from cooling magma. Sedimentary rock forms from accumulated material and metamorphism changes existing rock through heat or pressure.
+g Changing landforms|Earthquakes result from sudden crustal movement. Rivers erode valleys and deposit sediment to form floodplains and deltas.
+g Air|Nitrogen and oxygen form most of the atmosphere. Air moves from higher pressure towards lower pressure.
+g Water|Evaporation, condensation and precipitation circulate water. Ocean tides respond mainly to lunar and solar gravity.
+g Tropical and subtropical regions|Equatorial rainfall supports Amazon rainforest. The Ganga Brahmaputra plains combine monsoon farming with dense settlement.
+g Desert life|Sahara communities adapt to heat and scarce water. Ladakh has cold dry conditions and farming relies heavily on meltwater.
+@7 Social and Political Life II
+c Equality|Universal adult franchise grants equal voting rights. Social inequality can prevent equal access to public services.
+c Health and government|Public healthcare uses public revenue to deliver medical care. Safe water and sanitation help prevent disease.
+c State government|Voters elect MLAs from assembly constituencies. The majority party or coalition forms a government accountable to the legislature.
+c Gender socialisation|Household expectations and play can reinforce gender roles. Unpaid domestic work sustains families.
+c Women and change|Access to education expanded employment opportunities. Collective campaigns challenged discriminatory practices and laws.
+c Media|Independent reporting helps citizens evaluate government decisions. Ownership and advertising can influence coverage.
+c Markets|Weekly markets reduce permanent shop costs. Wholesale traders distribute goods to retailers.
+c Garment supply chain|Cotton growers, weavers, garment workers and exporters receive unequal shares of final sale prices because their bargaining power differs.
+@8 Our Pasts III
+h Colonial records|Administrative records reflect official interests. Diaries, newspapers and oral accounts help recover other perspectives.
+h Company expansion|Company victories at Plassey and Buxar increased political influence. Revenue rights in Bengal provided funds for further expansion.
+h Rural revenue systems|Permanent Settlement fixed payments by zamindars. Ryotwari arrangements assessed individual cultivators. Indigo contracts restricted farmers' choices.
+h Tribal resistance|Forest regulations restricted shifting cultivation and access to resources. Birsa Munda mobilised resistance to dispossession.
+h Rebellion of 1857|Military grievances and annexations brought different groups into rebellion. Crown rule replaced Company authority in 1858.
+h Colonial education|Orientalists supported classical learning while Anglicists favoured English education. Indian reformers debated suitable methods and aims.
+h Women caste and reform|Campaigns promoted widow remarriage and girls' education. Anti-caste movements challenged exclusion from schools and public life.
+h Indian national movement|The Indian National Congress began in 1885. Swadeshi, non-cooperation and civil disobedience broadened participation in the freedom struggle.
+@8 Resources and Development
+g Resources|Utility makes something a resource. Technology and knowledge change what communities can use.
+g Land soil water and forests|Vegetation holds soil in place. Mulching conserves moisture and contour barriers slow surface runoff.
+g Agriculture|Subsistence farms mainly supply households. Commercial farms produce for sale and often specialise in particular crops.
+g Industry|Raw materials, skilled workers, energy and market access influence factory location. Industrial clusters share infrastructure.
+g Human resources|Education and health improve people's capabilities. Fertility, mortality and migration influence population change.
+@8 Social and Political Life III
+c Indian Constitution|Constitutional rules divide powers, protect rights and limit the exercise of authority.
+c Secularism|The state protects freedom of religion and can intervene against discriminatory practices.
+c Parliament and lawmaking|Elected representatives debate proposed laws. Citizens can use public discussion and campaigns to challenge unjust legislation.
+c Judiciary|Courts resolve disputes and protect rights. Appeals allow higher courts to review lower court decisions.
+c Marginalisation|Social exclusion and displacement can restrict community access to livelihoods, education and public services.
+c Challenging exclusion|Constitutional safeguards and protective laws allow disadvantaged communities to challenge discrimination.
+c Public facilities|Water supply, sanitation and transport benefit whole communities. Tax revenue helps finance provision for residents unable to pay market prices.
+c Law and social justice|Minimum wage rules protect workers against exploitation. Safety and environmental regulations require effective enforcement.

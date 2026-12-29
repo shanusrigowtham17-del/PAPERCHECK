@@ -20,7 +20,7 @@
         "answer": "They wanted to administer and integrate the empire.",
         "actual": "history",
         "correct": true,
-        "confidence": 0.9984112139545323
+        "confidence": 0.9990278253172282
       },
       {
         "expected": "history",
@@ -36,7 +36,7 @@
         "answer": "They reveal trade and craft production.",
         "actual": "history",
         "correct": true,
-        "confidence": 0.611936428263209
+        "confidence": 0.6222074195556999
       },
       {
         "expected": "history",
@@ -52,7 +52,7 @@
         "answer": "They resisted colonial exploitation.",
         "actual": "history",
         "correct": true,
-        "confidence": 0.9879064253432395
+        "confidence": 0.9831577327020644
       },
       {
         "expected": "history",
@@ -60,7 +60,7 @@
         "answer": "Fortresses and mobile forces supported Shivaji.",
         "actual": "history",
         "correct": true,
-        "confidence": 0.9971486546962727
+        "confidence": 0.9969793741789749
       },
       {
         "expected": "history",
@@ -92,7 +92,7 @@
         "answer": "Latitude and longitude locate places.",
         "actual": "geography",
         "correct": true,
-        "confidence": 0.9279081662671917
+        "confidence": 0.965365597382659
       },
       {
         "expected": "geography",
@@ -124,7 +124,7 @@
         "answer": "Vegetation protects soil and regulates runoff.",
         "actual": "geography",
         "correct": true,
-        "confidence": 0.9312645573463019
+        "confidence": 0.9452288543197167
       },
       {
         "expected": "geography",
@@ -140,7 +140,7 @@
         "answer": "Equal protection and rule of law.",
         "actual": "civics",
         "correct": true,
-        "confidence": 0.9994415925711329
+        "confidence": 0.9993506092468845
       },
       {
         "expected": "civics",
@@ -156,7 +156,7 @@
         "answer": "The independent judiciary exercises review.",
         "actual": "civics",
         "correct": true,
-        "confidence": 0.996619571060224
+        "confidence": 0.9956338675690113
       },
       {
         "expected": "civics",
@@ -164,7 +164,7 @@
         "answer": "It is a fundamental duty.",
         "actual": "civics",
         "correct": true,
-        "confidence": 0.9947731708613237
+        "confidence": 0.9947141345438402
       },
       {
         "expected": "civics",
@@ -172,7 +172,7 @@
         "answer": "Municipal government responds to residents.",
         "actual": "civics",
         "correct": true,
-        "confidence": 0.9852575829427785
+        "confidence": 0.9940872001827115
       },
       {
         "expected": "civics",
@@ -188,7 +188,7 @@
         "answer": "One protects freedoms and the other expresses obligations.",
         "actual": "civics",
         "correct": true,
-        "confidence": 0.9547563244345845
+        "confidence": 0.9815166982467504
       },
       {
         "expected": "civics",
@@ -204,7 +204,7 @@
         "answer": "It provides a potential difference.",
         "actual": "other",
         "correct": true,
-        "confidence": 0.9902643128103128
+        "confidence": 0.9820446033092508
       },
       {
         "expected": "other",
@@ -252,7 +252,7 @@
         "answer": "Iron oxide.",
         "actual": "other",
         "correct": true,
-        "confidence": 0.6897595321784806
+        "confidence": 0.9167506605608297
       },
       {
         "expected": "other",
@@ -702,9 +702,7 @@
             "missing": [
               "receiv"
             ],
-            "flags": [
-              "Criterion not well supported by retrieved knowledge"
-            ]
+            "flags": []
           }
         ]
       },
@@ -730,7 +728,6 @@
               "ruler"
             ],
             "flags": [
-              "Criterion not well supported by retrieved knowledge",
               "Check incomplete concept"
             ]
           }
@@ -758,7 +755,6 @@
               "receiv"
             ],
             "flags": [
-              "Criterion not well supported by retrieved knowledge",
               "Potential contradiction or numeric mismatch"
             ]
           }

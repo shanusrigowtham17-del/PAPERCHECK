@@ -45,10 +45,10 @@ export function classify(question,answer,model,index=null){let q=routerTerms(que
  return {subject:uncertain?'other':order[0].subject,suggested:order[0].subject,confidence:order[0].confidence,known,uncertain,ranked:order};}
 export class KnowledgeIndex{
  constructor(records){this.records=records;this.by={};for(let s of SUBJECTS.slice(0,3)){let entries=records.filter(r=>r.subject===s).map(r=>{let t=terms(r.title+' '+r.title+' '+r.text),counts=new Map();for(let w of t)counts.set(w,(counts.get(w)||0)+1);return {...r,t,counts,chars:grams(r.title+' '+r.text)}});let df=new Map();for(let r of entries)for(let w of r.counts.keys())df.set(w,(df.get(w)||0)+1);this.by[s]={entries,df,avg:mean(entries.map(r=>r.t.length))||1}}}
- retrieve(subject,query,k=4){const b=this.by[subject];if(!b||!query.trim())return [];const q=uniq(terms(query)),g=grams(query);return b.entries.map(r=>{let bm=0,matched=0;for(let w of q){let f=r.counts.get(w)||0;if(!f)continue;matched++;let idf=Math.log(1+(b.entries.length-(b.df.get(w)||0)+.5)/((b.df.get(w)||0)+.5));bm+=idf*(f*2.2)/(f+1.2*(.25+.75*r.t.length/b.avg))}
- let coverage=matched/Math.max(1,q.length),char=jacc(g,r.chars);return {id:r.id,subject:r.subject,title:r.title,text:r.text,source:r.source,license:r.license,origin:r.origin,score:bm+1.4*coverage+.4*char,coverage,matched}}).filter(r=>r.matched>0).sort((a,b)=>b.score-a.score||a.id.localeCompare(b.id)).slice(0,k)}
+ retrieve(subject,query,k=4,grade=null,book=null){const b=this.by[subject];if(!b||!query.trim())return [];const q=uniq(terms(query)),g=grams(query);return b.entries.filter(r=>(!grade||r.grade===Number(grade))&&(!book||r.book===book)).map(r=>{let bm=0,matched=0;for(let w of q){let f=r.counts.get(w)||0;if(!f)continue;matched++;let idf=Math.log(1+(b.entries.length-(b.df.get(w)||0)+.5)/((b.df.get(w)||0)+.5));bm+=idf*(f*2.2)/(f+1.2*(.25+.75*r.t.length/b.avg))}
+ let coverage=matched/Math.max(1,q.length),char=jacc(g,r.chars);return {id:r.id,grade:r.grade,book:r.book,chapter:r.chapter,points:r.points,subject:r.subject,title:r.title,text:r.text,source:r.source,license:r.license,origin:r.origin,score:bm+1.4*coverage+.4*char,coverage,matched}}).filter(r=>r.matched>0).sort((a,b)=>b.score-a.score||a.id.localeCompare(b.id)).slice(0,k)}
 }
-export function validateRecords(records,subject){if(!Array.isArray(records)||records.length>2000)throw Error('Use an array of up to 2,000 passages.');const ids=new Set();return records.map(r=>{if(!SUBJECTS.slice(0,3).includes(r.subject)||subject&&r.subject!==subject||typeof r.title!=='string'||typeof r.text!=='string'||!r.title.trim()||r.text.trim().length<20||r.text.length>12000||typeof r.source!=='string'||typeof r.license!=='string'||!r.license.trim())throw Error('Each passage needs subject, title, text, source and license.');let id=String(r.id||'').trim();if(!id||ids.has(id))throw Error('Passage IDs must be unique.');ids.add(id);return {id,subject:r.subject,title:r.title.slice(0,200),text:r.text,source:r.source.slice(0,500),license:r.license.slice(0,200),origin:'User-authorized import'}})}
+export function validateRecords(records,subject){if(!Array.isArray(records)||records.length>2000)throw Error('Use an array of up to 2,000 passages.');const ids=new Set();return records.map(r=>{if(!SUBJECTS.slice(0,3).includes(r.subject)||subject&&r.subject!==subject||typeof r.title!=='string'||typeof r.text!=='string'||!r.title.trim()||r.text.trim().length<20||r.text.length>12000||typeof r.source!=='string'||typeof r.license!=='string'||!r.license.trim())throw Error('Each passage needs subject, title, text, source and license.');let id=String(r.id||'').trim();if(!id||ids.has(id))throw Error('Passage IDs must be unique.');ids.add(id);return {id,grade:Number.isInteger(+r.grade)&&+r.grade>=6&&+r.grade<=12?+r.grade:undefined,book:typeof r.book==='string'?r.book.slice(0,150):undefined,chapter:Number(r.chapter)||undefined,subject:r.subject,title:r.title.slice(0,200),text:r.text,source:r.source.slice(0,500),license:r.license.slice(0,200),origin:'User-authorized import'}})}
 function splitSentences(s){return String(s).split(/(?<=[.!?])\s+|\n+/).map(x=>x.trim()).filter(Boolean)}
 const numbers=s=>set(tokens(s).filter(w=>/^\d/.test(w))),negative=s=>tokens(s).some(w=>['not','never','no','without','neither','nor','none','false','prohibit'].includes(w))&&!/\bnot only\b/i.test(s);
 const antonyms=[['increase','decrease'],['higher','lower'],['north','south'],['east','west'],['before','after'],['wet','dry'],['renewable','nonrenewable'],['independent','dependent'],['nonviolent','violent'],['support','oppose'],['shortterm','longterm'],['equal','unequal'],['above','subject'],['perunitarea','perperson']];
@@ -117,18 +117,32 @@ export function fitWriting(rows){let w=Array(9).fill(0),b=0,design=rows.map(([s,
 export function assessWriting(answer,model){let f=writingFeatures(answer),p=1/(1+Math.exp(-(model.b+sum(f.map((v,i)=>v*model.w[i]))))),warnings=[];if(f[0]>.15)warnings.push('Check sentence-start capitalization.');if(f[1]>.15)warnings.push('Check sentence-ending punctuation.');if(f[2]>.02)warnings.push('Repeated adjacent words detected.');if(f[3]>.02)warnings.push('Possible subject–verb agreement error.');if(f[4]>.02)warnings.push('Check repeated punctuation.');if(f[5]>.5)warnings.push('Very short fragments; check whether complete reasoning was requested.');
  let sentences=splitSentences(answer),paragraphs=answer.trim().split(/\n\s*\n/).filter(Boolean),structure={sentences:sentences.length,paragraphs:paragraphs.length,connectors:f[7]>0,advice:sentences.length>2&&!f[7]?'For longer explanations, connect reasons and conclusions explicitly.':'Structure depends on the question and the required answer length.'};
  return {quality:p,estimated:Math.round(p*100),warnings,structure,scope:'Small classifier trained on synthetic writing errors; not a validated grammar examiner.'}}
-export function makeRubric(question,index,subject){return index.retrieve(subject,question,3).flatMap(r=>splitSentences(r.text).map(text=>({text,weight:1,source:r.id,rank:compare(question,text).coverage}))).sort((a,b)=>b.rank-a.rank).slice(0,3).map(({rank,...c})=>c)}
+export function evidenceFor(question,index,subject,grade=null){
+ const hits=index.retrieve(subject,question,8,grade);
+ if(!hits.length)return [];
+ const min=Math.min(2,uniq(terms(question)).length);
+ return hits.filter(r=>r.matched>=min&&r.coverage>=.17&&r.score>=hits[0].score*.46).slice(0,5)
+}
+export function makeRubric(question,index,subject,grade=null){
+ const [best]=evidenceFor(question,index,subject,grade);
+ if(!best)return [];
+ const specified=Number(question.match(/\b(\d{1,2})\s*(?:marks?|points?)\b/i)?.[1]||0);
+ const facts=best.points||splitSentences(best.text);
+ let count=Math.min(12,specified||3);
+ if(specified>12||specified>facts.length)return [];
+ return facts.slice(0,count).map(text=>({text,weight:1,source:best.id}))
+}
 export function gradeSocial(input,index,router,writingModel){const subject=input.subject;
  if(!SUBJECTS.slice(0,3).includes(subject))throw Error('Select History, Geography or Civics before grading.');
  if(!input.question.trim()||!input.answer.trim()||!input.criteria.length)throw Error('Enter a question, transcript and confirmed rubric.');
- let retrieved=index.retrieve(subject,input.question,5),sentences=answerClauses(input.answer),passages=[...sentences,input.answer],items=input.criteria.map(c=>{
+ let retrieved=evidenceFor(input.question,index,subject,input.grade),sentences=answerClauses(input.answer),passages=[...sentences,input.answer],items=input.criteria.map(c=>{
  let refs=c.text.split('\n').map(s=>s.trim()).filter(Boolean),weight=Number(c.weight);if(!refs.length||!Number.isFinite(weight)||weight<=0||weight>100)throw Error('Invalid rubric criterion.');
  let candidates=refs.flatMap(ref=>{let atom=terms(ref).length<=6||/\b(renewable|nonrenewable|non-renewable|short-term|long-term|legislature|executive|judiciary|courts?)\b/i.test(ref);let scoped=atom&&sentences.length>1?sentences:passages;return scoped.map(evidence=>({...compare(ref,evidence,input.question,input.answer),ref,evidence}))}).map(c=>({...c,decision:rubricLabel(c)})).sort((a,b)=>b.decision-a.decision||b.coverage-a.coverage||a.evidence.length-b.evidence.length);
  let best=candidates[0];
  // A contradiction in a matching local clause is not washed out by credit from another clause.
  const localConflict=candidates.some(x=>x.ref===best.ref&&x.contradiction&&!x.unrelated&&(x.coverage>=.4||x.wrongRole)&&x.evidence!==input.answer);
  const fullConflict=candidates.some(x=>x.ref===best.ref&&x.evidence===input.answer&&x.contradiction&&sentences.length===1);
- let sources=index.retrieve(subject,input.question+' '+best.ref,4),grounded=sources.some(s=>compare(best.ref,s.text).coverage>=.4);
+ let sources=index.retrieve(subject,input.question+' '+best.ref,4,input.grade),grounded=sources.some(s=>compare(best.ref,s.text).coverage>=.4);
  let contradiction=localConflict||fullConflict||best.contradiction,label=contradiction?0:best.decision;
  let flags=[];if(!grounded)flags.push('Criterion not well supported by retrieved knowledge');if(contradiction)flags.push('Potential contradiction or numeric mismatch');if(label===1)flags.push('Check incomplete concept');if(refs.length>1)flags.push('Teacher-provided alternate formulations');
  // Never award marks for a conflicting rubric quotation alone: review flags are explicit.

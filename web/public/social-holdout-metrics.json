@@ -12,7 +12,7 @@
         "answer": "Brick-lined drains and streets were carefully arranged.",
         "actual": "history",
         "correct": true,
-        "confidence": 0.7778414481956583
+        "confidence": 0.6886408097600291
       },
       {
         "expected": "history",
@@ -20,7 +20,7 @@
         "answer": "Archaeologists examine artifacts and seals.",
         "actual": "history",
         "correct": true,
-        "confidence": 0.9633963173296359
+        "confidence": 0.9803455323323109
       },
       {
         "expected": "history",
@@ -52,7 +52,7 @@
         "answer": "Territory expanded and nobles were appointed.",
         "actual": "history",
         "correct": true,
-        "confidence": 0.9997765381507987
+        "confidence": 0.9996478929903545
       },
       {
         "expected": "history",
@@ -68,7 +68,7 @@
         "answer": "Ports linked merchants in the Indian Ocean.",
         "actual": "history",
         "correct": true,
-        "confidence": 0.9967496864620768
+        "confidence": 0.9950393924376524
       },
       {
         "expected": "history",
@@ -100,7 +100,7 @@
         "answer": "Fortified positions strengthened regional power.",
         "actual": "history",
         "correct": true,
-        "confidence": 0.9992900310214864
+        "confidence": 0.9991254785544545
       },
       {
         "expected": "geography",
@@ -164,7 +164,7 @@
         "answer": "They slow surface runoff and protect topsoil.",
         "actual": "geography",
         "correct": true,
-        "confidence": 0.9995337343185811
+        "confidence": 0.999347385605875
       },
       {
         "expected": "geography",
@@ -172,7 +172,7 @@
         "answer": "Number of inhabitants per unit area.",
         "actual": "geography",
         "correct": true,
-        "confidence": 0.9881623244393472
+        "confidence": 0.9681318853151493
       },
       {
         "expected": "geography",
@@ -236,7 +236,7 @@
         "answer": "The law applies to every person.",
         "actual": "civics",
         "correct": true,
-        "confidence": 0.9997849861974358
+        "confidence": 0.9996887580764333
       },
       {
         "expected": "civics",
@@ -244,7 +244,7 @@
         "answer": "Citizens choose elected representatives.",
         "actual": "civics",
         "correct": true,
-        "confidence": 0.9991857013119968
+        "confidence": 0.9994441051983588
       },
       {
         "expected": "civics",
@@ -276,7 +276,7 @@
         "answer": "The ministers answer to the Lok Sabha.",
         "actual": "civics",
         "correct": true,
-        "confidence": 0.963509132256138
+        "confidence": 0.9831629941404012
       },
       {
         "expected": "civics",
@@ -284,7 +284,7 @@
         "answer": "Authority is divided between Union and States.",
         "actual": "civics",
         "correct": true,
-        "confidence": 0.9968687987849336
+        "confidence": 0.9944571782490196
       },
       {
         "expected": "civics",
