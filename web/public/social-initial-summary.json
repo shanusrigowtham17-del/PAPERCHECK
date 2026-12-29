@@ -1,0 +1,30 @@
+{
+  "expanded": {
+    "routing": {
+      "n": 48,
+      "matches": 47,
+      "accuracy": 0.9791666666666666
+    },
+    "rubric": {
+      "n": 88,
+      "matches": 70,
+      "accuracy": 0.7954545454545454,
+      "mae": 0.19318181818181818
+    },
+    "fixtureSha256": "e0cf2506fc84a3f5ce1d37aa9aef69bf475f178186a65ba0bfa1fd411c75b52e"
+  },
+  "final": {
+    "routing": {
+      "n": 32,
+      "matches": 30,
+      "accuracy": 0.9375
+    },
+    "rubric": {
+      "n": 54,
+      "matches": 40,
+      "accuracy": 0.7407407407407407,
+      "mae": 0.2777777777777778
+    },
+    "fixtureSha256": "759b96c8389e94a05985acf3ffd5353f8bd5b9323165f0b73e7e4223bc3ccd91"
+  }
+}

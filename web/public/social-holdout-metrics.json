@@ -1,0 +1,2958 @@
+{
+  "scope": "Author-designed synthetic development retest. Known challenge errors informed improvements; not independent teacher-graded data.",
+  "fixtureSha256": "e0cf2506fc84a3f5ce1d37aa9aef69bf475f178186a65ba0bfa1fd411c75b52e",
+  "routing": {
+    "n": 48,
+    "matches": 48,
+    "accuracy": 1,
+    "rows": [
+      {
+        "expected": "history",
+        "question": "Which details of Harappan drainage indicate town planning?",
+        "answer": "Brick-lined drains and streets were carefully arranged.",
+        "actual": "history",
+        "correct": true,
+        "confidence": 0.7778414481956583
+      },
+      {
+        "expected": "history",
+        "question": "What kinds of sources reveal early Indian societies?",
+        "answer": "Archaeologists examine artifacts and seals.",
+        "actual": "history",
+        "correct": true,
+        "confidence": 0.9633963173296359
+      },
+      {
+        "expected": "history",
+        "question": "Who founded the Mauryan dynasty?",
+        "answer": "Chandragupta established a large kingdom.",
+        "actual": "history",
+        "correct": true,
+        "confidence": 0.9971402753123652
+      },
+      {
+        "expected": "history",
+        "question": "What was dhamma in ancient India?",
+        "answer": "Ashoka encouraged moral behaviour.",
+        "actual": "history",
+        "correct": true,
+        "confidence": 0.9921560365626967
+      },
+      {
+        "expected": "history",
+        "question": "Describe the contribution of the Gupta age to learning.",
+        "answer": "Literature, mathematics and astronomy flourished.",
+        "actual": "history",
+        "correct": true,
+        "confidence": 0.9892935209214361
+      },
+      {
+        "expected": "history",
+        "question": "How was Mughal power extended under Akbar?",
+        "answer": "Territory expanded and nobles were appointed.",
+        "actual": "history",
+        "correct": true,
+        "confidence": 0.9997765381507987
+      },
+      {
+        "expected": "history",
+        "question": "Explain why the Delhi Sultanate matters in medieval India.",
+        "answer": "It shaped administration and architecture.",
+        "actual": "history",
+        "correct": true,
+        "confidence": 0.9918741290369028
+      },
+      {
+        "expected": "history",
+        "question": "Why were Indian textiles important to overseas traders?",
+        "answer": "Ports linked merchants in the Indian Ocean.",
+        "actual": "history",
+        "correct": true,
+        "confidence": 0.9967496864620768
+      },
+      {
+        "expected": "history",
+        "question": "What happened to Company rule following the 1857 uprising?",
+        "answer": "The British Crown took over.",
+        "actual": "history",
+        "correct": true,
+        "confidence": 0.9985739552496331
+      },
+      {
+        "expected": "history",
+        "question": "Why did people join the Salt March?",
+        "answer": "They protested an unjust colonial law.",
+        "actual": "history",
+        "correct": true,
+        "confidence": 0.8156318876810101
+      },
+      {
+        "expected": "history",
+        "question": "What were the effects of the 1947 division?",
+        "answer": "Many families migrated across new borders.",
+        "actual": "history",
+        "correct": true,
+        "confidence": 0.4373356988098188
+      },
+      {
+        "expected": "history",
+        "question": "How did Shivaji's forts support Maratha rule?",
+        "answer": "Fortified positions strengthened regional power.",
+        "actual": "history",
+        "correct": true,
+        "confidence": 0.9992900310214864
+      },
+      {
+        "expected": "geography",
+        "question": "Why does the Deccan have rugged relief?",
+        "answer": "Its plateau consists of old rocks.",
+        "actual": "geography",
+        "correct": true,
+        "confidence": 0.9657455382792963
+      },
+      {
+        "expected": "geography",
+        "question": "What causes a rain-shadow region?",
+        "answer": "Mountains force moist air upward.",
+        "actual": "geography",
+        "correct": true,
+        "confidence": 0.9981569085082359
+      },
+      {
+        "expected": "geography",
+        "question": "Distinguish the weather of a day from a region's climate.",
+        "answer": "Climate concerns long-term patterns.",
+        "actual": "geography",
+        "correct": true,
+        "confidence": 0.9960695364256734
+      },
+      {
+        "expected": "geography",
+        "question": "What makes a delta grow near a river mouth?",
+        "answer": "Deposition of carried material builds land.",
+        "actual": "geography",
+        "correct": true,
+        "confidence": 0.9925149650314863
+      },
+      {
+        "expected": "geography",
+        "question": "Why are floods common in some drainage basins?",
+        "answer": "Rivers overflow when their capacity is exceeded.",
+        "actual": "geography",
+        "correct": true,
+        "confidence": 0.996200985126941
+      },
+      {
+        "expected": "geography",
+        "question": "How does water enter an underground aquifer?",
+        "answer": "It seeps through soil and rock.",
+        "actual": "geography",
+        "correct": true,
+        "confidence": 0.9962008461508138
+      },
+      {
+        "expected": "geography",
+        "question": "What is a renewable energy source?",
+        "answer": "Wind and sunlight replenish naturally.",
+        "actual": "geography",
+        "correct": true,
+        "confidence": 0.9875259453074583
+      },
+      {
+        "expected": "geography",
+        "question": "Why do contour farms reduce erosion?",
+        "answer": "They slow surface runoff and protect topsoil.",
+        "actual": "geography",
+        "correct": true,
+        "confidence": 0.9995337343185811
+      },
+      {
+        "expected": "geography",
+        "question": "How is population density measured?",
+        "answer": "Number of inhabitants per unit area.",
+        "actual": "geography",
+        "correct": true,
+        "confidence": 0.9881623244393472
+      },
+      {
+        "expected": "geography",
+        "question": "How does relief affect human settlement?",
+        "answer": "Flat land is easier to farm and build on.",
+        "actual": "geography",
+        "correct": true,
+        "confidence": 0.993442755547172
+      },
+      {
+        "expected": "geography",
+        "question": "Why are there seasonal winds over India?",
+        "answer": "Land and sea heat differently.",
+        "actual": "geography",
+        "correct": true,
+        "confidence": 0.9975216967085984
+      },
+      {
+        "expected": "geography",
+        "question": "What is the purpose of latitude and longitude?",
+        "answer": "They give a location on the globe.",
+        "actual": "geography",
+        "correct": true,
+        "confidence": 0.9965367985366639
+      },
+      {
+        "expected": "civics",
+        "question": "Who is responsible for implementing legislation?",
+        "answer": "The executive carries out laws.",
+        "actual": "civics",
+        "correct": true,
+        "confidence": 0.9981802187475731
+      },
+      {
+        "expected": "civics",
+        "question": "Why do independent courts matter in a democracy?",
+        "answer": "They make impartial judgments.",
+        "actual": "civics",
+        "correct": true,
+        "confidence": 0.9990465620138698
+      },
+      {
+        "expected": "civics",
+        "question": "What is the meaning of secular government?",
+        "answer": "People are free to follow their religion.",
+        "actual": "civics",
+        "correct": true,
+        "confidence": 0.9865255987166665
+      },
+      {
+        "expected": "civics",
+        "question": "How are municipal services managed?",
+        "answer": "Urban local governments provide roads and sanitation.",
+        "actual": "civics",
+        "correct": true,
+        "confidence": 0.9807671929215012
+      },
+      {
+        "expected": "civics",
+        "question": "Why is equality before the law important?",
+        "answer": "The law applies to every person.",
+        "actual": "civics",
+        "correct": true,
+        "confidence": 0.9997849861974358
+      },
+      {
+        "expected": "civics",
+        "question": "Why is voting an essential democratic right?",
+        "answer": "Citizens choose elected representatives.",
+        "actual": "civics",
+        "correct": true,
+        "confidence": 0.9991857013119968
+      },
+      {
+        "expected": "civics",
+        "question": "Describe one function of Parliament.",
+        "answer": "It debates and passes legislation.",
+        "actual": "civics",
+        "correct": true,
+        "confidence": 0.9377912897598077
+      },
+      {
+        "expected": "civics",
+        "question": "What is the distinction between fundamental rights and directive principles?",
+        "answer": "Rights are enforceable whereas the principles guide policy.",
+        "actual": "civics",
+        "correct": true,
+        "confidence": 0.9999892483653119
+      },
+      {
+        "expected": "civics",
+        "question": "How does the Panchayat represent a village?",
+        "answer": "Local elected members handle village needs.",
+        "actual": "civics",
+        "correct": true,
+        "confidence": 0.9804051506527677
+      },
+      {
+        "expected": "civics",
+        "question": "What is meant by collective ministerial responsibility?",
+        "answer": "The ministers answer to the Lok Sabha.",
+        "actual": "civics",
+        "correct": true,
+        "confidence": 0.963509132256138
+      },
+      {
+        "expected": "civics",
+        "question": "How does federal government share power?",
+        "answer": "Authority is divided between Union and States.",
+        "actual": "civics",
+        "correct": true,
+        "confidence": 0.9968687987849336
+      },
+      {
+        "expected": "civics",
+        "question": "How can the Constitution limit an arbitrary government action?",
+        "answer": "Courts enforce constitutional limits.",
+        "actual": "civics",
+        "correct": true,
+        "confidence": 0.9994289676820384
+      },
+      {
+        "expected": "other",
+        "question": "Explain the symbolic imagery in the poem.",
+        "answer": "The bird represents hope.",
+        "actual": "other",
+        "correct": true,
+        "confidence": 0.9995381715471202
+      },
+      {
+        "expected": "other",
+        "question": "Calculate the mean of five measurements.",
+        "answer": "Add them and divide by five.",
+        "actual": "other",
+        "correct": true,
+        "confidence": 0.8499087285498527
+      },
+      {
+        "expected": "other",
+        "question": "How does a lever magnify force?",
+        "answer": "The distance from the pivot determines mechanical advantage.",
+        "actual": "other",
+        "correct": true,
+        "confidence": 0.9989227905575712
+      },
+      {
+        "expected": "other",
+        "question": "Write an imaginary dialogue between two friends.",
+        "answer": "They talk about their holidays.",
+        "actual": "other",
+        "correct": true,
+        "confidence": 0.25301338687362396
+      },
+      {
+        "expected": "other",
+        "question": "Explain the chemical reaction of an acid with a base.",
+        "answer": "Neutralization forms a salt and water.",
+        "actual": "other",
+        "correct": true,
+        "confidence": 0.99605044541326
+      },
+      {
+        "expected": "other",
+        "question": "What is the role of chlorophyll in photosynthesis?",
+        "answer": "It absorbs light energy.",
+        "actual": "other",
+        "correct": true,
+        "confidence": 0.9962835039203235
+      },
+      {
+        "expected": "other",
+        "question": "Solve for x in 3x+6=18.",
+        "answer": "x equals four.",
+        "actual": "other",
+        "correct": true,
+        "confidence": 0.7046201846257314
+      },
+      {
+        "expected": "other",
+        "question": "What is a computer operating system?",
+        "answer": "It manages memory and processes.",
+        "actual": "other",
+        "correct": true,
+        "confidence": 0.9994411325357948
+      },
+      {
+        "expected": "other",
+        "question": "Describe the narrative perspective of a story.",
+        "answer": "The narrator uses first-person voice.",
+        "actual": "other",
+        "correct": true,
+        "confidence": 0.9835357275871802
+      },
+      {
+        "expected": "other",
+        "question": "Explain the difference between series and parallel electrical circuits.",
+        "answer": "The current has different paths.",
+        "actual": "other",
+        "correct": true,
+        "confidence": 0.998617637637015
+      },
+      {
+        "expected": "other",
+        "question": "What does a noun do in a sentence?",
+        "answer": "It names a person, place or thing.",
+        "actual": "other",
+        "correct": true,
+        "confidence": 0.9895455423471062
+      },
+      {
+        "expected": "other",
+        "question": "Calculate the pressure exerted by a force on a surface.",
+        "answer": "Pressure equals force divided by area.",
+        "actual": "other",
+        "correct": true,
+        "confidence": 0.8769115635297678
+      }
+    ]
+  },
+  "rubric": {
+    "n": 88,
+    "matches": 86,
+    "accuracy": 0.9772727272727273,
+    "mae": 0.03409090909090909,
+    "rows": [
+      {
+        "subject": "history",
+        "question": "What were the typical features of an Indus settlement?",
+        "answer": "The Indus towns had carefully arranged roads and drains.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Indus cities had planned streets and drainage systems.",
+            "coverage": 0.8333333333333334,
+            "marks": 2,
+            "matched": [
+              "indu",
+              "settlement",
+              "plan",
+              "street",
+              "drain"
+            ],
+            "missing": [
+              "system"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "What were the typical features of an Indus settlement?",
+        "answer": "They had planned streets.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Indus cities had planned streets and drainage systems.",
+            "coverage": 0.6666666666666666,
+            "marks": 1,
+            "matched": [
+              "indu",
+              "settlement",
+              "plan",
+              "street"
+            ],
+            "missing": [
+              "drain",
+              "system"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "What were the typical features of an Indus settlement?",
+        "answer": "Their streets were not planned and they had no drains.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Indus cities had planned streets and drainage systems.",
+            "coverage": 0.5,
+            "marks": 0,
+            "matched": [
+              "plan",
+              "street",
+              "drain"
+            ],
+            "missing": [
+              "indu",
+              "settlement",
+              "system"
+            ],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "What were the typical features of an Indus settlement?",
+        "answer": "Indus settlements grew crops.",
+        "expected": 0,
+        "actual": 1,
+        "exact": false,
+        "criteria": [
+          {
+            "reference": "Indus cities had planned streets and drainage systems.",
+            "coverage": 0.3333333333333333,
+            "marks": 1,
+            "matched": [
+              "indu",
+              "settlement"
+            ],
+            "missing": [
+              "plan",
+              "street",
+              "drain",
+              "system"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "What made maritime trade important for Gujarat?",
+        "answer": "Ports in Gujarat linked Indian traders with foreign commerce.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Gujarat's ports connected Indian merchants to overseas trade networks.",
+            "coverage": 0.8333333333333334,
+            "marks": 2,
+            "matched": [
+              "gujarat",
+              "port",
+              "indian",
+              "trad",
+              "oversea"
+            ],
+            "missing": [
+              "network"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "What made maritime trade important for Gujarat?",
+        "answer": "Gujarat had ports.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Gujarat's ports connected Indian merchants to overseas trade networks.",
+            "coverage": 0.3333333333333333,
+            "marks": 1,
+            "matched": [
+              "gujarat",
+              "port"
+            ],
+            "missing": [
+              "network",
+              "indian",
+              "trad",
+              "oversea"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "What made maritime trade important for Gujarat?",
+        "answer": "Gujarat's ports had no connection to overseas trade.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Gujarat's ports connected Indian merchants to overseas trade networks.",
+            "coverage": 0.8333333333333334,
+            "marks": 0,
+            "matched": [
+              "gujarat",
+              "port",
+              "network",
+              "trad",
+              "oversea"
+            ],
+            "missing": [
+              "indian"
+            ],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "What made maritime trade important for Gujarat?",
+        "answer": "The Mughal emperor lived in northern India.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Gujarat's ports connected Indian merchants to overseas trade networks.",
+            "coverage": 0.16666666666666666,
+            "marks": 0,
+            "matched": [
+              "indian"
+            ],
+            "missing": [
+              "gujarat",
+              "port",
+              "network",
+              "trad",
+              "oversea"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "What change followed the uprising of 1857?",
+        "answer": "In 1858 the Crown took over from the East India Company.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "In 1858 British Crown rule replaced East India Company rule.",
+            "coverage": 0.8,
+            "marks": 2,
+            "matched": [
+              "1858",
+              "crown",
+              "replac",
+              "eastindiacompany"
+            ],
+            "missing": [
+              "power"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "What change followed the uprising of 1857?",
+        "answer": "The Company lost power.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "In 1858 British Crown rule replaced East India Company rule.",
+            "coverage": 0.4,
+            "marks": 1,
+            "matched": [
+              "power",
+              "eastindiacompany"
+            ],
+            "missing": [
+              "1858",
+              "crown",
+              "replac"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "What change followed the uprising of 1857?",
+        "answer": "The Crown took over Company rule in 1758.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "In 1858 British Crown rule replaced East India Company rule.",
+            "coverage": 0.8,
+            "marks": 0,
+            "matched": [
+              "crown",
+              "power",
+              "replac",
+              "eastindiacompany"
+            ],
+            "missing": [
+              "1858"
+            ],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "What change followed the uprising of 1857?",
+        "answer": "The Crown was replaced by Company rule in 1858.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "In 1858 British Crown rule replaced East India Company rule.",
+            "coverage": 1,
+            "marks": 0,
+            "matched": [
+              "1858",
+              "crown",
+              "power",
+              "replac",
+              "eastindiacompany"
+            ],
+            "missing": [],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "What did Gandhi advocate?",
+        "answer": "Gandhi encouraged peaceful protest against colonial government.",
+        "expected": 2,
+        "actual": 0,
+        "exact": false,
+        "criteria": [
+          {
+            "reference": "Gandhi promoted nonviolent resistance against colonial rule.",
+            "coverage": 0.8571428571428571,
+            "marks": 0,
+            "matched": [
+              "gandhi",
+              "promot",
+              "nonviolent",
+              "resistanc",
+              "against",
+              "colonial"
+            ],
+            "missing": [
+              "power"
+            ],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "What did Gandhi advocate?",
+        "answer": "He opposed colonial rule.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Gandhi promoted nonviolent resistance against colonial rule.",
+            "coverage": 0.7142857142857143,
+            "marks": 1,
+            "matched": [
+              "gandhi",
+              "promot",
+              "resistanc",
+              "colonial",
+              "power"
+            ],
+            "missing": [
+              "nonviolent",
+              "against"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "What did Gandhi advocate?",
+        "answer": "Gandhi did not support nonviolent resistance.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Gandhi promoted nonviolent resistance against colonial rule.",
+            "coverage": 0.5714285714285714,
+            "marks": 0,
+            "matched": [
+              "gandhi",
+              "promot",
+              "nonviolent",
+              "resistanc"
+            ],
+            "missing": [
+              "against",
+              "colonial",
+              "power"
+            ],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "What did Gandhi advocate?",
+        "answer": "Gandhi advocated violent resistance.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Gandhi promoted nonviolent resistance against colonial rule.",
+            "coverage": 0.42857142857142855,
+            "marks": 0,
+            "matched": [
+              "gandhi",
+              "promot",
+              "resistanc"
+            ],
+            "missing": [
+              "nonviolent",
+              "against",
+              "colonial",
+              "power"
+            ],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "How do historians interpret ancient events?",
+        "answer": "Historians study edicts and archaeological remains.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Historians examine inscriptions and archaeological evidence.",
+            "coverage": 0.8,
+            "marks": 2,
+            "matched": [
+              "historian",
+              "study",
+              "inscription",
+              "archaeological"
+            ],
+            "missing": [
+              "evidenc"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "How do historians interpret ancient events?",
+        "answer": "They study inscriptions.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Historians examine inscriptions and archaeological evidence.",
+            "coverage": 0.6,
+            "marks": 1,
+            "matched": [
+              "historian",
+              "study",
+              "inscription"
+            ],
+            "missing": [
+              "archaeological",
+              "evidenc"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "How do historians interpret ancient events?",
+        "answer": "Historians never examine inscriptions or archaeological evidence.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Historians examine inscriptions and archaeological evidence.",
+            "coverage": 1,
+            "marks": 0,
+            "matched": [
+              "historian",
+              "study",
+              "inscription",
+              "archaeological",
+              "evidenc"
+            ],
+            "missing": [],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "How do historians interpret ancient events?",
+        "answer": "The weather is pleasant.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Historians examine inscriptions and archaeological evidence.",
+            "coverage": 0,
+            "marks": 0,
+            "matched": [],
+            "missing": [
+              "historian",
+              "study",
+              "inscription",
+              "archaeological",
+              "evidenc"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "Describe developments during the Gupta age.",
+        "answer": "Literary works and mathematical learning advanced in the Gupta era.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Literature and mathematics developed during the Gupta period.",
+            "coverage": 1,
+            "marks": 2,
+            "matched": [
+              "literatur",
+              "mathematic",
+              "develop",
+              "gupta",
+              "period"
+            ],
+            "missing": [],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "Describe developments during the Gupta age.",
+        "answer": "Mathematics developed.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Literature and mathematics developed during the Gupta period.",
+            "coverage": 0.4,
+            "marks": 1,
+            "matched": [
+              "mathematic",
+              "develop"
+            ],
+            "missing": [
+              "literatur",
+              "gupta",
+              "period"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "Describe developments during the Gupta age.",
+        "answer": "Literature and mathematics did not develop in this period.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Literature and mathematics developed during the Gupta period.",
+            "coverage": 0.2,
+            "marks": 0,
+            "matched": [
+              "literatur"
+            ],
+            "missing": [
+              "mathematic",
+              "develop",
+              "gupta",
+              "period"
+            ],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "Describe developments during the Gupta age.",
+        "answer": "The Himalayas contain glaciers.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Literature and mathematics developed during the Gupta period.",
+            "coverage": 0,
+            "marks": 0,
+            "matched": [],
+            "missing": [
+              "literatur",
+              "mathematic",
+              "develop",
+              "gupta",
+              "period"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "What did independence and Partition cause?",
+        "answer": "India gained freedom in 1947. Partition caused migration.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "India became independent in 1947.",
+            "coverage": 1,
+            "marks": 1,
+            "matched": [
+              "india",
+              "chang",
+              "independenc",
+              "1947"
+            ],
+            "missing": [],
+            "flags": []
+          },
+          {
+            "reference": "Partition led to migration.",
+            "coverage": 1,
+            "marks": 1,
+            "matched": [
+              "partition",
+              "lead",
+              "migrat"
+            ],
+            "missing": [],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "What did independence and Partition cause?",
+        "answer": "India gained freedom in 1947.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "India became independent in 1947.",
+            "coverage": 1,
+            "marks": 1,
+            "matched": [
+              "india",
+              "chang",
+              "independenc",
+              "1947"
+            ],
+            "missing": [],
+            "flags": []
+          },
+          {
+            "reference": "Partition led to migration.",
+            "coverage": 0,
+            "marks": 0,
+            "matched": [],
+            "missing": [
+              "partition",
+              "lead",
+              "migrat"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "What did independence and Partition cause?",
+        "answer": "India became independent in 1897 and Partition did not cause migration.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "India became independent in 1947.",
+            "coverage": 0.75,
+            "marks": 0,
+            "matched": [
+              "india",
+              "chang",
+              "independenc"
+            ],
+            "missing": [
+              "1947"
+            ],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          },
+          {
+            "reference": "Partition led to migration.",
+            "coverage": 1,
+            "marks": 0,
+            "matched": [
+              "partition",
+              "lead",
+              "migrat"
+            ],
+            "missing": [],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "What did independence and Partition cause?",
+        "answer": "Partition caused migration.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "India became independent in 1947.",
+            "coverage": 0,
+            "marks": 0,
+            "matched": [],
+            "missing": [
+              "india",
+              "chang",
+              "independenc",
+              "1947"
+            ],
+            "flags": []
+          },
+          {
+            "reference": "Partition led to migration.",
+            "coverage": 1,
+            "marks": 1,
+            "matched": [
+              "partition",
+              "lead",
+              "migrat"
+            ],
+            "missing": [],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "Explain the difference between weather and climate.",
+        "answer": "Weather describes short-term atmospheric conditions. Climate describes long-term atmospheric patterns.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Weather means short-term atmospheric conditions.",
+            "coverage": 1,
+            "marks": 1,
+            "matched": [
+              "weather",
+              "shortterm",
+              "atmospheric",
+              "condition"
+            ],
+            "missing": [],
+            "flags": []
+          },
+          {
+            "reference": "Climate means long-term atmospheric patterns.",
+            "coverage": 1,
+            "marks": 1,
+            "matched": [
+              "climat",
+              "longterm",
+              "atmospheric",
+              "condition"
+            ],
+            "missing": [],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "Explain the difference between weather and climate.",
+        "answer": "Weather means daily atmospheric conditions.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Weather means short-term atmospheric conditions.",
+            "coverage": 1,
+            "marks": 1,
+            "matched": [
+              "weather",
+              "shortterm",
+              "atmospheric",
+              "condition"
+            ],
+            "missing": [],
+            "flags": []
+          },
+          {
+            "reference": "Climate means long-term atmospheric patterns.",
+            "coverage": 0.5,
+            "marks": 0,
+            "matched": [
+              "atmospheric",
+              "condition"
+            ],
+            "missing": [
+              "climat",
+              "longterm"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "Explain the difference between weather and climate.",
+        "answer": "Weather is long-term and climate is short-term.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Weather means short-term atmospheric conditions.",
+            "coverage": 0.25,
+            "marks": 0,
+            "matched": [
+              "weather"
+            ],
+            "missing": [
+              "shortterm",
+              "atmospheric",
+              "condition"
+            ],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          },
+          {
+            "reference": "Climate means long-term atmospheric patterns.",
+            "coverage": 0.25,
+            "marks": 0,
+            "matched": [
+              "longterm"
+            ],
+            "missing": [
+              "climat",
+              "atmospheric",
+              "condition"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "Explain the difference between weather and climate.",
+        "answer": "Climate describes long-term atmospheric patterns.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Weather means short-term atmospheric conditions.",
+            "coverage": 0.5,
+            "marks": 0,
+            "matched": [
+              "atmospheric",
+              "condition"
+            ],
+            "missing": [
+              "weather",
+              "shortterm"
+            ],
+            "flags": []
+          },
+          {
+            "reference": "Climate means long-term atmospheric patterns.",
+            "coverage": 1,
+            "marks": 1,
+            "matched": [
+              "climat",
+              "longterm",
+              "atmospheric",
+              "condition"
+            ],
+            "missing": [],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "Why do Himalayan rivers flow even outside rainy seasons?",
+        "answer": "Snowmelt and melting glaciers feed Himalayan rivers.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Himalayan rivers receive water from melting snow and glaciers.",
+            "coverage": 1,
+            "marks": 2,
+            "matched": [
+              "himalayan",
+              "river",
+              "receiv",
+              "water",
+              "melt",
+              "snow",
+              "glacier"
+            ],
+            "missing": [],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "Why do Himalayan rivers flow even outside rainy seasons?",
+        "answer": "Glaciers provide water.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Himalayan rivers receive water from melting snow and glaciers.",
+            "coverage": 0.42857142857142855,
+            "marks": 1,
+            "matched": [
+              "receiv",
+              "water",
+              "glacier"
+            ],
+            "missing": [
+              "himalayan",
+              "river",
+              "melt",
+              "snow"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "Why do Himalayan rivers flow even outside rainy seasons?",
+        "answer": "Himalayan rivers receive no water from snow or glaciers.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Himalayan rivers receive water from melting snow and glaciers.",
+            "coverage": 0.8571428571428571,
+            "marks": 0,
+            "matched": [
+              "himalayan",
+              "river",
+              "receiv",
+              "water",
+              "snow",
+              "glacier"
+            ],
+            "missing": [
+              "melt"
+            ],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "Why do Himalayan rivers flow even outside rainy seasons?",
+        "answer": "The rivers have bridges.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Himalayan rivers receive water from melting snow and glaciers.",
+            "coverage": 0.14285714285714285,
+            "marks": 0,
+            "matched": [
+              "river"
+            ],
+            "missing": [
+              "himalayan",
+              "receiv",
+              "water",
+              "melt",
+              "snow",
+              "glacier"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "How does groundwater recharge occur?",
+        "answer": "Water seeps into the soil and enters pores in rock.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Water infiltrates soil and fills spaces in rocks.",
+            "coverage": 0.8333333333333334,
+            "marks": 2,
+            "matched": [
+              "water",
+              "infiltrat",
+              "soil",
+              "spac",
+              "rock"
+            ],
+            "missing": [
+              "fill"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "How does groundwater recharge occur?",
+        "answer": "Water seeps into soil.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Water infiltrates soil and fills spaces in rocks.",
+            "coverage": 0.5,
+            "marks": 1,
+            "matched": [
+              "water",
+              "infiltrat",
+              "soil"
+            ],
+            "missing": [
+              "fill",
+              "spac",
+              "rock"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "How does groundwater recharge occur?",
+        "answer": "Water does not infiltrate soil or fill rock spaces.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Water infiltrates soil and fills spaces in rocks.",
+            "coverage": 1,
+            "marks": 0,
+            "matched": [
+              "water",
+              "infiltrat",
+              "soil",
+              "fill",
+              "spac",
+              "rock"
+            ],
+            "missing": [],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "How does groundwater recharge occur?",
+        "answer": "The sky is blue.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Water infiltrates soil and fills spaces in rocks.",
+            "coverage": 0,
+            "marks": 0,
+            "matched": [],
+            "missing": [
+              "water",
+              "infiltrat",
+              "soil",
+              "fill",
+              "spac",
+              "rock"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "How do rivers create deltas?",
+        "answer": "Rivers leave silt at their mouths when the current slows.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Rivers deposit sediment near their mouths as flow energy decreases.",
+            "coverage": 1,
+            "marks": 2,
+            "matched": [
+              "river",
+              "deposit",
+              "alluvium",
+              "mouth",
+              "flow",
+              "decreas"
+            ],
+            "missing": [],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "How do rivers create deltas?",
+        "answer": "Rivers deposit sediment.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Rivers deposit sediment near their mouths as flow energy decreases.",
+            "coverage": 0.5,
+            "marks": 1,
+            "matched": [
+              "river",
+              "deposit",
+              "alluvium"
+            ],
+            "missing": [
+              "mouth",
+              "flow",
+              "decreas"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "How do rivers create deltas?",
+        "answer": "Rivers deposit no sediment near their mouths.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Rivers deposit sediment near their mouths as flow energy decreases.",
+            "coverage": 0.6666666666666666,
+            "marks": 0,
+            "matched": [
+              "river",
+              "deposit",
+              "alluvium",
+              "mouth"
+            ],
+            "missing": [
+              "flow",
+              "decreas"
+            ],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "How do rivers create deltas?",
+        "answer": "Mountains block cold winds.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Rivers deposit sediment near their mouths as flow energy decreases.",
+            "coverage": 0,
+            "marks": 0,
+            "matched": [],
+            "missing": [
+              "river",
+              "deposit",
+              "alluvium",
+              "mouth",
+              "flow",
+              "decreas"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "Why is forest cover important for soil?",
+        "answer": "Trees and plants conserve topsoil by limiting erosion.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Forest vegetation protects soil by reducing erosion.",
+            "coverage": 1,
+            "marks": 2,
+            "matched": [
+              "forest",
+              "vegetation",
+              "conserv",
+              "soil",
+              "decreas",
+              "erosion"
+            ],
+            "missing": [],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "Why is forest cover important for soil?",
+        "answer": "Forests protect soil.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Forest vegetation protects soil by reducing erosion.",
+            "coverage": 0.5,
+            "marks": 1,
+            "matched": [
+              "forest",
+              "conserv",
+              "soil"
+            ],
+            "missing": [
+              "vegetation",
+              "decreas",
+              "erosion"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "Why is forest cover important for soil?",
+        "answer": "Forest vegetation increases soil erosion.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Forest vegetation protects soil by reducing erosion.",
+            "coverage": 0.6666666666666666,
+            "marks": 0,
+            "matched": [
+              "forest",
+              "vegetation",
+              "soil",
+              "erosion"
+            ],
+            "missing": [
+              "conserv",
+              "decreas"
+            ],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "Why is forest cover important for soil?",
+        "answer": "Parliament makes laws.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Forest vegetation protects soil by reducing erosion.",
+            "coverage": 0,
+            "marks": 0,
+            "matched": [],
+            "missing": [
+              "forest",
+              "vegetation",
+              "conserv",
+              "soil",
+              "decreas",
+              "erosion"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "What is population density?",
+        "answer": "It is the number of inhabitants per unit area.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Population density is the number of people per unit area.",
+            "coverage": 1,
+            "marks": 2,
+            "matched": [
+              "peopl",
+              "density",
+              "number",
+              "perunitarea"
+            ],
+            "missing": [],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "What is population density?",
+        "answer": "It counts the people.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Population density is the number of people per unit area.",
+            "coverage": 0.75,
+            "marks": 1,
+            "matched": [
+              "peopl",
+              "density",
+              "number"
+            ],
+            "missing": [
+              "perunitarea"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "What is population density?",
+        "answer": "It is the area per person, not people per area.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Population density is the number of people per unit area.",
+            "coverage": 0.5,
+            "marks": 0,
+            "matched": [
+              "peopl",
+              "density"
+            ],
+            "missing": [
+              "number",
+              "perunitarea"
+            ],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "What is population density?",
+        "answer": "Soil forms in layers.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Population density is the number of people per unit area.",
+            "coverage": 0,
+            "marks": 0,
+            "matched": [],
+            "missing": [
+              "peopl",
+              "density",
+              "number",
+              "perunitarea"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "Compare renewable and non-renewable resources.",
+        "answer": "Sunlight is a renewable resource. Fossil fuels are nonrenewable.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Solar energy is renewable.",
+            "coverage": 1,
+            "marks": 1,
+            "matched": [
+              "solar",
+              "renewabl"
+            ],
+            "missing": [],
+            "flags": []
+          },
+          {
+            "reference": "Fossil fuels are non-renewable.",
+            "coverage": 1,
+            "marks": 1,
+            "matched": [
+              "fossil",
+              "fuel",
+              "nonrenewabl"
+            ],
+            "missing": [],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "Compare renewable and non-renewable resources.",
+        "answer": "Solar power is renewable.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Solar energy is renewable.",
+            "coverage": 1,
+            "marks": 1,
+            "matched": [
+              "solar",
+              "renewabl"
+            ],
+            "missing": [],
+            "flags": []
+          },
+          {
+            "reference": "Fossil fuels are non-renewable.",
+            "coverage": 0,
+            "marks": 0,
+            "matched": [],
+            "missing": [
+              "fossil",
+              "fuel",
+              "nonrenewabl"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "Compare renewable and non-renewable resources.",
+        "answer": "Solar energy is non-renewable and fossil fuels are renewable.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Solar energy is renewable.",
+            "coverage": 0.5,
+            "marks": 0,
+            "matched": [
+              "renewabl"
+            ],
+            "missing": [
+              "solar"
+            ],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          },
+          {
+            "reference": "Fossil fuels are non-renewable.",
+            "coverage": 0.6666666666666666,
+            "marks": 0,
+            "matched": [
+              "fossil",
+              "fuel"
+            ],
+            "missing": [
+              "nonrenewabl"
+            ],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "Compare renewable and non-renewable resources.",
+        "answer": "Fossil fuels are nonrenewable.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Solar energy is renewable.",
+            "coverage": 0,
+            "marks": 0,
+            "matched": [],
+            "missing": [
+              "solar",
+              "renewabl"
+            ],
+            "flags": []
+          },
+          {
+            "reference": "Fossil fuels are non-renewable.",
+            "coverage": 1,
+            "marks": 1,
+            "matched": [
+              "fossil",
+              "fuel",
+              "nonrenewabl"
+            ],
+            "missing": [],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "What is a legislature's role?",
+        "answer": "The legislature passes legislation.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "The legislature makes laws.",
+            "coverage": 1,
+            "marks": 2,
+            "matched": [
+              "legislatur",
+              "make",
+              "law"
+            ],
+            "missing": [],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "What is a legislature's role?",
+        "answer": "It discusses laws.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "The legislature makes laws.",
+            "coverage": 0.6666666666666666,
+            "marks": 1,
+            "matched": [
+              "legislatur",
+              "law"
+            ],
+            "missing": [
+              "make"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "What is a legislature's role?",
+        "answer": "The legislature does not make laws.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "The legislature makes laws.",
+            "coverage": 1,
+            "marks": 0,
+            "matched": [
+              "legislatur",
+              "make",
+              "law"
+            ],
+            "missing": [],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "What is a legislature's role?",
+        "answer": "The judiciary makes laws.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "The legislature makes laws.",
+            "coverage": 0.6666666666666666,
+            "marks": 0,
+            "matched": [
+              "make",
+              "law"
+            ],
+            "missing": [
+              "legislatur"
+            ],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "Why is judicial independence necessary?",
+        "answer": "An independent judiciary can give unbiased decisions.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Independent courts can make impartial judgments.",
+            "coverage": 0.8,
+            "marks": 2,
+            "matched": [
+              "independenc",
+              "court",
+              "impartial",
+              "judgment"
+            ],
+            "missing": [
+              "make"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "Why is judicial independence necessary?",
+        "answer": "Courts should be independent.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Independent courts can make impartial judgments.",
+            "coverage": 0.4,
+            "marks": 1,
+            "matched": [
+              "independenc",
+              "court"
+            ],
+            "missing": [
+              "make",
+              "impartial",
+              "judgment"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "Why is judicial independence necessary?",
+        "answer": "Independent courts cannot make impartial judgments.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Independent courts can make impartial judgments.",
+            "coverage": 1,
+            "marks": 0,
+            "matched": [
+              "independenc",
+              "court",
+              "make",
+              "impartial",
+              "judgment"
+            ],
+            "missing": [],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "Why is judicial independence necessary?",
+        "answer": "Judges should obey the ruling party.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Independent courts can make impartial judgments.",
+            "coverage": 0.2,
+            "marks": 0,
+            "matched": [
+              "judgment"
+            ],
+            "missing": [
+              "independenc",
+              "court",
+              "make",
+              "impartial"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "How do citizens participate in representative democracy?",
+        "answer": "People choose their delegates in elections.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Citizens elect representatives through voting.",
+            "coverage": 1,
+            "marks": 2,
+            "matched": [
+              "peopl",
+              "elect",
+              "representativ"
+            ],
+            "missing": [],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "How do citizens participate in representative democracy?",
+        "answer": "People vote.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Citizens elect representatives through voting.",
+            "coverage": 0.6666666666666666,
+            "marks": 1,
+            "matched": [
+              "peopl",
+              "elect"
+            ],
+            "missing": [
+              "representativ"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "How do citizens participate in representative democracy?",
+        "answer": "Citizens never elect representatives.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Citizens elect representatives through voting.",
+            "coverage": 1,
+            "marks": 0,
+            "matched": [
+              "peopl",
+              "elect",
+              "representativ"
+            ],
+            "missing": [],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "How do citizens participate in representative democracy?",
+        "answer": "The river forms a delta.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Citizens elect representatives through voting.",
+            "coverage": 0,
+            "marks": 0,
+            "matched": [],
+            "missing": [
+              "peopl",
+              "elect",
+              "representativ"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "What does secularism protect?",
+        "answer": "A secular state guarantees religious liberty and freedom of conscience.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Secularism protects freedom of religion and conscience.",
+            "coverage": 0.8,
+            "marks": 2,
+            "matched": [
+              "conserv",
+              "independenc",
+              "religion",
+              "conscienc"
+            ],
+            "missing": [
+              "secularism"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "What does secularism protect?",
+        "answer": "It protects religious freedom.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Secularism protects freedom of religion and conscience.",
+            "coverage": 0.8,
+            "marks": 1,
+            "matched": [
+              "secularism",
+              "conserv",
+              "independenc",
+              "religion"
+            ],
+            "missing": [
+              "conscienc"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "What does secularism protect?",
+        "answer": "Secularism prohibits freedom of religion and conscience.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Secularism protects freedom of religion and conscience.",
+            "coverage": 0.8,
+            "marks": 0,
+            "matched": [
+              "secularism",
+              "independenc",
+              "religion",
+              "conscienc"
+            ],
+            "missing": [
+              "conserv"
+            ],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "What does secularism protect?",
+        "answer": "Government is a single ruler's property.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Secularism protects freedom of religion and conscience.",
+            "coverage": 0,
+            "marks": 0,
+            "matched": [],
+            "missing": [
+              "secularism",
+              "conserv",
+              "independenc",
+              "religion",
+              "conscienc"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "What does local self-government do?",
+        "answer": "Urban municipalities provide sanitation services and maintain streets.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Municipal bodies provide urban sanitation and roads.",
+            "coverage": 0.8333333333333334,
+            "marks": 2,
+            "matched": [
+              "municipal",
+              "receiv",
+              "settlement",
+              "sanitation",
+              "street"
+            ],
+            "missing": [
+              "institution"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "What does local self-government do?",
+        "answer": "Municipalities look after roads.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Municipal bodies provide urban sanitation and roads.",
+            "coverage": 0.3333333333333333,
+            "marks": 1,
+            "matched": [
+              "municipal",
+              "street"
+            ],
+            "missing": [
+              "institution",
+              "receiv",
+              "settlement",
+              "sanitation"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "What does local self-government do?",
+        "answer": "Municipal bodies provide neither sanitation nor roads.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Municipal bodies provide urban sanitation and roads.",
+            "coverage": 0.8333333333333334,
+            "marks": 0,
+            "matched": [
+              "municipal",
+              "institution",
+              "receiv",
+              "sanitation",
+              "street"
+            ],
+            "missing": [
+              "settlement"
+            ],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "What does local self-government do?",
+        "answer": "The Mauryan empire expanded.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Municipal bodies provide urban sanitation and roads.",
+            "coverage": 0,
+            "marks": 0,
+            "matched": [],
+            "missing": [
+              "municipal",
+              "institution",
+              "receiv",
+              "settlement",
+              "sanitation",
+              "street"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "How are the branches of government distinct?",
+        "answer": "The legislature passes legislation, the executive enforces it, and the judiciary interprets it.",
+        "expected": 3,
+        "actual": 3,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Legislatures make laws.",
+            "coverage": 1,
+            "marks": 1,
+            "matched": [
+              "legislatur",
+              "make",
+              "law"
+            ],
+            "missing": [],
+            "flags": []
+          },
+          {
+            "reference": "Executives implement laws.",
+            "coverage": 1,
+            "marks": 1,
+            "matched": [
+              "executiv",
+              "enforc",
+              "law"
+            ],
+            "missing": [],
+            "flags": []
+          },
+          {
+            "reference": "Courts interpret laws.",
+            "coverage": 1,
+            "marks": 1,
+            "matched": [
+              "court",
+              "interpret",
+              "law"
+            ],
+            "missing": [],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "How are the branches of government distinct?",
+        "answer": "The legislature makes laws.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Legislatures make laws.",
+            "coverage": 1,
+            "marks": 1,
+            "matched": [
+              "legislatur",
+              "make",
+              "law"
+            ],
+            "missing": [],
+            "flags": []
+          },
+          {
+            "reference": "Executives implement laws.",
+            "coverage": 0.3333333333333333,
+            "marks": 0,
+            "matched": [
+              "law"
+            ],
+            "missing": [
+              "executiv",
+              "enforc"
+            ],
+            "flags": []
+          },
+          {
+            "reference": "Courts interpret laws.",
+            "coverage": 0.3333333333333333,
+            "marks": 0,
+            "matched": [
+              "law"
+            ],
+            "missing": [
+              "court",
+              "interpret"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "How are the branches of government distinct?",
+        "answer": "The executive makes laws and courts implement laws; legislatures interpret laws.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Legislatures make laws.",
+            "coverage": 0.6666666666666666,
+            "marks": 0,
+            "matched": [
+              "make",
+              "law"
+            ],
+            "missing": [
+              "legislatur"
+            ],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          },
+          {
+            "reference": "Executives implement laws.",
+            "coverage": 0.6666666666666666,
+            "marks": 0,
+            "matched": [
+              "enforc",
+              "law"
+            ],
+            "missing": [
+              "executiv"
+            ],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          },
+          {
+            "reference": "Courts interpret laws.",
+            "coverage": 0.6666666666666666,
+            "marks": 0,
+            "matched": [
+              "court",
+              "law"
+            ],
+            "missing": [
+              "interpret"
+            ],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "How are the branches of government distinct?",
+        "answer": "Courts interpret laws.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Legislatures make laws.",
+            "coverage": 0.3333333333333333,
+            "marks": 0,
+            "matched": [
+              "law"
+            ],
+            "missing": [
+              "legislatur",
+              "make"
+            ],
+            "flags": []
+          },
+          {
+            "reference": "Executives implement laws.",
+            "coverage": 0.3333333333333333,
+            "marks": 0,
+            "matched": [
+              "law"
+            ],
+            "missing": [
+              "executiv",
+              "enforc"
+            ],
+            "flags": []
+          },
+          {
+            "reference": "Courts interpret laws.",
+            "coverage": 1,
+            "marks": 1,
+            "matched": [
+              "court",
+              "interpret",
+              "law"
+            ],
+            "missing": [],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "Distinguish fundamental rights from directive principles.",
+        "answer": "Courts enforce fundamental rights. Directive principles guide state policy.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Fundamental rights are enforceable in courts.",
+            "coverage": 1,
+            "marks": 1,
+            "matched": [
+              "fundamental",
+              "right",
+              "enforc",
+              "court"
+            ],
+            "missing": [],
+            "flags": []
+          },
+          {
+            "reference": "Directive principles guide government policy.",
+            "coverage": 0.8,
+            "marks": 1,
+            "matched": [
+              "directiv",
+              "principl",
+              "guid",
+              "policy"
+            ],
+            "missing": [
+              "stat"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "Distinguish fundamental rights from directive principles.",
+        "answer": "Fundamental rights are enforceable in courts.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Fundamental rights are enforceable in courts.",
+            "coverage": 1,
+            "marks": 1,
+            "matched": [
+              "fundamental",
+              "right",
+              "enforc",
+              "court"
+            ],
+            "missing": [],
+            "flags": []
+          },
+          {
+            "reference": "Directive principles guide government policy.",
+            "coverage": 0,
+            "marks": 0,
+            "matched": [],
+            "missing": [
+              "directiv",
+              "principl",
+              "guid",
+              "stat",
+              "policy"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "Distinguish fundamental rights from directive principles.",
+        "answer": "Fundamental rights are not enforceable and directive principles do not guide policy.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Fundamental rights are enforceable in courts.",
+            "coverage": 0.75,
+            "marks": 0,
+            "matched": [
+              "fundamental",
+              "right",
+              "enforc"
+            ],
+            "missing": [
+              "court"
+            ],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          },
+          {
+            "reference": "Directive principles guide government policy.",
+            "coverage": 0.8,
+            "marks": 0,
+            "matched": [
+              "directiv",
+              "principl",
+              "guid",
+              "policy"
+            ],
+            "missing": [
+              "stat"
+            ],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "Distinguish fundamental rights from directive principles.",
+        "answer": "Directive principles guide government policy.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Fundamental rights are enforceable in courts.",
+            "coverage": 0,
+            "marks": 0,
+            "matched": [],
+            "missing": [
+              "fundamental",
+              "right",
+              "enforc",
+              "court"
+            ],
+            "flags": []
+          },
+          {
+            "reference": "Directive principles guide government policy.",
+            "coverage": 1,
+            "marks": 1,
+            "matched": [
+              "directiv",
+              "principl",
+              "guid",
+              "stat",
+              "policy"
+            ],
+            "missing": [],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "What does rule of law mean?",
+        "answer": "All people are governed by law and treated equally under it.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Everyone is subject to law and equality before the law.",
+            "coverage": 1,
+            "marks": 2,
+            "matched": [
+              "peopl",
+              "subject",
+              "law",
+              "equal"
+            ],
+            "missing": [],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "What does rule of law mean?",
+        "answer": "Everyone is subject to law.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Everyone is subject to law and equality before the law.",
+            "coverage": 0.75,
+            "marks": 1,
+            "matched": [
+              "peopl",
+              "subject",
+              "law"
+            ],
+            "missing": [
+              "equal"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "What does rule of law mean?",
+        "answer": "Some officials are above the law and people are not equal.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Everyone is subject to law and equality before the law.",
+            "coverage": 0.5,
+            "marks": 0,
+            "matched": [
+              "peopl",
+              "equal"
+            ],
+            "missing": [
+              "subject",
+              "law"
+            ],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "What does rule of law mean?",
+        "answer": "The Himalayas receive snow.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Everyone is subject to law and equality before the law.",
+            "coverage": 0,
+            "marks": 0,
+            "matched": [],
+            "missing": [
+              "peopl",
+              "subject",
+              "law",
+              "equal"
+            ],
+            "flags": []
+          }
+        ]
+      }
+    ]
+  }
+}

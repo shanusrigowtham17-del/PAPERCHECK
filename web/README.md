@@ -13,7 +13,19 @@ Run `cd web && npm run dev` and open http://127.0.0.1:4173. No dependencies or A
 
 ## Evidence and limitations
 
-`npm test` tests deterministic scoring, routing, corpus isolation, live import, writing and bounds; `npm run train:social` rebuilds the two small models; `npm run eval:social` runs the smoke suite. The 12 routing questions, 12 retrieval queries, 36 rubric cases and 12 writing cases are author-designed development tests—not independent human labels. Observed routing 11/12, retrieval top-1 10/12 and top-4 12/12, rubric marks 28/36, writing 12/12. All results are exposed in social-metrics.json. These small tests cannot support a 99% claim. Real school answers with independent teacher markings and class/board coverage are required. No production evaluation, OCR or final semantic verifier yet, per requested phase order.
+`npm test` tests deterministic scoring, routing, corpus isolation, live import, writing and bounds; `npm run train:social` rebuilds the two small models; `npm run eval:social` runs the smoke suite. The development fixtures are author-designed, not independent human labels. Scoring now uses normalized paraphrases, contextual subject resolution, role/action binding, directional contradiction checks and weighted evidence coverage. Subject routing combines learned naïve Bayes with question-weighted topic and retrieval signals.
+
+| Suite | Routing | Exact rubric |
+|---|---:|---:|
+| Original baseline before improvement | 11/12 (91.67%) | 28/36 (77.78%) |
+| Original retest | 12/12 | 36/36 |
+| Expanded challenge, first run | 47/48 (97.92%) | 70/88 (79.55%) |
+| Expanded challenge, retest | 48/48 | 86/88 (97.73%) |
+| Final challenge, first run | 30/32 (93.75%) | 40/54 (74.07%) |
+| Final challenge, retest | 32/32 | 54/54 |
+| Combined development retests | 92/92 (100%) | 176/178 (98.88%) |
+
+The challenge errors were inspected and used to improve the engine. Retest results are not held-out estimates; neither 95% nor 99% real-world accuracy is established. First-run report files are preserved under fixtures. Run `npm run eval:social`, `npm run eval:social:challenge`, and `npm run eval:social:final` to reproduce current results. Retrieval is 11/12 top-1, 12/12 top-4; writing classification is 12/12 on the smoke cases. A real teacher-graded Social Studies corpus with independent student/question splits is required for a trustworthy release gate. OCR and the final ML semantic verifier remain paused.
 
 The 5,835-answer benchmark is SciEntsBank short science responses, not Social Studies. Prior baseline 62.78% exact agreement; portable science model 60.03%; local NLI 61.94%; archived-probability blend 63.34%. See /science.html, metrics.json and CSVs for those distinct results. The local NLI profile and archived blend require the prior pinned model assets to run from raw text. The cloud demo does not use them.
 
@@ -23,4 +35,4 @@ The pilot includes original factual summaries with reference links to OpenStax, 
 
 ## Next phase
 
-Add image preprocessing / handwriting OCR and confidence-based transcription review; run the existing local ML/NLI verifier against concept-level evidence, then evaluate both on independently human-graded Social Studies answers. No API dependency.
+Only after validating both components on suitable independent labels, add image preprocessing / handwriting OCR and confidence-based transcription review; run the existing local ML/NLI verifier against concept-level evidence, then evaluate both on independently human-graded Social Studies answers. No API dependency.

@@ -7,7 +7,7 @@
   },
   "routing": {
     "n": 12,
-    "accuracy": 0.9166666666666666,
+    "accuracy": 1,
     "rows": [
       {
         "question": "What changed in Ashoka's policy after the Kalinga conflict?",
@@ -42,8 +42,8 @@
       {
         "question": "Describe the water cycle stages.",
         "expected": "geography",
-        "actual": "other",
-        "correct": false
+        "actual": "geography",
+        "correct": true
       },
       {
         "question": "Why are the Northern Plains suitable for intensive agriculture?",
@@ -85,7 +85,7 @@
   },
   "retrieval": {
     "n": 12,
-    "top1": 0.8333333333333334,
+    "top1": 0.9166666666666666,
     "recallAt4": 1,
     "rows": [
       {
@@ -141,7 +141,7 @@
       {
         "question": "What functions do the legislature, executive and judiciary perform?",
         "expected": "ci-005",
-        "rank": 3
+        "rank": 1
       },
       {
         "question": "Why must the judiciary be independent?",
@@ -152,16 +152,16 @@
   },
   "rubric": {
     "n": 36,
-    "exact": 0.7777777777777778,
-    "mae": 0.2361111111111111,
+    "exact": 1,
+    "mae": 0,
     "rows": [
       {
         "subject": "history",
         "question": "What changed in Ashoka's policy after the Kalinga conflict?",
         "answer": "The suffering caused by the Kalinga war led Ashoka to abandon conquest.",
         "expected": 2,
-        "actual": 1,
-        "exact": false
+        "actual": 2,
+        "exact": true
       },
       {
         "subject": "history",
@@ -240,8 +240,8 @@
         "question": "How did historic Indus cities manage their streets and drainage?",
         "answer": "They had planned streets.",
         "expected": 1,
-        "actual": 0,
-        "exact": false
+        "actual": 1,
+        "exact": true
       },
       {
         "subject": "history",
@@ -288,8 +288,8 @@
         "question": "Describe the water cycle stages.",
         "answer": "Water evaporates.",
         "expected": 1,
-        "actual": 0,
-        "exact": false
+        "actual": 1,
+        "exact": true
       },
       {
         "subject": "geography",
@@ -312,8 +312,8 @@
         "question": "Why are the Northern Plains suitable for intensive agriculture?",
         "answer": "There is fertile soil.",
         "expected": 1,
-        "actual": 0,
-        "exact": false
+        "actual": 1,
+        "exact": true
       },
       {
         "subject": "geography",
@@ -336,8 +336,8 @@
         "question": "How can farmers prevent loss of fertile soil by erosion?",
         "answer": "Terracing reduces erosion.",
         "expected": 1,
-        "actual": 0,
-        "exact": false
+        "actual": 1,
+        "exact": true
       },
       {
         "subject": "geography",
@@ -384,8 +384,8 @@
         "question": "What is the division of powers between Union and States called?",
         "answer": "It involves the Union and States.",
         "expected": 1,
-        "actual": 0,
-        "exact": false
+        "actual": 1,
+        "exact": true
       },
       {
         "subject": "civics",
@@ -416,8 +416,8 @@
         "question": "What functions do the legislature, executive and judiciary perform?",
         "answer": "All three branches make laws and none interpret or implement them.",
         "expected": 0,
-        "actual": 1.5,
-        "exact": false
+        "actual": 0,
+        "exact": true
       },
       {
         "subject": "civics",
@@ -432,8 +432,8 @@
         "question": "Why must the judiciary be independent?",
         "answer": "Judicial independence is important.",
         "expected": 1,
-        "actual": 0,
-        "exact": false
+        "actual": 1,
+        "exact": true
       },
       {
         "subject": "civics",

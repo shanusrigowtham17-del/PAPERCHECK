@@ -1,0 +1,1747 @@
+{
+  "scope": "Fresh final author-designed synthetic check, written after freezing v2 rules; not independently human-graded. These items were not used to train or modify the engine.",
+  "fixtureSha256": "759b96c8389e94a05985acf3ffd5353f8bd5b9323165f0b73e7e4223bc3ccd91",
+  "routing": {
+    "n": 32,
+    "matches": 30,
+    "accuracy": 0.9375,
+    "rows": [
+      {
+        "expected": "history",
+        "question": "How did the spread of Buddhism affect early Indian society?",
+        "answer": "It encouraged ethical conduct and attracted followers.",
+        "actual": "history",
+        "correct": true,
+        "confidence": 0.9799234547120128
+      },
+      {
+        "expected": "history",
+        "question": "Why did Mughal rulers recruit nobles from several communities?",
+        "answer": "They wanted to administer and integrate the empire.",
+        "actual": "history",
+        "correct": true,
+        "confidence": 0.9983829595417666
+      },
+      {
+        "expected": "history",
+        "question": "What replaced the East India Company's administration?",
+        "answer": "Crown rule followed the revolt.",
+        "actual": "history",
+        "correct": true,
+        "confidence": 0.9995903802650533
+      },
+      {
+        "expected": "history",
+        "question": "What role did archaeological seals play in studying the Indus people?",
+        "answer": "They reveal trade and craft production.",
+        "actual": "history",
+        "correct": true,
+        "confidence": 0.5983702108901677
+      },
+      {
+        "expected": "history",
+        "question": "What does an edict of Ashoka tell us?",
+        "answer": "It records moral and administrative policies.",
+        "actual": "history",
+        "correct": true,
+        "confidence": 0.9934026821411336
+      },
+      {
+        "expected": "history",
+        "question": "Why did nationalists boycott foreign goods?",
+        "answer": "They resisted colonial exploitation.",
+        "actual": "history",
+        "correct": true,
+        "confidence": 0.9659073114133754
+      },
+      {
+        "expected": "history",
+        "question": "What led to the Marathas' emergence as a regional power?",
+        "answer": "Fortresses and mobile forces supported Shivaji.",
+        "actual": "history",
+        "correct": true,
+        "confidence": 0.9971589016479631
+      },
+      {
+        "expected": "history",
+        "question": "Why did British India split in 1947?",
+        "answer": "Independence was accompanied by Partition.",
+        "actual": "history",
+        "correct": true,
+        "confidence": 0.9945668531157841
+      },
+      {
+        "expected": "geography",
+        "question": "Explain why winds crossing the ocean carry moisture.",
+        "answer": "Evaporation adds water vapor to the air.",
+        "actual": "geography",
+        "correct": true,
+        "confidence": 0.9916678965112566
+      },
+      {
+        "expected": "geography",
+        "question": "Why is the western coast narrower than much of the east coast?",
+        "answer": "The western mountains lie nearer the shoreline.",
+        "actual": "geography",
+        "correct": true,
+        "confidence": 0.5249630435934531
+      },
+      {
+        "expected": "geography",
+        "question": "How do maps use parallels and meridians?",
+        "answer": "Latitude and longitude locate places.",
+        "actual": "geography",
+        "correct": true,
+        "confidence": 0.9201917391841795
+      },
+      {
+        "expected": "geography",
+        "question": "What happens when an aquifer is pumped excessively?",
+        "answer": "Groundwater levels decline.",
+        "actual": "geography",
+        "correct": true,
+        "confidence": 0.9616418365742658
+      },
+      {
+        "expected": "geography",
+        "question": "How can terraces on slopes conserve topsoil?",
+        "answer": "They slow running water.",
+        "actual": "geography",
+        "correct": true,
+        "confidence": 0.9971341829594742
+      },
+      {
+        "expected": "geography",
+        "question": "What landforms are made by deposition along rivers?",
+        "answer": "Floodplains and deltas build up.",
+        "actual": "geography",
+        "correct": true,
+        "confidence": 0.9987731886566722
+      },
+      {
+        "expected": "geography",
+        "question": "Why are forests important to local water and land?",
+        "answer": "Vegetation protects soil and regulates runoff.",
+        "actual": "geography",
+        "correct": true,
+        "confidence": 0.9320201981940398
+      },
+      {
+        "expected": "geography",
+        "question": "What factors determine agricultural productivity?",
+        "answer": "Temperature, soil, rainfall and irrigation.",
+        "actual": "geography",
+        "correct": true,
+        "confidence": 0.9116432407227967
+      },
+      {
+        "expected": "civics",
+        "question": "What legal protection prevents arbitrary treatment?",
+        "answer": "Equal protection and rule of law.",
+        "actual": "civics",
+        "correct": true,
+        "confidence": 0.9994397054179044
+      },
+      {
+        "expected": "civics",
+        "question": "Why is the Lok Sabha important for the Council of Ministers?",
+        "answer": "The ministers are collectively responsible to it.",
+        "actual": "civics",
+        "correct": true,
+        "confidence": 0.9998383096834013
+      },
+      {
+        "expected": "civics",
+        "question": "Which body may invalidate an unconstitutional law?",
+        "answer": "The independent judiciary exercises review.",
+        "actual": "civics",
+        "correct": true,
+        "confidence": 0.9974958384528463
+      },
+      {
+        "expected": "civics",
+        "question": "Why should citizens protect public property?",
+        "answer": "It is a fundamental duty.",
+        "actual": "civics",
+        "correct": true,
+        "confidence": 0.9947316550763778
+      },
+      {
+        "expected": "civics",
+        "question": "How do ward representatives improve sanitation?",
+        "answer": "Municipal government responds to residents.",
+        "actual": "civics",
+        "correct": true,
+        "confidence": 0.9850522997925928
+      },
+      {
+        "expected": "civics",
+        "question": "What is the duty of an executive?",
+        "answer": "It administers the laws.",
+        "actual": "civics",
+        "correct": true,
+        "confidence": 0.9936314383755461
+      },
+      {
+        "expected": "civics",
+        "question": "What is the difference between a right and a duty?",
+        "answer": "One protects freedoms and the other expresses obligations.",
+        "actual": "civics",
+        "correct": true,
+        "confidence": 0.9791486564905065
+      },
+      {
+        "expected": "civics",
+        "question": "What role do elections play in accountability?",
+        "answer": "Voters can replace representatives.",
+        "actual": "civics",
+        "correct": true,
+        "confidence": 0.9986827327720255
+      },
+      {
+        "expected": "other",
+        "question": "Explain how a battery creates an electric current.",
+        "answer": "It provides a potential difference.",
+        "actual": "geography",
+        "correct": false,
+        "confidence": 0.420524155783025
+      },
+      {
+        "expected": "other",
+        "question": "Solve the simultaneous linear equations.",
+        "answer": "Find the values of x and y.",
+        "actual": "other",
+        "correct": true,
+        "confidence": 0.8215305368489171
+      },
+      {
+        "expected": "other",
+        "question": "Explain how the author uses personification.",
+        "answer": "The wind is described as whispering.",
+        "actual": "geography",
+        "correct": false,
+        "confidence": 0.8278049339840358
+      },
+      {
+        "expected": "other",
+        "question": "What is the purpose of a microscope?",
+        "answer": "It magnifies small objects.",
+        "actual": "other",
+        "correct": true,
+        "confidence": 0.25301338687362396
+      },
+      {
+        "expected": "other",
+        "question": "Write a paragraph about a memorable holiday.",
+        "answer": "I travelled with my family.",
+        "actual": "other",
+        "correct": true,
+        "confidence": 0.25301338687362396
+      },
+      {
+        "expected": "other",
+        "question": "What is the function of a main clause?",
+        "answer": "It can form a complete sentence.",
+        "actual": "other",
+        "correct": true,
+        "confidence": 0.7851058793002685
+      },
+      {
+        "expected": "other",
+        "question": "What is the product formed when iron reacts with oxygen?",
+        "answer": "Iron oxide.",
+        "actual": "other",
+        "correct": true,
+        "confidence": 0.6907858815685914
+      },
+      {
+        "expected": "other",
+        "question": "How is acceleration calculated?",
+        "answer": "Change in velocity divided by time.",
+        "actual": "other",
+        "correct": true,
+        "confidence": 0.7601717048158829
+      }
+    ]
+  },
+  "rubric": {
+    "n": 54,
+    "matches": 40,
+    "accuracy": 0.7407407407407407,
+    "mae": 0.2777777777777778,
+    "rows": [
+      {
+        "subject": "history",
+        "question": "Name the activity that sustained Harappan towns.",
+        "answer": "Craft making and commerce sustained the towns.",
+        "expected": 2,
+        "actual": 1,
+        "exact": false,
+        "criteria": [
+          {
+            "reference": "Craft production and trade supported urban settlements.",
+            "coverage": 0.5,
+            "marks": 1,
+            "matched": [
+              "craft",
+              "trad",
+              "urban"
+            ],
+            "missing": [
+              "production",
+              "promot",
+              "settl"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "Name the activity that sustained Harappan towns.",
+        "answer": "There was trade.",
+        "expected": 1,
+        "actual": 0,
+        "exact": false,
+        "criteria": [
+          {
+            "reference": "Craft production and trade supported urban settlements.",
+            "coverage": 0.16666666666666666,
+            "marks": 0,
+            "matched": [
+              "trad"
+            ],
+            "missing": [
+              "craft",
+              "production",
+              "promot",
+              "urban",
+              "settl"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "Name the activity that sustained Harappan towns.",
+        "answer": "Towns had neither craft production nor trade.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Craft production and trade supported urban settlements.",
+            "coverage": 0.6666666666666666,
+            "marks": 0,
+            "matched": [
+              "craft",
+              "production",
+              "trad",
+              "urban"
+            ],
+            "missing": [
+              "promot",
+              "settl"
+            ],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "How did Ashoka communicate his ideas to people?",
+        "answer": "Ashoka conveyed policies in edicts.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Ashoka communicated policies through inscriptions.",
+            "coverage": 0.75,
+            "marks": 2,
+            "matched": [
+              "ashoka",
+              "policy",
+              "inscription"
+            ],
+            "missing": [
+              "communicat"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "How did Ashoka communicate his ideas to people?",
+        "answer": "He used inscriptions.",
+        "expected": 1,
+        "actual": 0,
+        "exact": false,
+        "criteria": [
+          {
+            "reference": "Ashoka communicated policies through inscriptions.",
+            "coverage": 0.25,
+            "marks": 0,
+            "matched": [
+              "inscription"
+            ],
+            "missing": [
+              "ashoka",
+              "communicat",
+              "policy"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "How did Ashoka communicate his ideas to people?",
+        "answer": "Ashoka did not communicate policies through inscriptions.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Ashoka communicated policies through inscriptions.",
+            "coverage": 1,
+            "marks": 0,
+            "matched": [
+              "ashoka",
+              "communicat",
+              "policy",
+              "inscription"
+            ],
+            "missing": [],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "What was Akbar's approach to his empire?",
+        "answer": "Akbar extended Mughal territory and included nobles from various backgrounds.",
+        "expected": 2,
+        "actual": 1,
+        "exact": false,
+        "criteria": [
+          {
+            "reference": "Akbar expanded the Mughal empire and included nobles from diverse backgrounds.",
+            "coverage": 0.625,
+            "marks": 1,
+            "matched": [
+              "akbar",
+              "mughal",
+              "includ",
+              "nobl",
+              "background"
+            ],
+            "missing": [
+              "develop",
+              "kingdom",
+              "divers"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "What was Akbar's approach to his empire?",
+        "answer": "He expanded the empire.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Akbar expanded the Mughal empire and included nobles from diverse backgrounds.",
+            "coverage": 0.25,
+            "marks": 1,
+            "matched": [
+              "develop",
+              "kingdom"
+            ],
+            "missing": [
+              "akbar",
+              "mughal",
+              "includ",
+              "nobl",
+              "divers",
+              "background"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "What was Akbar's approach to his empire?",
+        "answer": "Akbar did not expand the empire or include diverse nobles.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Akbar expanded the Mughal empire and included nobles from diverse backgrounds.",
+            "coverage": 0.75,
+            "marks": 0,
+            "matched": [
+              "akbar",
+              "develop",
+              "kingdom",
+              "includ",
+              "nobl",
+              "divers"
+            ],
+            "missing": [
+              "mughal",
+              "background"
+            ],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "When did Company rule end?",
+        "answer": "Crown rule replaced Company government in 1858.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "British Crown administration replaced Company rule in 1858.",
+            "coverage": 0.8333333333333334,
+            "marks": 2,
+            "matched": [
+              "crown",
+              "replac",
+              "company",
+              "power",
+              "1858"
+            ],
+            "missing": [
+              "govern"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "When did Company rule end?",
+        "answer": "British Crown rule replaced Company rule.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "British Crown administration replaced Company rule in 1858.",
+            "coverage": 0.6666666666666666,
+            "marks": 1,
+            "matched": [
+              "crown",
+              "replac",
+              "company",
+              "power"
+            ],
+            "missing": [
+              "govern",
+              "1858"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "When did Company rule end?",
+        "answer": "The Crown replaced Company rule in 1958.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "British Crown administration replaced Company rule in 1858.",
+            "coverage": 0.6666666666666666,
+            "marks": 0,
+            "matched": [
+              "crown",
+              "replac",
+              "company",
+              "power"
+            ],
+            "missing": [
+              "govern",
+              "1858"
+            ],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "What was the goal of the national movement?",
+        "answer": "Nationalists resisted British colonial government and wanted self-rule.",
+        "expected": 2,
+        "actual": 1,
+        "exact": false,
+        "criteria": [
+          {
+            "reference": "The national movement opposed British colonial rule and sought self-government.",
+            "coverage": 0.5555555555555556,
+            "marks": 1,
+            "matched": [
+              "british",
+              "colonial",
+              "power",
+              "self",
+              "stat"
+            ],
+            "missing": [
+              "national",
+              "movement",
+              "resistanc",
+              "sought"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "What was the goal of the national movement?",
+        "answer": "They opposed British colonial rule.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "The national movement opposed British colonial rule and sought self-government.",
+            "coverage": 0.4444444444444444,
+            "marks": 1,
+            "matched": [
+              "resistanc",
+              "british",
+              "colonial",
+              "power"
+            ],
+            "missing": [
+              "national",
+              "movement",
+              "sought",
+              "self",
+              "stat"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "What was the goal of the national movement?",
+        "answer": "The national movement supported British colonial rule and opposed self-government.",
+        "expected": 0,
+        "actual": 2,
+        "exact": false,
+        "criteria": [
+          {
+            "reference": "The national movement opposed British colonial rule and sought self-government.",
+            "coverage": 0.8888888888888888,
+            "marks": 2,
+            "matched": [
+              "national",
+              "movement",
+              "resistanc",
+              "british",
+              "colonial",
+              "power",
+              "self",
+              "stat"
+            ],
+            "missing": [
+              "sought"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "How are coins useful to historians?",
+        "answer": "Coins are evidence of kings and commerce.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Coins provide evidence about rulers and trade.",
+            "coverage": 0.8,
+            "marks": 2,
+            "matched": [
+              "coin",
+              "evidenc",
+              "ruler",
+              "trad"
+            ],
+            "missing": [
+              "receiv"
+            ],
+            "flags": [
+              "Criterion not well supported by retrieved knowledge"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "How are coins useful to historians?",
+        "answer": "Coins tell us about trade.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Coins provide evidence about rulers and trade.",
+            "coverage": 0.4,
+            "marks": 1,
+            "matched": [
+              "coin",
+              "trad"
+            ],
+            "missing": [
+              "receiv",
+              "evidenc",
+              "ruler"
+            ],
+            "flags": [
+              "Criterion not well supported by retrieved knowledge",
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "history",
+        "question": "How are coins useful to historians?",
+        "answer": "Coins give no evidence about rulers or trade.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Coins provide evidence about rulers and trade.",
+            "coverage": 0.8,
+            "marks": 0,
+            "matched": [
+              "coin",
+              "evidenc",
+              "ruler",
+              "trad"
+            ],
+            "missing": [
+              "receiv"
+            ],
+            "flags": [
+              "Criterion not well supported by retrieved knowledge",
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "What does longitude locate?",
+        "answer": "It measures location east or west of the prime meridian.",
+        "expected": 2,
+        "actual": 1,
+        "exact": false,
+        "criteria": [
+          {
+            "reference": "Longitude measures position east or west of the prime meridian.",
+            "coverage": 0.7142857142857143,
+            "marks": 1,
+            "matched": [
+              "measur",
+              "east",
+              "west",
+              "prim",
+              "meridian"
+            ],
+            "missing": [
+              "longitud",
+              "position"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "What does longitude locate?",
+        "answer": "It indicates east or west.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Longitude measures position east or west of the prime meridian.",
+            "coverage": 0.2857142857142857,
+            "marks": 1,
+            "matched": [
+              "east",
+              "west"
+            ],
+            "missing": [
+              "longitud",
+              "measur",
+              "position",
+              "prim",
+              "meridian"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "What does longitude locate?",
+        "answer": "Longitude measures position north or south of the equator.",
+        "expected": 0,
+        "actual": 1,
+        "exact": false,
+        "criteria": [
+          {
+            "reference": "Longitude measures position east or west of the prime meridian.",
+            "coverage": 0.42857142857142855,
+            "marks": 1,
+            "matched": [
+              "longitud",
+              "measur",
+              "position"
+            ],
+            "missing": [
+              "east",
+              "west",
+              "prim",
+              "meridian"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "How does ocean water enter the atmosphere?",
+        "answer": "Water evaporates and becomes vapor.",
+        "expected": 2,
+        "actual": 1,
+        "exact": false,
+        "criteria": [
+          {
+            "reference": "Evaporation changes liquid water into water vapor.",
+            "coverage": 0.5,
+            "marks": 1,
+            "matched": [
+              "evaporat",
+              "water"
+            ],
+            "missing": [
+              "chang",
+              "liquid"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "How does ocean water enter the atmosphere?",
+        "answer": "Liquid water evaporates.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Evaporation changes liquid water into water vapor.",
+            "coverage": 0.75,
+            "marks": 1,
+            "matched": [
+              "evaporat",
+              "liquid",
+              "water"
+            ],
+            "missing": [
+              "chang"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "How does ocean water enter the atmosphere?",
+        "answer": "Evaporation turns vapor into liquid.",
+        "expected": 0,
+        "actual": 1,
+        "exact": false,
+        "criteria": [
+          {
+            "reference": "Evaporation changes liquid water into water vapor.",
+            "coverage": 0.5,
+            "marks": 1,
+            "matched": [
+              "evaporat",
+              "liquid"
+            ],
+            "missing": [
+              "chang",
+              "water"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "Why are floodplains good for agriculture?",
+        "answer": "Rivers deposit silt which forms fertile soil.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "River deposits create fertile alluvial soil.",
+            "coverage": 0.8333333333333334,
+            "marks": 2,
+            "matched": [
+              "river",
+              "deposit",
+              "fertil",
+              "alluvium",
+              "soil"
+            ],
+            "missing": [
+              "make"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "Why are floodplains good for agriculture?",
+        "answer": "The soil is fertile.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "River deposits create fertile alluvial soil.",
+            "coverage": 0.3333333333333333,
+            "marks": 1,
+            "matched": [
+              "fertil",
+              "soil"
+            ],
+            "missing": [
+              "river",
+              "deposit",
+              "make",
+              "alluvium"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "Why are floodplains good for agriculture?",
+        "answer": "River deposits do not form fertile soil.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "River deposits create fertile alluvial soil.",
+            "coverage": 0.6666666666666666,
+            "marks": 0,
+            "matched": [
+              "river",
+              "deposit",
+              "fertil",
+              "soil"
+            ],
+            "missing": [
+              "make",
+              "alluvium"
+            ],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "What effect does over-pumping groundwater have?",
+        "answer": "Over-pumping groundwater decreases its level.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Excessive groundwater pumping lowers groundwater levels.",
+            "coverage": 0.8,
+            "marks": 2,
+            "matched": [
+              "groundwater",
+              "pump",
+              "decreas",
+              "level"
+            ],
+            "missing": [
+              "excessiv"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "What effect does over-pumping groundwater have?",
+        "answer": "Groundwater is pumped.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Excessive groundwater pumping lowers groundwater levels.",
+            "coverage": 0.4,
+            "marks": 1,
+            "matched": [
+              "groundwater",
+              "pump"
+            ],
+            "missing": [
+              "excessiv",
+              "decreas",
+              "level"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "What effect does over-pumping groundwater have?",
+        "answer": "Excessive groundwater pumping increases groundwater levels.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Excessive groundwater pumping lowers groundwater levels.",
+            "coverage": 0.8,
+            "marks": 0,
+            "matched": [
+              "excessiv",
+              "groundwater",
+              "pump",
+              "level"
+            ],
+            "missing": [
+              "decreas"
+            ],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "How does a shelter belt protect farms?",
+        "answer": "Shelter belts limit wind erosion of topsoil.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Shelter belts reduce wind erosion of soil.",
+            "coverage": 1,
+            "marks": 2,
+            "matched": [
+              "shelter",
+              "belt",
+              "decreas",
+              "wind",
+              "erosion",
+              "soil"
+            ],
+            "missing": [],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "How does a shelter belt protect farms?",
+        "answer": "They reduce soil erosion.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Shelter belts reduce wind erosion of soil.",
+            "coverage": 0.5,
+            "marks": 1,
+            "matched": [
+              "decreas",
+              "erosion",
+              "soil"
+            ],
+            "missing": [
+              "shelter",
+              "belt",
+              "wind"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "How does a shelter belt protect farms?",
+        "answer": "Shelter belts increase wind erosion of soil.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Shelter belts reduce wind erosion of soil.",
+            "coverage": 0.8333333333333334,
+            "marks": 0,
+            "matched": [
+              "shelter",
+              "belt",
+              "wind",
+              "erosion",
+              "soil"
+            ],
+            "missing": [
+              "decreas"
+            ],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "Why does the summer monsoon occur?",
+        "answer": "Land and sea warm at different rates and create differing air pressure.",
+        "expected": 2,
+        "actual": 1,
+        "exact": false,
+        "criteria": [
+          {
+            "reference": "Different heating of land and sea produces pressure differences.",
+            "coverage": 0.7142857142857143,
+            "marks": 1,
+            "matched": [
+              "different",
+              "area",
+              "sea",
+              "pressur",
+              "differenc"
+            ],
+            "missing": [
+              "heat",
+              "produc"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "Why does the summer monsoon occur?",
+        "answer": "Land and sea heat differently.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Different heating of land and sea produces pressure differences.",
+            "coverage": 0.42857142857142855,
+            "marks": 1,
+            "matched": [
+              "heat",
+              "area",
+              "sea"
+            ],
+            "missing": [
+              "different",
+              "produc",
+              "pressur",
+              "differenc"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "geography",
+        "question": "Why does the summer monsoon occur?",
+        "answer": "Land and sea heat at the same rate and create no pressure differences.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Different heating of land and sea produces pressure differences.",
+            "coverage": 0.8571428571428571,
+            "marks": 0,
+            "matched": [
+              "different",
+              "heat",
+              "area",
+              "sea",
+              "pressur",
+              "differenc"
+            ],
+            "missing": [
+              "produc"
+            ],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "How is power distributed in India?",
+        "answer": "Constitutional federalism distributes authority between central and State governments.",
+        "expected": 2,
+        "actual": 1,
+        "exact": false,
+        "criteria": [
+          {
+            "reference": "The Constitution divides powers between Union and State governments.",
+            "coverage": 0.6,
+            "marks": 1,
+            "matched": [
+              "power",
+              "union",
+              "stat"
+            ],
+            "missing": [
+              "constitution",
+              "separat"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "How is power distributed in India?",
+        "answer": "There are Union and State governments.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "The Constitution divides powers between Union and State governments.",
+            "coverage": 0.4,
+            "marks": 1,
+            "matched": [
+              "union",
+              "stat"
+            ],
+            "missing": [
+              "constitution",
+              "separat",
+              "power"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "How is power distributed in India?",
+        "answer": "The Constitution does not divide powers between Union and State governments.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "The Constitution divides powers between Union and State governments.",
+            "coverage": 1,
+            "marks": 0,
+            "matched": [
+              "constitution",
+              "separat",
+              "power",
+              "union",
+              "stat"
+            ],
+            "missing": [],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "Why are free elections significant?",
+        "answer": "Voting allows people to choose representatives.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Elections allow citizens to select their representatives.",
+            "coverage": 1,
+            "marks": 2,
+            "matched": [
+              "elect",
+              "allow",
+              "peopl",
+              "representativ"
+            ],
+            "missing": [],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "Why are free elections significant?",
+        "answer": "Citizens vote.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Elections allow citizens to select their representatives.",
+            "coverage": 0.5,
+            "marks": 1,
+            "matched": [
+              "elect",
+              "peopl"
+            ],
+            "missing": [
+              "allow",
+              "representativ"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "Why are free elections significant?",
+        "answer": "Elections prohibit citizens from choosing representatives.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Elections allow citizens to select their representatives.",
+            "coverage": 0.75,
+            "marks": 0,
+            "matched": [
+              "elect",
+              "peopl",
+              "representativ"
+            ],
+            "missing": [
+              "allow"
+            ],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "Mention one way courts protect the Constitution.",
+        "answer": "Judicial review can strike down government actions that violate the Constitution.",
+        "expected": 2,
+        "actual": 1,
+        "exact": false,
+        "criteria": [
+          {
+            "reference": "Judicial review can invalidate unconstitutional government action.",
+            "coverage": 0.6666666666666666,
+            "marks": 1,
+            "matched": [
+              "court",
+              "review",
+              "stat",
+              "action"
+            ],
+            "missing": [
+              "invalidat",
+              "unconstitutional"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "Mention one way courts protect the Constitution.",
+        "answer": "Courts review government action.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Judicial review can invalidate unconstitutional government action.",
+            "coverage": 0.6666666666666666,
+            "marks": 1,
+            "matched": [
+              "court",
+              "review",
+              "stat",
+              "action"
+            ],
+            "missing": [
+              "invalidat",
+              "unconstitutional"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "Mention one way courts protect the Constitution.",
+        "answer": "Judicial review cannot invalidate unconstitutional government action.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Judicial review can invalidate unconstitutional government action.",
+            "coverage": 1,
+            "marks": 0,
+            "matched": [
+              "court",
+              "review",
+              "invalidat",
+              "unconstitutional",
+              "stat",
+              "action"
+            ],
+            "missing": [],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "What is an example of a fundamental duty?",
+        "answer": "People are responsible for safeguarding public property.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Citizens have a duty to protect public property.",
+            "coverage": 0.8,
+            "marks": 2,
+            "matched": [
+              "peopl",
+              "conserv",
+              "public",
+              "property"
+            ],
+            "missing": [
+              "duty"
+            ],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "What is an example of a fundamental duty?",
+        "answer": "Protecting property is important.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Citizens have a duty to protect public property.",
+            "coverage": 0.4,
+            "marks": 1,
+            "matched": [
+              "conserv",
+              "property"
+            ],
+            "missing": [
+              "peopl",
+              "duty",
+              "public"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "What is an example of a fundamental duty?",
+        "answer": "Citizens have no duty to protect public property.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Citizens have a duty to protect public property.",
+            "coverage": 1,
+            "marks": 0,
+            "matched": [
+              "peopl",
+              "duty",
+              "conserv",
+              "public",
+              "property"
+            ],
+            "missing": [],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "What does a Panchayat do?",
+        "answer": "A Panchayat is an elected local governing body in a village.",
+        "expected": 2,
+        "actual": 1,
+        "exact": false,
+        "criteria": [
+          {
+            "reference": "Panchayats are elected rural local self-government institutions.",
+            "coverage": 0.42857142857142855,
+            "marks": 1,
+            "matched": [
+              "panchayat",
+              "elect",
+              "local"
+            ],
+            "missing": [
+              "rural",
+              "self",
+              "stat",
+              "institution"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "What does a Panchayat do?",
+        "answer": "A Panchayat governs local areas.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Panchayats are elected rural local self-government institutions.",
+            "coverage": 0.2857142857142857,
+            "marks": 1,
+            "matched": [
+              "panchayat",
+              "local"
+            ],
+            "missing": [
+              "elect",
+              "rural",
+              "self",
+              "stat",
+              "institution"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "What does a Panchayat do?",
+        "answer": "A Panchayat is not an elected rural local body.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Panchayats are elected rural local self-government institutions.",
+            "coverage": 0.5714285714285714,
+            "marks": 0,
+            "matched": [
+              "panchayat",
+              "elect",
+              "rural",
+              "local"
+            ],
+            "missing": [
+              "self",
+              "stat",
+              "institution"
+            ],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "What is the relation between rights and courts?",
+        "answer": "Courts can enforce fundamental rights.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Fundamental rights are enforceable through courts.",
+            "coverage": 1,
+            "marks": 2,
+            "matched": [
+              "fundamental",
+              "right",
+              "enforc",
+              "court"
+            ],
+            "missing": [],
+            "flags": []
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "What is the relation between rights and courts?",
+        "answer": "Citizens have fundamental rights.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Fundamental rights are enforceable through courts.",
+            "coverage": 0.5,
+            "marks": 1,
+            "matched": [
+              "fundamental",
+              "right"
+            ],
+            "missing": [
+              "enforc",
+              "court"
+            ],
+            "flags": [
+              "Check incomplete concept"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "civics",
+        "question": "What is the relation between rights and courts?",
+        "answer": "Fundamental rights cannot be enforced through courts.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true,
+        "criteria": [
+          {
+            "reference": "Fundamental rights are enforceable through courts.",
+            "coverage": 1,
+            "marks": 0,
+            "matched": [
+              "fundamental",
+              "right",
+              "enforc",
+              "court"
+            ],
+            "missing": [],
+            "flags": [
+              "Potential contradiction or numeric mismatch"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

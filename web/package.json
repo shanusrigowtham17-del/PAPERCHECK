@@ -7,6 +7,8 @@
     "test": "node --test scripts/test.mjs scripts/test-social.mjs",
     "dev": "node scripts/server.mjs",
     "train:social": "node scripts/train-social.mjs",
-    "eval:social": "node scripts/eval-social.mjs"
+    "eval:social": "node scripts/eval-social.mjs",
+    "eval:social:challenge": "node scripts/eval-holdout.mjs",
+    "eval:social:final": "node scripts/eval-holdout.mjs --final"
   }
 }
