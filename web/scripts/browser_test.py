@@ -5,7 +5,7 @@ with sync_playwright() as p:
  b=p.chromium.launch(executable_path='/usr/bin/chromium',headless=True,args=['--no-sandbox'])
  page=b.new_page(viewport={'width':1440,'height':900})
  errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
- page.goto('http://127.0.0.1:4173')
+ page.goto('http://127.0.0.1:4173/science.html')
  page.locator('#gradeBtn').wait_for()
  page.wait_for_function("!document.querySelector('#gradeBtn').disabled",timeout=90000)
  page.locator('#loadDemo').click();page.locator('#gradeBtn').click()
