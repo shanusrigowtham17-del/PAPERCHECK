@@ -1,3 +1,7 @@
+# PAPERCHECK
+
+**Current phase:** [Social Studies text grading demo](web/README.md) — subject classification, separate knowledge banks, dynamic retrieval, rubric and writing analysis. The original GradeGuard v2 documentation and benchmark are preserved below.
+
 # GradeGuard 2 | Local grading and review desk
 
 A single-user prototype for English short answers. Python 3.12 is recommended. Tested on Linux CPU. Mac and Windows launch scripts use the same code, but have not been tested on those systems. No account, API key or paid model calls.

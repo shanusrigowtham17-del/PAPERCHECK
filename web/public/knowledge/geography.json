@@ -1,0 +1,173 @@
+[
+  {
+    "id": "ge-001",
+    "subject": "geography",
+    "title": "Latitude and longitude",
+    "text": "Latitude measures position north or south of the equator. Longitude locates places east or west of the prime meridian. These coordinates identify locations on Earth.",
+    "source": "https://www.moef.gov.in/uploads/2019/09/Final-SoER-2015-India-.pdf",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "ge-002",
+    "subject": "geography",
+    "title": "Indian physiographic divisions",
+    "text": "India contains the Himalayas, Northern Plains, peninsular plateau, desert, coastal plains and islands. The differences in relief affect climate, rivers and settlement.",
+    "source": "https://cwc.gov.in/sites/default/files/reportwaterresourcesassessmentofindia2024_1.pdf",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "ge-003",
+    "subject": "geography",
+    "title": "Himalayas",
+    "text": "The Himalayas form a mountain barrier in northern India. Snow and glaciers feed major rivers. The mountains influence wind patterns and rainfall.",
+    "source": "https://cwc.gov.in/sites/default/files/reportwaterresourcesassessmentofindia2024_1.pdf",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "ge-004",
+    "subject": "geography",
+    "title": "Northern Plains",
+    "text": "River systems deposited alluvium across the northern plains. Fertile soil, relatively flat land and water availability support intensive agriculture and dense settlement.",
+    "source": "https://cwc.gov.in/sites/default/files/reportwaterresourcesassessmentofindia2024_1.pdf",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "ge-005",
+    "subject": "geography",
+    "title": "Peninsular plateau",
+    "text": "The peninsular plateau is formed largely of old rocks. Mineral resources and rugged land cover parts of it. Several rivers drain east towards the Bay of Bengal.",
+    "source": "https://cwc.gov.in/sites/default/files/reportwaterresourcesassessmentofindia2024_1.pdf",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "ge-006",
+    "subject": "geography",
+    "title": "Indian coastal plains",
+    "text": "India has coastal plains along the Arabian Sea and Bay of Bengal. Many eastern rivers build deltas where they deposit sediment near the coast.",
+    "source": "https://cwc.gov.in/sites/default/files/reportwaterresourcesassessmentofindia2024_1.pdf",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "ge-007",
+    "subject": "geography",
+    "title": "Indian monsoon",
+    "text": "Land and sea heat at different rates, producing seasonal pressure changes. Moist southwesterly winds carry rain to much of India in summer. Seasonal rainfall is crucial for agriculture.",
+    "source": "https://moef.gov.in/uploads/2024/01/INDIA_BUR-3.pdf",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "ge-008",
+    "subject": "geography",
+    "title": "Rain shadow",
+    "text": "Moist air rises over a mountain, cools and produces rain on the windward side. Air descending on the leeward side is generally drier, creating a rain-shadow region.",
+    "source": "https://moef.gov.in/uploads/2024/01/INDIA_BUR-3.pdf",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "ge-009",
+    "subject": "geography",
+    "title": "Climate and weather",
+    "text": "Weather describes atmospheric conditions over a short period. Climate describes long-term patterns. Latitude, altitude, distance from the sea and relief influence climate.",
+    "source": "https://moef.gov.in/uploads/2024/01/INDIA_BUR-3.pdf",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "ge-010",
+    "subject": "geography",
+    "title": "Himalayan and peninsular rivers",
+    "text": "Many Himalayan rivers receive rain and snowmelt, while many peninsular rivers depend more strongly on seasonal rainfall. River regimes vary by catchment.",
+    "source": "https://cwc.gov.in/sites/default/files/reportwaterresourcesassessmentofindia2024_1.pdf",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "ge-011",
+    "subject": "geography",
+    "title": "River erosion and deposition",
+    "text": "Flowing water removes, transports and deposits material. Deposition occurs when stream energy decreases. Sediment can build floodplains and deltas.",
+    "source": "https://cwc.gov.in/sites/default/files/reportwaterresourcesassessmentofindia2024_1.pdf",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "ge-012",
+    "subject": "geography",
+    "title": "Water cycle",
+    "text": "Water evaporates from surfaces, condenses into clouds and returns as precipitation. Runoff and infiltration move water across land and into groundwater.",
+    "source": "https://www.usgs.gov/water-science-school/science/groundwater-flow-and-water-cycle",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "ge-013",
+    "subject": "geography",
+    "title": "Groundwater",
+    "text": "Water infiltrates soil and moves into pores and cracks in rock. Aquifers store and transmit groundwater. Excessive pumping can lower groundwater levels.",
+    "source": "https://www.usgs.gov/water-science-school/science/groundwater-flow-and-water-cycle",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "ge-014",
+    "subject": "geography",
+    "title": "Soil conservation",
+    "text": "Vegetation cover, contour farming, terracing and shelter belts reduce soil erosion. These methods slow the movement of water or wind and protect fertile topsoil.",
+    "source": "https://www.moef.gov.in/uploads/2019/09/Final-SoER-2015-India-.pdf",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "ge-015",
+    "subject": "geography",
+    "title": "Renewable resources",
+    "text": "Solar and wind energy are replenished naturally on human timescales. Fossil fuels and many minerals form slowly and are non-renewable on those timescales.",
+    "source": "https://www.moef.gov.in/uploads/2019/09/Final-SoER-2015-India-.pdf",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "ge-016",
+    "subject": "geography",
+    "title": "Agriculture and irrigation",
+    "text": "Crop growth depends on temperature, rainfall, soil and water supply. Irrigation supplements rainfall. Efficient water use and suitable crop choices conserve resources.",
+    "source": "https://cwc.gov.in/sites/default/files/reportwaterresourcesassessmentofindia2024_1.pdf",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "ge-017",
+    "subject": "geography",
+    "title": "Forests and biodiversity",
+    "text": "Forests provide habitats, store carbon, protect soil and regulate water movement. Habitat loss and overexploitation threaten biodiversity.",
+    "source": "https://www.moef.gov.in/uploads/2019/09/Final-SoER-2015-India-.pdf",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "ge-018",
+    "subject": "geography",
+    "title": "Population and settlement",
+    "text": "Water, fertile land, employment, transport and relief influence where people settle. Population density measures the number of people per unit area.",
+    "source": "https://www.moef.gov.in/uploads/2019/09/Final-SoER-2015-India-.pdf",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "ge-019",
+    "subject": "geography",
+    "title": "Floods and drought",
+    "text": "Floods occur when water exceeds the capacity of channels or drainage systems. Drought develops when water availability remains unusually low. Management reduces vulnerability.",
+    "source": "https://cwc.gov.in/sites/default/files/reportwaterresourcesassessmentofindia2024_1.pdf",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  }
+]

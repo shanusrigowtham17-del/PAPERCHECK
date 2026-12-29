@@ -1,0 +1,155 @@
+[
+  {
+    "id": "ci-001",
+    "subject": "civics",
+    "title": "Constitution of India",
+    "text": "The Constitution establishes the framework of government and sets limits on public power. It protects rights and is the supreme legal authority.",
+    "source": "https://www.sci.gov.in/constitution/",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "ci-002",
+    "subject": "civics",
+    "title": "Democracy and elections",
+    "text": "In a representative democracy citizens select representatives through elections. Free and fair elections and political accountability allow citizens to participate in government.",
+    "source": "https://www.sci.gov.in/constitution/",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "ci-003",
+    "subject": "civics",
+    "title": "Fundamental rights",
+    "text": "Fundamental rights protect people from certain abuses of state power. They include equality, freedoms and religious liberty. Courts can enforce constitutional rights.",
+    "source": "https://www.sci.gov.in/constitution/",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "ci-004",
+    "subject": "civics",
+    "title": "Rule of law",
+    "text": "Public authorities and individuals are subject to law. Equality before the law helps prevent arbitrary treatment. Independent courts can review unlawful actions.",
+    "source": "https://www.sci.gov.in/constitution/",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "ci-005",
+    "subject": "civics",
+    "title": "Separation of powers",
+    "text": "Legislatures make laws, executives implement them and courts interpret laws and resolve disputes. Their distinct responsibilities provide checks on power.",
+    "source": "https://www.sci.gov.in/constitution/",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "ci-006",
+    "subject": "civics",
+    "title": "Federalism",
+    "text": "Federalism divides governmental powers between the Union and States according to the Constitution. Some powers are shared. Local bodies exercise powers granted by law.",
+    "source": "https://www.sci.gov.in/constitution/",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "ci-007",
+    "subject": "civics",
+    "title": "Parliament",
+    "text": "Parliament consists of the President and the two Houses, the Lok Sabha and Rajya Sabha. It makes laws, debates policy and examines government expenditure.",
+    "source": "https://legislative.gov.in/constitution-of-india/",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "ci-008",
+    "subject": "civics",
+    "title": "Executive",
+    "text": "The Union executive includes the President and the Council of Ministers headed by the Prime Minister. The Council of Ministers is collectively responsible to the Lok Sabha.",
+    "source": "https://legislative.gov.in/constitution-of-india/",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "ci-009",
+    "subject": "civics",
+    "title": "Independent judiciary",
+    "text": "Courts interpret the Constitution and law. Judicial independence helps ensure impartial decisions. Judicial review can invalidate actions inconsistent with constitutional requirements.",
+    "source": "https://www.sci.gov.in/constitution/",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "ci-010",
+    "subject": "civics",
+    "title": "Secularism",
+    "text": "A secular state recognizes freedom of conscience and religion. It is not governed by a single religious doctrine. Constitutional guarantees protect religious freedom.",
+    "source": "https://www.sci.gov.in/constitution/",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "ci-011",
+    "subject": "civics",
+    "title": "Panchayati Raj",
+    "text": "Panchayats are rural local self-government institutions. Elected local bodies address local needs and may exercise responsibilities devolved by State laws.",
+    "source": "https://legislative.gov.in/constitution-of-india/",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "ci-012",
+    "subject": "civics",
+    "title": "Municipal governance",
+    "text": "Municipal institutions govern urban local areas. They may handle sanitation, roads, water supply and other local services under State law.",
+    "source": "https://legislative.gov.in/constitution-of-india/",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "ci-013",
+    "subject": "civics",
+    "title": "Equality and discrimination",
+    "text": "Equality before the law and equal protection of laws are constitutional principles. The Constitution also prohibits specified forms of discrimination.",
+    "source": "https://www.sci.gov.in/constitution/",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "ci-014",
+    "subject": "civics",
+    "title": "Directive principles",
+    "text": "Directive Principles guide the State in pursuing social and economic wellbeing. They are not directly enforceable in courts in the way fundamental rights are.",
+    "source": "https://legislative.gov.in/constitution-of-india/",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "ci-015",
+    "subject": "civics",
+    "title": "Fundamental duties",
+    "text": "The Constitution identifies civic duties, including respect for constitutional ideals, protection of public property and care for the natural environment.",
+    "source": "https://legislative.gov.in/constitution-of-india/",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "ci-016",
+    "subject": "civics",
+    "title": "Universal adult suffrage",
+    "text": "Adult citizens who meet legal eligibility requirements can vote without distinctions such as religion or caste. Voting provides a way to choose representatives.",
+    "source": "https://legislative.gov.in/constitution-of-india/",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "ci-017",
+    "subject": "civics",
+    "title": "Accountability and public debate",
+    "text": "Elected representatives and public institutions are accountable through elections, lawful oversight and public scrutiny. Debate and access to information help citizens assess government decisions.",
+    "source": "https://www.sci.gov.in/constitution/",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  }
+]

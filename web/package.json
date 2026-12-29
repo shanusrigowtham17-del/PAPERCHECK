@@ -1,0 +1,12 @@
+{
+  "name": "papercheck",
+  "version": "4.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test scripts/test.mjs scripts/test-social.mjs",
+    "dev": "node scripts/server.mjs",
+    "train:social": "node scripts/train-social.mjs",
+    "eval:social": "node scripts/eval-social.mjs"
+  }
+}

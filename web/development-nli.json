@@ -1,0 +1,8 @@
+{
+  "train": 4969,
+  "group_oof_accuracy": 0.5924733346749849,
+  "threshold": 0.92,
+  "group_oof_coverage": 0.03682833568122359,
+  "group_oof_accepted_accuracy": 0.9508196721311475,
+  "mix": 0.2
+}

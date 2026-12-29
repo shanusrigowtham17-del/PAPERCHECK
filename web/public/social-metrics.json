@@ -1,0 +1,514 @@
+{
+  "scope": "Author-designed synthetic smoke tests only; not human grading data or an independent real-world benchmark.",
+  "corpus": {
+    "history": 18,
+    "geography": 19,
+    "civics": 17
+  },
+  "routing": {
+    "n": 12,
+    "accuracy": 0.9166666666666666,
+    "rows": [
+      {
+        "question": "What changed in Ashoka's policy after the Kalinga conflict?",
+        "expected": "history",
+        "actual": "history",
+        "correct": true
+      },
+      {
+        "question": "When and by whom was Mughal rule established in India?",
+        "expected": "history",
+        "actual": "history",
+        "correct": true
+      },
+      {
+        "question": "What happened at the end of British rule in India?",
+        "expected": "history",
+        "actual": "history",
+        "correct": true
+      },
+      {
+        "question": "How did historic Indus cities manage their streets and drainage?",
+        "expected": "history",
+        "actual": "history",
+        "correct": true
+      },
+      {
+        "question": "Why do the leeward slopes receive less rain? Explain the rain shadow.",
+        "expected": "geography",
+        "actual": "geography",
+        "correct": true
+      },
+      {
+        "question": "Describe the water cycle stages.",
+        "expected": "geography",
+        "actual": "other",
+        "correct": false
+      },
+      {
+        "question": "Why are the Northern Plains suitable for intensive agriculture?",
+        "expected": "geography",
+        "actual": "geography",
+        "correct": true
+      },
+      {
+        "question": "How can farmers prevent loss of fertile soil by erosion?",
+        "expected": "geography",
+        "actual": "geography",
+        "correct": true
+      },
+      {
+        "question": "Explain how the Constitution limits public power.",
+        "expected": "civics",
+        "actual": "civics",
+        "correct": true
+      },
+      {
+        "question": "What is the division of powers between Union and States called?",
+        "expected": "civics",
+        "actual": "civics",
+        "correct": true
+      },
+      {
+        "question": "What functions do the legislature, executive and judiciary perform?",
+        "expected": "civics",
+        "actual": "civics",
+        "correct": true
+      },
+      {
+        "question": "Why must the judiciary be independent?",
+        "expected": "civics",
+        "actual": "civics",
+        "correct": true
+      }
+    ]
+  },
+  "retrieval": {
+    "n": 12,
+    "top1": 0.8333333333333334,
+    "recallAt4": 1,
+    "rows": [
+      {
+        "question": "What changed in Ashoka's policy after the Kalinga conflict?",
+        "expected": "hi-004",
+        "rank": 1
+      },
+      {
+        "question": "When and by whom was Mughal rule established in India?",
+        "expected": "hi-008",
+        "rank": 1
+      },
+      {
+        "question": "What happened at the end of British rule in India?",
+        "expected": "hi-017",
+        "rank": 2
+      },
+      {
+        "question": "How did historic Indus cities manage their streets and drainage?",
+        "expected": "hi-001",
+        "rank": 1
+      },
+      {
+        "question": "Why do the leeward slopes receive less rain? Explain the rain shadow.",
+        "expected": "ge-008",
+        "rank": 1
+      },
+      {
+        "question": "Describe the water cycle stages.",
+        "expected": "ge-012",
+        "rank": 1
+      },
+      {
+        "question": "Why are the Northern Plains suitable for intensive agriculture?",
+        "expected": "ge-004",
+        "rank": 1
+      },
+      {
+        "question": "How can farmers prevent loss of fertile soil by erosion?",
+        "expected": "ge-014",
+        "rank": 1
+      },
+      {
+        "question": "Explain how the Constitution limits public power.",
+        "expected": "ci-001",
+        "rank": 1
+      },
+      {
+        "question": "What is the division of powers between Union and States called?",
+        "expected": "ci-006",
+        "rank": 1
+      },
+      {
+        "question": "What functions do the legislature, executive and judiciary perform?",
+        "expected": "ci-005",
+        "rank": 3
+      },
+      {
+        "question": "Why must the judiciary be independent?",
+        "expected": "ci-009",
+        "rank": 1
+      }
+    ]
+  },
+  "rubric": {
+    "n": 36,
+    "exact": 0.7777777777777778,
+    "mae": 0.2361111111111111,
+    "rows": [
+      {
+        "subject": "history",
+        "question": "What changed in Ashoka's policy after the Kalinga conflict?",
+        "answer": "The suffering caused by the Kalinga war led Ashoka to abandon conquest.",
+        "expected": 2,
+        "actual": 1,
+        "exact": false
+      },
+      {
+        "subject": "history",
+        "question": "What changed in Ashoka's policy after the Kalinga conflict?",
+        "answer": "The Kalinga war caused suffering.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true
+      },
+      {
+        "subject": "history",
+        "question": "What changed in Ashoka's policy after the Kalinga conflict?",
+        "answer": "Ashoka fought a war in 1857.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true
+      },
+      {
+        "subject": "history",
+        "question": "When and by whom was Mughal rule established in India?",
+        "answer": "Babur defeated Ibrahim Lodi at Panipat in 1526.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true
+      },
+      {
+        "subject": "history",
+        "question": "When and by whom was Mughal rule established in India?",
+        "answer": "Babur defeated Ibrahim Lodi.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true
+      },
+      {
+        "subject": "history",
+        "question": "When and by whom was Mughal rule established in India?",
+        "answer": "Babur defeated Ibrahim Lodi at Panipat in 1857.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true
+      },
+      {
+        "subject": "history",
+        "question": "What happened at the end of British rule in India?",
+        "answer": "India became independent on 15 August 1947.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true
+      },
+      {
+        "subject": "history",
+        "question": "What happened at the end of British rule in India?",
+        "answer": "India became independent.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true
+      },
+      {
+        "subject": "history",
+        "question": "What happened at the end of British rule in India?",
+        "answer": "India became independent on 15 August 1957.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true
+      },
+      {
+        "subject": "history",
+        "question": "How did historic Indus cities manage their streets and drainage?",
+        "answer": "Planned streets and elaborate drains show city planning.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true
+      },
+      {
+        "subject": "history",
+        "question": "How did historic Indus cities manage their streets and drainage?",
+        "answer": "They had planned streets.",
+        "expected": 1,
+        "actual": 0,
+        "exact": false
+      },
+      {
+        "subject": "history",
+        "question": "How did historic Indus cities manage their streets and drainage?",
+        "answer": "The cities had no streets or drains.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true
+      },
+      {
+        "subject": "geography",
+        "question": "Why do the leeward slopes receive less rain? Explain the rain shadow.",
+        "answer": "Moist air rises over mountains and cools, producing rainfall on the windward side.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true
+      },
+      {
+        "subject": "geography",
+        "question": "Why do the leeward slopes receive less rain? Explain the rain shadow.",
+        "answer": "Moist air rises over mountains.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true
+      },
+      {
+        "subject": "geography",
+        "question": "Why do the leeward slopes receive less rain? Explain the rain shadow.",
+        "answer": "Moist air rises over mountains and does not cool.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true
+      },
+      {
+        "subject": "geography",
+        "question": "Describe the water cycle stages.",
+        "answer": "Water evaporates, condenses into clouds and returns with rainfall.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true
+      },
+      {
+        "subject": "geography",
+        "question": "Describe the water cycle stages.",
+        "answer": "Water evaporates.",
+        "expected": 1,
+        "actual": 0,
+        "exact": false
+      },
+      {
+        "subject": "geography",
+        "question": "Describe the water cycle stages.",
+        "answer": "Water does not evaporate or condense into clouds.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true
+      },
+      {
+        "subject": "geography",
+        "question": "Why are the Northern Plains suitable for intensive agriculture?",
+        "answer": "Fertile alluvial soil and water availability support farming.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true
+      },
+      {
+        "subject": "geography",
+        "question": "Why are the Northern Plains suitable for intensive agriculture?",
+        "answer": "There is fertile soil.",
+        "expected": 1,
+        "actual": 0,
+        "exact": false
+      },
+      {
+        "subject": "geography",
+        "question": "Why are the Northern Plains suitable for intensive agriculture?",
+        "answer": "They have no fertile soil and no water availability.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true
+      },
+      {
+        "subject": "geography",
+        "question": "How can farmers prevent loss of fertile soil by erosion?",
+        "answer": "Contour farming, terracing and shelter belts reduce soil erosion.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true
+      },
+      {
+        "subject": "geography",
+        "question": "How can farmers prevent loss of fertile soil by erosion?",
+        "answer": "Terracing reduces erosion.",
+        "expected": 1,
+        "actual": 0,
+        "exact": false
+      },
+      {
+        "subject": "geography",
+        "question": "How can farmers prevent loss of fertile soil by erosion?",
+        "answer": "Terracing increases soil erosion and does not reduce it.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true
+      },
+      {
+        "subject": "civics",
+        "question": "Explain how the Constitution limits public power.",
+        "answer": "The Constitution establishes the framework of government and sets limits on public power.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true
+      },
+      {
+        "subject": "civics",
+        "question": "Explain how the Constitution limits public power.",
+        "answer": "It sets limits on public power.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true
+      },
+      {
+        "subject": "civics",
+        "question": "Explain how the Constitution limits public power.",
+        "answer": "The Constitution does not set limits on public power.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true
+      },
+      {
+        "subject": "civics",
+        "question": "What is the division of powers between Union and States called?",
+        "answer": "Federalism divides governmental powers between the Union and States.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true
+      },
+      {
+        "subject": "civics",
+        "question": "What is the division of powers between Union and States called?",
+        "answer": "It involves the Union and States.",
+        "expected": 1,
+        "actual": 0,
+        "exact": false
+      },
+      {
+        "subject": "civics",
+        "question": "What is the division of powers between Union and States called?",
+        "answer": "Federalism does not divide powers between the Union and States.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true
+      },
+      {
+        "subject": "civics",
+        "question": "What functions do the legislature, executive and judiciary perform?",
+        "answer": "Legislatures make laws. Executives implement laws. Courts interpret laws and resolve disputes.",
+        "expected": 3,
+        "actual": 3,
+        "exact": true
+      },
+      {
+        "subject": "civics",
+        "question": "What functions do the legislature, executive and judiciary perform?",
+        "answer": "Legislatures make laws.",
+        "expected": 1,
+        "actual": 1,
+        "exact": true
+      },
+      {
+        "subject": "civics",
+        "question": "What functions do the legislature, executive and judiciary perform?",
+        "answer": "All three branches make laws and none interpret or implement them.",
+        "expected": 0,
+        "actual": 1.5,
+        "exact": false
+      },
+      {
+        "subject": "civics",
+        "question": "Why must the judiciary be independent?",
+        "answer": "Judicial independence helps ensure impartial decisions.",
+        "expected": 2,
+        "actual": 2,
+        "exact": true
+      },
+      {
+        "subject": "civics",
+        "question": "Why must the judiciary be independent?",
+        "answer": "Judicial independence is important.",
+        "expected": 1,
+        "actual": 0,
+        "exact": false
+      },
+      {
+        "subject": "civics",
+        "question": "Why must the judiciary be independent?",
+        "answer": "Judicial independence does not ensure impartial decisions.",
+        "expected": 0,
+        "actual": 0,
+        "exact": true
+      }
+    ]
+  },
+  "grammar": {
+    "n": 12,
+    "accuracy": 1,
+    "rows": [
+      {
+        "answer": "The river carries sediment across the plain.",
+        "expected": 1,
+        "actual": 1
+      },
+      {
+        "answer": "the river carries sediment across the plain.",
+        "expected": 0,
+        "actual": 0
+      },
+      {
+        "answer": "They is going to school.",
+        "expected": 0,
+        "actual": 0
+      },
+      {
+        "answer": "The teacher explained the law clearly.",
+        "expected": 1,
+        "actual": 1
+      },
+      {
+        "answer": "The people people voted in the election.",
+        "expected": 0,
+        "actual": 0
+      },
+      {
+        "answer": "The sun rises in the east",
+        "expected": 0,
+        "actual": 0
+      },
+      {
+        "answer": "The emperor ruled the kingdom peacefully.",
+        "expected": 1,
+        "actual": 1
+      },
+      {
+        "answer": "The policy changed after the war!!!",
+        "expected": 0,
+        "actual": 0
+      },
+      {
+        "answer": "The soil absorbs rainfall and protects crops.",
+        "expected": 1,
+        "actual": 1
+      },
+      {
+        "answer": "They are citizens of India.",
+        "expected": 1,
+        "actual": 1
+      },
+      {
+        "answer": "He are talking about the law.",
+        "expected": 0,
+        "actual": 0
+      },
+      {
+        "answer": "The river flows into the sea.",
+        "expected": 1,
+        "actual": 1
+      }
+    ]
+  }
+}

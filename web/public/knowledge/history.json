@@ -1,0 +1,164 @@
+[
+  {
+    "id": "hi-001",
+    "subject": "history",
+    "title": "Indus Valley civilisation",
+    "text": "Harappa and Mohenjo-daro were major urban settlements of the Indus civilisation. Planned streets, brick buildings and elaborate drains show urban planning. Trade, craft production and agriculture supported the settlements.",
+    "source": "https://india.unsc.uno/history/",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "hi-002",
+    "subject": "history",
+    "title": "Vedic period",
+    "text": "Early Vedic communities are known partly through Vedic texts. Pastoral livelihoods were important, and agriculture and settled communities expanded in later centuries.",
+    "source": "https://openstax.org/books/world-history-volume-1/pages/5-4-vedic-india-to-the-fall-of-the-maurya-empire",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "hi-003",
+    "subject": "history",
+    "title": "Rise of the Maurya empire",
+    "text": "Chandragupta Maurya established the Mauryan empire in the late fourth century BCE. The empire used officials and provincial administration to govern a large territory.",
+    "source": "https://openstax.org/books/world-history-volume-1/pages/5-4-vedic-india-to-the-fall-of-the-maurya-empire",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "hi-004",
+    "subject": "history",
+    "title": "Ashoka and Kalinga",
+    "text": "The suffering caused by the Kalinga war led Ashoka to turn away from conquest. He encouraged dhamma, compassion and tolerance and communicated policies through inscriptions.",
+    "source": "https://openstax.org/books/world-history-volume-1/pages/5-4-vedic-india-to-the-fall-of-the-maurya-empire",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "hi-005",
+    "subject": "history",
+    "title": "Buddhism and Jainism",
+    "text": "Buddhism and Jainism developed in ancient India. Both challenged some established religious practices and stressed ethical conduct. The Buddha taught a path to overcome suffering.",
+    "source": "https://www.indiainla.gov.in/page/know-your-india/",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "hi-006",
+    "subject": "history",
+    "title": "Gupta period",
+    "text": "The Gupta era witnessed developments in literature, mathematics, astronomy and art. Its rulers controlled substantial parts of northern India during the early centuries CE.",
+    "source": "https://www.indiainla.gov.in/page/know-your-india/",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "hi-007",
+    "subject": "history",
+    "title": "Delhi Sultanate",
+    "text": "Several dynasties ruled from Delhi between the early thirteenth and early sixteenth centuries. Their rule affected administration, architecture and cultural exchange.",
+    "source": "https://www.indiainla.gov.in/page/know-your-india/",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "hi-008",
+    "subject": "history",
+    "title": "Babur and establishment of Mughal rule",
+    "text": "Babur defeated Ibrahim Lodi at Panipat in 1526 and established Mughal rule in northern India. The empire expanded under later rulers.",
+    "source": "https://openstax.org/books/world-history-volume-2/pages/2-1-india-and-international-connections",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "hi-009",
+    "subject": "history",
+    "title": "Akbar and administration",
+    "text": "Akbar expanded the Mughal empire, organized administration and included nobles from diverse backgrounds. He pursued policies of religious accommodation.",
+    "source": "https://openstax.org/books/world-history-volume-2/pages/2-1-india-and-international-connections",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "hi-010",
+    "subject": "history",
+    "title": "Maratha power",
+    "text": "Maratha power developed in western India. Shivaji established a kingdom and used forts, local administration and military mobility. The Marathas later became a major political force.",
+    "source": "https://openstax.org/books/world-history-volume-2/pages/2-1-india-and-international-connections",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "hi-011",
+    "subject": "history",
+    "title": "Indian Ocean trade",
+    "text": "Western Indian ports linked India to the Indian Ocean trade network. Textiles, spices and other goods were exchanged with merchants from distant regions.",
+    "source": "https://openstax.org/books/world-history-volume-2/pages/2-1-india-and-international-connections",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "hi-012",
+    "subject": "history",
+    "title": "European trading companies",
+    "text": "European companies initially sought trade in India. Over time some acquired political influence by establishing settlements, gaining revenue rights and exploiting rivalries between Indian powers.",
+    "source": "https://www.indiainla.gov.in/page/know-your-india/",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "hi-013",
+    "subject": "history",
+    "title": "British colonial rule",
+    "text": "British expansion transformed Indian administration and economic life. Colonial policies focused on revenue, trade and control; Indian resistance emerged in many forms.",
+    "source": "https://www.indiainla.gov.in/page/know-your-india/",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "hi-014",
+    "subject": "history",
+    "title": "Revolt of 1857",
+    "text": "Soldiers and civilians revolted against East India Company rule in 1857. Military grievances and wider political and social discontent contributed. Crown rule replaced Company rule in 1858.",
+    "source": "https://www.indiainla.gov.in/page/know-your-india/",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "hi-015",
+    "subject": "history",
+    "title": "Indian national movement",
+    "text": "Nationalist organizations and leaders mobilized Indians against colonial rule. Methods included petitions, boycotts, civil disobedience and organized campaigns for self-government.",
+    "source": "https://www.indiainla.gov.in/page/know-your-india/",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "hi-016",
+    "subject": "history",
+    "title": "Non-cooperation and civil disobedience",
+    "text": "Gandhi promoted nonviolent resistance. Non-cooperation involved withdrawing support from colonial institutions. Civil disobedience included deliberately breaking unjust laws, as in the Salt March of 1930.",
+    "source": "https://www.indiainla.gov.in/page/know-your-india/",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "hi-017",
+    "subject": "history",
+    "title": "Independence and Partition",
+    "text": "India became independent on 15 August 1947. British India was divided into India and Pakistan. Partition brought migration and severe disruption for many communities.",
+    "source": "https://india.unsc.uno/history/",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  },
+  {
+    "id": "hi-018",
+    "subject": "history",
+    "title": "Historical evidence",
+    "text": "Historians compare inscriptions, coins, archaeological remains, official records and written accounts. Each source has limitations; corroboration and chronology help interpret it.",
+    "source": "https://www.indiainla.gov.in/page/know-your-india/",
+    "license": "Original factual summary; reference link only",
+    "origin": "PAPERCHECK authored pilot notes"
+  }
+]

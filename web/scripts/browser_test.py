@@ -1,0 +1,33 @@
+from playwright.sync_api import sync_playwright
+from pathlib import Path
+import json
+with sync_playwright() as p:
+ b=p.chromium.launch(executable_path='/usr/bin/chromium',headless=True,args=['--no-sandbox'])
+ page=b.new_page(viewport={'width':1440,'height':900})
+ errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
+ page.goto('http://127.0.0.1:4173')
+ page.locator('#gradeBtn').wait_for()
+ page.wait_for_function("!document.querySelector('#gradeBtn').disabled",timeout=90000)
+ page.locator('#loadDemo').click();page.locator('#gradeBtn').click()
+ page.locator('.score-num').wait_for()
+ page.locator('input[aria-label="Teacher mark criterion 1"]').fill('1.5')
+ page.get_by_role('button',name='Approve final marks').click()
+ assert 'Final: 1.5' in page.locator('#result').inner_text()
+ page.locator('button[data-page=reviews]').click();assert 'Approved' in page.locator('#reviewList').inner_text()
+ page.get_by_role('button',name='Open',exact=True).click()
+ assert 'Final: 1.5' in page.locator('#result').inner_text()
+ page.locator('button[data-page=evaluation]').click()
+ page.locator('#benchmark .stat').first.wait_for()
+ assert '5,835' in page.locator('#benchmark').inner_text()
+ page.locator('#batch').set_input_files({'name':'batch.csv','mimeType':'text/csv','buffer':b'answer,human\n"The water evaporated.",2\n"Salt disappeared.",0\n'})
+ page.locator('#runBatch').click()
+ page.locator('#batchResult h3').wait_for();assert '2 answers' in page.locator('#batchResult h3').inner_text()
+ page.locator('button[data-page=grade]').click();page.screenshot(path='/tmp/papercheck-desktop.png',full_page=True)
+ page.set_viewport_size({'width':390,'height':844});page.screenshot(path='/tmp/papercheck-mobile.png',full_page=True)
+ assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+ page.locator('button[data-page=reviews]').click()
+ page.on('dialog',lambda d:d.accept());page.get_by_role('button',name='Delete',exact=True).click()
+ assert 'No matching' in page.locator('#reviewList').inner_text()
+ assert not errors,errors
+ print('Browser validated: model load, grading, teacher override, persistence, benchmark, CSV evaluation, deletion, mobile layout.')
+ b.close()
