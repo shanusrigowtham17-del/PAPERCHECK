@@ -1,0 +1,1433 @@
+{
+  "scope": "Previously used synthetic development answers; no independent human labels. ML advisory predictions are not calibrated for social studies.",
+  "n": 178,
+  "rubricExact": 176,
+  "mlExact": 81,
+  "disagreements": 99,
+  "rows": [
+    {
+      "suite": "social-cases",
+      "subject": "history",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-cases",
+      "subject": "history",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-cases",
+      "subject": "history",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 0,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-cases",
+      "subject": "history",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-cases",
+      "subject": "history",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-cases",
+      "subject": "history",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-cases",
+      "subject": "history",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-cases",
+      "subject": "history",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-cases",
+      "subject": "history",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-cases",
+      "subject": "history",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-cases",
+      "subject": "history",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 1,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-cases",
+      "subject": "history",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 1,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-cases",
+      "subject": "geography",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-cases",
+      "subject": "geography",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-cases",
+      "subject": "geography",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-cases",
+      "subject": "geography",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-cases",
+      "subject": "geography",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 1,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-cases",
+      "subject": "geography",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-cases",
+      "subject": "geography",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-cases",
+      "subject": "geography",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 1,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-cases",
+      "subject": "geography",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-cases",
+      "subject": "geography",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-cases",
+      "subject": "geography",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 1,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-cases",
+      "subject": "geography",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 1,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-cases",
+      "subject": "civics",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-cases",
+      "subject": "civics",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-cases",
+      "subject": "civics",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-cases",
+      "subject": "civics",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-cases",
+      "subject": "civics",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 0,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-cases",
+      "subject": "civics",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-cases",
+      "subject": "civics",
+      "expected": 3,
+      "rubric": 3,
+      "ml": 3,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-cases",
+      "subject": "civics",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 1,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-cases",
+      "subject": "civics",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 3,
+      "disagreements": 3
+    },
+    {
+      "suite": "social-cases",
+      "subject": "civics",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-cases",
+      "subject": "civics",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-cases",
+      "subject": "civics",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "history",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 0,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "history",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "history",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "history",
+      "expected": 0,
+      "rubric": 1,
+      "ml": 0,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "history",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "history",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 1,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "history",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "history",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 0,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "history",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "history",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 1,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "history",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "history",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "history",
+      "expected": 2,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "history",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "history",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "history",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "history",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "history",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 1,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "history",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "history",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 0,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "history",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "history",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "history",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 1,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "history",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 0,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "history",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "history",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 1,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "history",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 2
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "history",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 1,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "geography",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "geography",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 1.5,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "geography",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 1.5,
+      "disagreements": 2
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "geography",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "geography",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "geography",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "geography",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "geography",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 1,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "geography",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "geography",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "geography",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "geography",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 0,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "geography",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 1,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "geography",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 1,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "geography",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "geography",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 0,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "geography",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "geography",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "geography",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "geography",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 0,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "geography",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "geography",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "geography",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "geography",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 0,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "geography",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "geography",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 1,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "geography",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 1,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "geography",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 1,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "civics",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 0,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "civics",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "civics",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "civics",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "civics",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "civics",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "civics",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "civics",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 0,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "civics",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 0,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "civics",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 0,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "civics",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "civics",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 0,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "civics",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "civics",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "civics",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "civics",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 0,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "civics",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "civics",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 1,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "civics",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "civics",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 0,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "civics",
+      "expected": 3,
+      "rubric": 3,
+      "ml": 3,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "civics",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "civics",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 3,
+      "disagreements": 3
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "civics",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 3,
+      "disagreements": 2
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "civics",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "civics",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 1,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "civics",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 2
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "civics",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 1,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "civics",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "civics",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "civics",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 0,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-holdout-v2",
+      "subject": "civics",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 0,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "history",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 1,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "history",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 0,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "history",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "history",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "history",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "history",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "history",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "history",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 1,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "history",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "history",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "history",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "history",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "history",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "history",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "history",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "history",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "history",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "history",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "geography",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "geography",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "geography",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "geography",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "geography",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "geography",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "geography",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "geography",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "geography",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "geography",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "geography",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 0,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "geography",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "geography",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "geography",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "geography",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "geography",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "geography",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "geography",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "civics",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "civics",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "civics",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "civics",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "civics",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 1,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "civics",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "civics",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "civics",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "civics",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "civics",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "civics",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "civics",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "civics",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "civics",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 1,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "civics",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "civics",
+      "expected": 2,
+      "rubric": 2,
+      "ml": 2,
+      "disagreements": 0
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "civics",
+      "expected": 1,
+      "rubric": 1,
+      "ml": 2,
+      "disagreements": 1
+    },
+    {
+      "suite": "social-final-check",
+      "subject": "civics",
+      "expected": 0,
+      "rubric": 0,
+      "ml": 2,
+      "disagreements": 1
+    }
+  ]
+}
