@@ -4,11 +4,15 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "test": "node --test scripts/test.mjs scripts/test-social.mjs scripts/test-pipeline.mjs",
-    "dev": "node scripts/server.mjs",
+    "test": "node --test scripts/test.mjs scripts/test-social.mjs scripts/test-pipeline.mjs scripts/test-intake.mjs",
+    "dev": "npm run build && node scripts/server.mjs",
     "train:social": "node scripts/train-social.mjs",
     "eval:social": "node scripts/eval-social.mjs",
     "eval:social:challenge": "node scripts/eval-holdout.mjs",
-    "eval:social:final": "node scripts/eval-holdout.mjs --final"
+    "eval:social:final": "node scripts/eval-holdout.mjs --final",
+    "build": "node scripts/build-pdf.mjs"
+  },
+  "dependencies": {
+    "pdfjs-dist": "5.4.624"
   }
 }

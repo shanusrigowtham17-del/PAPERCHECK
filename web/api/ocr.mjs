@@ -9,12 +9,12 @@ export async function readHandwriting(body,{fetcher=globalThis.fetch,key=process
  if(!bytes.length||bytes.length>MAX_BYTES||m[1]==='jpeg'&&!(bytes[0]===255&&bytes[1]===216)||m[1]==='png'&&!bytes.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10])))throw Object.assign(new Error('Invalid image or file exceeds the free API limit.'),{status:400});
  const form=new FormData();form.append('file',new Blob([bytes],{type:'image/'+m[1]}),m[1]==='jpeg'?'answer.jpg':'answer.png');form.append('OCREngine','3');form.append('isOverlayRequired','false');form.append('isCreateSearchablePdf','false');
  let response;
- try{response=await fetcher('https://api.ocr.space/parse/image',{method:'POST',headers:{apikey:key},body:form,signal:AbortSignal.timeout(50000)})}catch{throw Object.assign(new Error('Handwriting service unavailable or timed out. Try later or enter the transcript manually.'),{status:503})}
+ try{response=await fetcher('https://api.ocr.space/parse/image',{method:'POST',headers:{apikey:key},body:form,signal:AbortSignal.timeout(50000)})}catch{throw Object.assign(new Error('Handwriting service unavailable or timed out. Retry extraction later.'),{status:503})}
  if(response.status===429)throw Object.assign(new Error('Free OCR quota temporarily exhausted. Try later or ask the administrator to configure a personal free OCR.space key.'),{status:429});
  if(response.status===401||response.status===403)throw Object.assign(new Error('OCR key rejected. Administrator must configure a valid free key.'),{status:503});
- if(!response.ok)throw Object.assign(new Error('Handwriting service returned an error. Try later or enter the transcript manually.'),{status:502});
+ if(!response.ok)throw Object.assign(new Error('Handwriting service returned an error. Retry extraction later.'),{status:502});
  let data;try{data=await response.json()}catch{throw Object.assign(new Error('Invalid response from handwriting service.'),{status:502})}
- if(data.IsErroredOnProcessing||Number(data.OCRExitCode)!==1){const msg=String(data.ErrorMessage||data.ErrorDetails||'');throw Object.assign(new Error(/limit|quota|E584/i.test(msg)?'Free OCR quota temporarily exhausted.':'OCR could not read the image. Use a clearer image or manually transcribe it.'),{status:/limit|quota|E584/i.test(msg)?429:422})}
+ if(data.IsErroredOnProcessing||Number(data.OCRExitCode)!==1){const msg=String(data.ErrorMessage||data.ErrorDetails||'');throw Object.assign(new Error(/limit|quota|E584/i.test(msg)?'Free OCR quota temporarily exhausted.':'OCR could not read the image. Use a clearer image or PDF.'),{status:/limit|quota|E584/i.test(msg)?429:422})}
  const text=(data.ParsedResults||[]).map(p=>p.ParsedText||'').join('\n').trim();
  if(!text)throw Object.assign(new Error('No text recognized. Rotate the photo or use a clearer image.'),{status:422});
  return {text:text.slice(0,10000),provider:'OCR.space Engine 3',keyMode:key==='helloworld'?'shared-demo':'configured',reviewRequired:true};
