@@ -85,7 +85,7 @@
   },
   "retrieval": {
     "n": 12,
-    "top1": 0.8333333333333334,
+    "top1": 0.9166666666666666,
     "recallAt4": 1,
     "rows": [
       {
@@ -101,7 +101,7 @@
       {
         "question": "What happened at the end of British rule in India?",
         "expected": "hi-017",
-        "rank": 2
+        "rank": 1
       },
       {
         "question": "How did historic Indus cities manage their streets and drainage?",

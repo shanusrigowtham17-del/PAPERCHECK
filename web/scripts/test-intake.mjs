@@ -23,28 +23,36 @@ test('file-only UI removes typed responses, verification checkbox and bypass exa
  for(let f of ['index','social']){
   let s=fs.readFileSync(new URL('../public/'+f+'.html',import.meta.url),'utf8');
   assert.match(s,/id="questionFile" type="file" accept="\.pdf,application\/pdf"/);
-  assert.match(s,/id="answerFile" type="file"/);
+  assert.match(s,/id="answerFile" type="file" accept="\.pdf,application\/pdf"/);
   assert.doesNotMatch(s,/id="(?:q|a|ocrConfirm|example)"/);
  }
 });
-test('actual selectable text PDFs feed full RAG grading without any OCR call',async()=>{
+test('actual selectable text PDFs feed full RAG grading locally',async()=>{
  const q=await openPDF(['1. Explain why the French revolutionaries created a sense of collective identity. [5 marks]','2. Describe the growth of nationalism. [3 marks]']);
  const a=await openPDF(['The French revolutionaries introduced the new French flag, replacing the royal standard.','They also elected the National Assembly.']);
  try{
-  const qr=await extractPages(q,{ocr:()=>assert.fail('Text PDF should not call OCR')});
-  const ar=await extractPages(a,{ocr:()=>assert.fail('Text PDF should not call OCR')});
-  assert.equal(qr.scanned,0);assert.equal(ar.scanned,0);
+  const qr=await extractPages(q);
+  const ar=await extractPages(a);
+  assert.equal(qr.pages,1);assert.equal(ar.pages,1);
   const questions=splitQuestions(qr.text);assert.equal(questions.length,2);
-  const data=['history','geography','civics','chapters'].flatMap(s=>get('knowledge/'+s)),index=new KnowledgeIndex(data),question=questions[0],answer=ar.text;
+  const data=['history','geography','civics','chapters'].flatMap(s=>get('knowledge/'+s)),index=new KnowledgeIndex(data,get('knowledge/lsa')),question=questions[0],answer=ar.text;
   const criteria=makeRubric(question,index,'history',10);assert.equal(criteria.length,5);
   const g=createVerifier(get('semantic'),get('model'))(question,gradeSocial({question,answer,subject:'history',grade:10,criteria},index,null,get('knowledge/writing')));
   assert.equal(g.maximum,5);assert.ok(g.score>0);assert.equal(g.items.length,5);assert.ok(g.verification);
  }finally{await q.destroy();await a.destroy()}
 });
-test('scanned PDF page invokes OCR; quota failure stops extraction instead of using partial text',async()=>{
- let doc={numPages:2,getPage:async n=>({n,getTextContent:async()=>({items:n===1?[{str:'A readable text page with enough words.'}]:[]})})};
- let calls=0;const out=await extractPages(doc,{ocr:async p=>{assert.equal(p.n,2);calls++;return 'Handwritten answer text'}});
- assert.equal(calls,1);assert.equal(out.scanned,1);assert.match(out.text,/Handwritten answer/);
- await assert.rejects(extractPages(doc,{ocr:async()=>{throw Error('Free OCR quota exhausted')}}),/quota exhausted/);
+test('image-only pages stop grading and invalid ranges fail',async()=>{
+ const doc={numPages:2,getPage:async n=>({getTextContent:async()=>({items:[{str:n===1?'Text page':'2'}]})})};
+ await assert.rejects(extractPages(doc),/Page 2/);
  await assert.rejects(extractPages(doc,{from:2,to:1}),/page range/);
+});
+test('Python projection reproduces SQLite similarity and respects scope',()=>{
+ const rows=['history','geography','civics','chapters'].flatMap(s=>get('knowledge/'+s));
+ const index=new KnowledgeIndex(rows,get('knowledge/lsa'));
+ const q='How did French revolutionaries create a sense of collective identity?';
+ const [top]=index.retrieve('history',q,5,10);
+ assert.match(top.title,/collective identity/);
+ assert.ok(Math.abs(top.similarity-.77410667765)<1e-6);
+ assert.ok(index.retrieve('geography',q,5,9).every(r=>r.grade===9&&r.subject==='geography'));
+ assert.deepEqual(index.retrieve('history','zzqxv'),[]);
 });

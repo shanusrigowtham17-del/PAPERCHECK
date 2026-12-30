@@ -1,3 +1,4 @@
+import {encoder,cosine} from './lsa.mjs';
 // Subject-separated retrieval, concept scoring and writing assessment.
 // No API calls; no test answer labels in scoring.
 export const SUBJECTS=['history','geography','civics','other'];
@@ -44,9 +45,9 @@ export function classify(question,answer,model,index=null){let q=routerTerms(que
  let order=p.map((v,i)=>({subject:SUBJECTS[i],confidence:v})).sort((a,b)=>b.confidence-a.confidence),uncertain=known+sum(anchors)<1.5||order[0].confidence-order[1].confidence<.055;
  return {subject:uncertain?'other':order[0].subject,suggested:order[0].subject,confidence:order[0].confidence,known,uncertain,ranked:order};}
 export class KnowledgeIndex{
- constructor(records){this.records=records;this.by={};for(let s of SUBJECTS.slice(0,3)){let entries=records.filter(r=>r.subject===s).map(r=>{let t=terms(r.title+' '+r.title+' '+r.text),counts=new Map();for(let w of t)counts.set(w,(counts.get(w)||0)+1);return {...r,t,counts,chars:grams(r.title+' '+r.text)}});let df=new Map();for(let r of entries)for(let w of r.counts.keys())df.set(w,(df.get(w)||0)+1);this.by[s]={entries,df,avg:mean(entries.map(r=>r.t.length))||1}}}
- retrieve(subject,query,k=4,grade=null,book=null){const b=this.by[subject];if(!b||!query.trim())return [];const q=uniq(terms(query)),g=grams(query);return b.entries.filter(r=>(!grade||r.grade===Number(grade))&&(!book||r.book===book)).map(r=>{let bm=0,matched=0;for(let w of q){let f=r.counts.get(w)||0;if(!f)continue;matched++;let idf=Math.log(1+(b.entries.length-(b.df.get(w)||0)+.5)/((b.df.get(w)||0)+.5));bm+=idf*(f*2.2)/(f+1.2*(.25+.75*r.t.length/b.avg))}
- let coverage=matched/Math.max(1,q.length),char=jacc(g,r.chars);return {id:r.id,grade:r.grade,book:r.book,chapter:r.chapter,points:r.points,subject:r.subject,title:r.title,text:r.text,source:r.source,license:r.license,origin:r.origin,score:bm+1.4*coverage+.4*char,coverage,matched}}).filter(r=>r.matched>0).sort((a,b)=>b.score-a.score||a.id.localeCompare(b.id)).slice(0,k)}
+ constructor(records,model=null){this.encode=model?encoder(model):null;this.records=records;this.by={};for(let s of SUBJECTS.slice(0,3)){let entries=records.filter(r=>r.subject===s).map(r=>{let t=terms(r.title+' '+r.title+' '+r.text),counts=new Map();for(let w of t)counts.set(w,(counts.get(w)||0)+1);return {...r,t,counts,vector:this.encode?.(t),chars:grams(r.title+' '+r.text)}});let df=new Map();for(let r of entries)for(let w of r.counts.keys())df.set(w,(df.get(w)||0)+1);this.by[s]={entries,df,avg:mean(entries.map(r=>r.t.length))||1}}}
+ retrieve(subject,query,k=4,grade=null,book=null){const b=this.by[subject];if(!b||!query.trim())return [];const words=terms(query),q=uniq(words),g=grams(query),vector=this.encode?.(words);return b.entries.filter(r=>(!grade||r.grade===Number(grade))&&(!book||r.book===book)).map(r=>{let bm=0,matched=0;for(let w of q){let f=r.counts.get(w)||0;if(!f)continue;matched++;let idf=Math.log(1+(b.entries.length-(b.df.get(w)||0)+.5)/((b.df.get(w)||0)+.5));bm+=idf*(f*2.2)/(f+1.2*(.25+.75*r.t.length/b.avg))}
+ let coverage=matched/Math.max(1,q.length),char=jacc(g,r.chars),similarity=vector?cosine(vector,r.vector):0;return {similarity,id:r.id,grade:r.grade,book:r.book,chapter:r.chapter,points:r.points,subject:r.subject,title:r.title,text:r.text,source:r.source,license:r.license,origin:r.origin,score:(bm+1.4*coverage+.4*char)*(1+.35*similarity)+2*similarity,coverage,matched}}).filter(r=>r.matched>0||r.similarity>=.75).sort((a,b)=>b.score-a.score||a.id.localeCompare(b.id)).slice(0,k)}
 }
 export function validateRecords(records,subject){if(!Array.isArray(records)||records.length>2000)throw Error('Use an array of up to 2,000 passages.');const ids=new Set();return records.map(r=>{if(!SUBJECTS.slice(0,3).includes(r.subject)||subject&&r.subject!==subject||typeof r.title!=='string'||typeof r.text!=='string'||!r.title.trim()||r.text.trim().length<20||r.text.length>12000||typeof r.source!=='string'||typeof r.license!=='string'||!r.license.trim())throw Error('Each passage needs subject, title, text, source and license.');let id=String(r.id||'').trim();if(!id||ids.has(id))throw Error('Passage IDs must be unique.');ids.add(id);return {id,grade:Number.isInteger(+r.grade)&&+r.grade>=6&&+r.grade<=12?+r.grade:undefined,book:typeof r.book==='string'?r.book.slice(0,150):undefined,chapter:Number(r.chapter)||undefined,subject:r.subject,title:r.title.slice(0,200),text:r.text,source:r.source.slice(0,500),license:r.license.slice(0,200),origin:'User-authorized import'}})}
 function splitSentences(s){return String(s).split(/(?<=[.!?])\s+|\n+/).map(x=>x.trim()).filter(Boolean)}
@@ -121,7 +122,7 @@ export function evidenceFor(question,index,subject,grade=null){
  const hits=index.retrieve(subject,question,8,grade);
  if(!hits.length)return [];
  const min=Math.min(2,uniq(terms(question)).length);
- return hits.filter(r=>r.matched>=min&&r.coverage>=.17&&r.score>=hits[0].score*.46).slice(0,5)
+ return hits.filter(r=>((r.matched>=min&&r.coverage>=.17)||(r.matched>=1&&r.similarity>=.72))&&r.score>=hits[0].score*.46).slice(0,5)
 }
 export function makeRubric(question,index,subject,grade=null){
  const [best]=evidenceFor(question,index,subject,grade);
@@ -134,7 +135,7 @@ export function makeRubric(question,index,subject,grade=null){
 }
 export function gradeSocial(input,index,router,writingModel){const subject=input.subject;
  if(!SUBJECTS.slice(0,3).includes(subject))throw Error('Select History, Geography or Civics before grading.');
- if(!input.question.trim()||!input.answer.trim()||!input.criteria.length)throw Error('Enter a question, transcript and confirmed rubric.');
+ if(!input.question.trim()||!input.answer.trim()||!input.criteria.length)throw Error('Extract both PDFs and confirm the rubric.');
  let retrieved=evidenceFor(input.question,index,subject,input.grade),sentences=answerClauses(input.answer),passages=[...sentences,input.answer],items=input.criteria.map(c=>{
  let refs=c.text.split('\n').map(s=>s.trim()).filter(Boolean),weight=Number(c.weight);if(!refs.length||!Number.isFinite(weight)||weight<=0||weight>100)throw Error('Invalid rubric criterion.');
  let candidates=refs.flatMap(ref=>{let atom=terms(ref).length<=6||/\b(renewable|nonrenewable|non-renewable|short-term|long-term|legislature|executive|judiciary|courts?)\b/i.test(ref);let scoped=atom&&sentences.length>1?sentences:passages;return scoped.map(evidence=>({...compare(ref,evidence,input.question,input.answer),ref,evidence}))}).map(c=>({...c,decision:rubricLabel(c)})).sort((a,b)=>b.decision-a.decision||b.coverage-a.coverage||a.evidence.length-b.evidence.length);

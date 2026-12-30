@@ -25,10 +25,5 @@
         }
       ]
     }
-  ],
-  "functions": {
-    "api/ocr.mjs": {
-      "maxDuration": 60
-    }
-  }
+  ]
 }
