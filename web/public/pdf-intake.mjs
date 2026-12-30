@@ -35,7 +35,7 @@ export async function extractPages(doc,{from=1,to=doc.numPages}={}){
  const pages=[];
  for(let n=from;n<=to;n++){
   const text=pageText(await (await doc.getPage(n)).getTextContent());
-  if(!/\p{L}/u.test(text))throw Error('Page '+n+' has no readable text. Upload a searchable PDF or exclude blank answer pages.');
+  if(!/\p{L}/u.test(text))throw Error('Page '+n+' has no readable text. Upload a searchable PDF without blank pages.');
   pages.push(text);
  }
  return {text:pages.join('\n\n'),pages:pages.length};

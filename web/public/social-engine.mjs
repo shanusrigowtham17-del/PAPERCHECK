@@ -135,7 +135,7 @@ export function makeRubric(question,index,subject,grade=null){
 }
 export function gradeSocial(input,index,router,writingModel){const subject=input.subject;
  if(!SUBJECTS.slice(0,3).includes(subject))throw Error('Select History, Geography or Civics before grading.');
- if(!input.question.trim()||!input.answer.trim()||!input.criteria.length)throw Error('Extract both PDFs and confirm the rubric.');
+ if(!input.question.trim()||!input.answer.trim()||!input.criteria.length)throw Error('Extract the question PDF, enter the student answer and confirm the rubric.');
  let retrieved=evidenceFor(input.question,index,subject,input.grade),sentences=answerClauses(input.answer),passages=[...sentences,input.answer],items=input.criteria.map(c=>{
  let refs=c.text.split('\n').map(s=>s.trim()).filter(Boolean),weight=Number(c.weight);if(!refs.length||!Number.isFinite(weight)||weight<=0||weight>100)throw Error('Invalid rubric criterion.');
  let candidates=refs.flatMap(ref=>{let atom=terms(ref).length<=6||/\b(renewable|nonrenewable|non-renewable|short-term|long-term|legislature|executive|judiciary|courts?)\b/i.test(ref);let scoped=atom&&sentences.length>1?sentences:passages;return scoped.map(evidence=>({...compare(ref,evidence,input.question,input.answer),ref,evidence}))}).map(c=>({...c,decision:rubricLabel(c)})).sort((a,b)=>b.decision-a.decision||b.coverage-a.coverage||a.evidence.length-b.evidence.length);

@@ -19,27 +19,28 @@ async function openPDF(lines){
  const lib=await import('pdfjs-dist/legacy/build/pdf.mjs');
  return lib.getDocument({data:pdf(lines),isEvalSupported:false,standardFontDataUrl:new URL('../node_modules/pdfjs-dist/standard_fonts/',import.meta.url).pathname}).promise;
 }
-test('file-only UI removes typed responses, verification checkbox and bypass examples',()=>{
+test('question PDF and student text only',()=>{
  for(let f of ['index','social']){
   let s=fs.readFileSync(new URL('../public/'+f+'.html',import.meta.url),'utf8');
   assert.match(s,/id="questionFile" type="file" accept="\.pdf,application\/pdf"/);
-  assert.match(s,/id="answerFile" type="file" accept="\.pdf,application\/pdf"/);
+  assert.match(s,/<textarea id="studentAnswer"/);
+  assert.doesNotMatch(s,/answerFile|answerRun|answerPages|aPreview/);
   assert.doesNotMatch(s,/id="(?:q|a|ocrConfirm|example)"/);
  }
 });
-test('actual selectable text PDFs feed full RAG grading locally',async()=>{
+test('question PDF and typed answer feed full RAG grading locally',async()=>{
  const q=await openPDF(['1. Explain why the French revolutionaries created a sense of collective identity. [5 marks]','2. Describe the growth of nationalism. [3 marks]']);
- const a=await openPDF(['The French revolutionaries introduced the new French flag, replacing the royal standard.','They also elected the National Assembly.']);
+ const answer=['The French revolutionaries introduced the new French flag, replacing the royal standard.','They also elected the National Assembly.'].join('\n');
  try{
   const qr=await extractPages(q);
-  const ar=await extractPages(a);
-  assert.equal(qr.pages,1);assert.equal(ar.pages,1);
+
+  assert.equal(qr.pages,1);
   const questions=splitQuestions(qr.text);assert.equal(questions.length,2);
-  const data=['history','geography','civics','chapters'].flatMap(s=>get('knowledge/'+s)),index=new KnowledgeIndex(data,get('knowledge/lsa')),question=questions[0],answer=ar.text;
+  const data=['history','geography','civics','chapters'].flatMap(s=>get('knowledge/'+s)),index=new KnowledgeIndex(data,get('knowledge/lsa')),question=questions[0];
   const criteria=makeRubric(question,index,'history',10);assert.equal(criteria.length,5);
   const g=createVerifier(get('semantic'),get('model'))(question,gradeSocial({question,answer,subject:'history',grade:10,criteria},index,null,get('knowledge/writing')));
   assert.equal(g.maximum,5);assert.ok(g.score>0);assert.equal(g.items.length,5);assert.ok(g.verification);
- }finally{await q.destroy();await a.destroy()}
+ }finally{await q.destroy()}
 });
 test('image-only pages stop grading and invalid ranges fail',async()=>{
  const doc={numPages:2,getPage:async n=>({getTextContent:async()=>({items:[{str:n===1?'Text page':'2'}]})})};
